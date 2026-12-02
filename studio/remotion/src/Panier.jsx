@@ -48,7 +48,7 @@ const Media = ({plan, f, n}) => {
 
 const Voile = () => <AbsoluteFill style={{background: 'linear-gradient(#000b 0%, #0000 26%, #0000 52%, #000c 82%, #000e 100%)'}} />;
 
-const Compteur = ({tl, frame}) => {
+const Compteur = ({tl, frame, etape}) => {
   const c = tl.marque.couleurs;
   let val = tl.budget, actif = null;
   for (const e of tl.etapes) {
@@ -61,11 +61,14 @@ const Compteur = ({tl, frame}) => {
   }
   const enBaisse = actif && frame < actif.f + 18;
   const entree = spring({frame: frame - 170, fps: 30, config: {damping: 14}});
-  return <div style={{position: 'absolute', top: HAUT + 14, left: 48, right: 48, height: 124, display: 'flex', alignItems: 'center', justifyContent: 'space-between',
-    padding: '0 34px', background: c.fond + 'ee', border: `3px solid ${c.accent}`, borderRadius: 28, transform: `translateY(${(1 - entree) * -60}px)`, opacity: entree}}>
+  return <div style={{position: 'absolute', top: HAUT + 14, left: 48, right: 48, height: 136, display: 'flex', alignItems: 'center', justifyContent: 'space-between',
+    padding: '0 34px 16px', background: c.fond + 'ee', border: `3px solid ${c.accent}`, borderRadius: 28, transform: `translateY(${(1 - entree) * -60}px)`, opacity: entree}}>
     <span style={{fontFamily: 'Inter', fontWeight: 700, fontSize: 30, letterSpacing: 3, color: c.accent}}>RESTE</span>
+    <div style={{position: 'absolute', left: 34, right: 34, bottom: 16, height: 8, display: 'flex', gap: 8}}>
+      {tl.achats.map((_, i) => <div key={i} style={{flex: 1, borderRadius: 4, background: i < etape ? c.accent : '#ffffff2e'}} />)}
+    </div>
     <span style={{fontFamily: 'Anton', fontSize: 74, color: actif ? c.depense : c.texte, fontVariantNumeric: 'tabular-nums', transform: `scale(${enBaisse ? 1.04 : 1})`}}>{eur(enBaisse ? Math.round(val) : val)}</span>
-    {actif && <div style={{position: 'absolute', right: 30, top: 136, fontFamily: 'Inter', fontWeight: 800, fontSize: 44, color: c.depense,
+    {actif && <div style={{position: 'absolute', right: 30, top: 148, fontFamily: 'Inter', fontWeight: 800, fontSize: 44, color: c.depense,
       background: c.fond + 'ee', padding: '6px 22px', borderRadius: 999, opacity: interpolate(frame, [actif.f, actif.f + 5, actif.f + 40, actif.f + 48], [0, 1, 1, 0], clamp)}}>− {eur(actif.prix)}</div>}
   </div>;
 };
@@ -193,9 +196,7 @@ export const Panier = ({tl}) => {
         <Plan tl={tl} plan={plan} n={n} />
       </Sequence>;
     })}
-    {habillage && <Compteur tl={tl} frame={frame} />}
-    {habillage && planCourant.achat !== undefined && <div style={{position: 'absolute', right: 48, top: 1070, fontFamily: 'Inter', fontWeight: 800, fontSize: 38, color: c.texte,
-      background: c.fond + 'cc', padding: '6px 20px', borderRadius: 999}}>{planCourant.achat + 1}/{tl.nb}</div>}
+    {habillage && <Compteur tl={tl} frame={frame} etape={planCourant.achat !== undefined ? planCourant.achat + 1 : tl.etapes.filter((e) => frame >= e.f).length} />}
     {abo && <Abonnement tl={tl} frame={frame} de={abo.abonnement[0]} a={abo.abonnement[1]} />}
     {planCourant.scene !== 'fin' && <SousTitres tl={tl} frame={frame} />}
     <Audio src={staticFile(tl.voix)} />
