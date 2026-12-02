@@ -1,0 +1,86 @@
+[
+  {
+    "fichier": "chalet-1.jpg",
+    "site": "Leggett Prestige",
+    "page": "https://fr.leggettprestige.com/luxueuse-propriete-a-vendre/view/A24736SM73",
+    "url": "https://cdn.hestia.immo/image/TEN3XPNC/2025-12/DOC1AJGHVH3T.jpg",
+    "type": "produit"
+  },
+  {
+    "fichier": "chalet-2.jpg",
+    "site": "Leggett Prestige",
+    "page": "https://fr.leggettprestige.com/luxueuse-propriete-a-vendre/view/A24736SM73",
+    "url": "https://cdn.hestia.immo/image/TEN3XPNC/2023-10/DOC2BJNYR92J.jpg",
+    "type": "produit"
+  },
+  {
+    "fichier": "chalet-3.jpg",
+    "site": "Leggett Prestige",
+    "page": "https://fr.leggettprestige.com/luxueuse-propriete-a-vendre/view/A24736SM73",
+    "url": "https://cdn.hestia.immo/image/TEN3XPNC/2023-10/DOC3WD55SQ3W.jpg",
+    "type": "produit"
+  },
+  {
+    "fichier": "chalet-4.jpg",
+    "site": "Leggett Prestige",
+    "page": "https://fr.leggettprestige.com/luxueuse-propriete-a-vendre/view/A24736SM73",
+    "url": "https://cdn.hestia.immo/image/TEN3XPNC/2023-10/DOC3ERBYPD28.jpg",
+    "type": "produit"
+  },
+  {
+    "fichier": "cirrus-1.png",
+    "site": "Cirrus Aircraft",
+    "page": "https://cirrusaircraft.com/aircraft-listings/vision-jet-g2-arrivee-0536-n97mc/",
+    "url": "https://cirrusaircraft.com/wp-content/uploads/2026/09/2024-arrivee-stellar.png",
+    "type": "produit"
+  },
+  {
+    "fichier": "montre-1.jpg",
+    "site": "Wristler",
+    "page": "https://wristler.eu/fr/montres/245938-richard-mille-unknown",
+    "type": "produit",
+    "note": "l'annonce précise que les photos originales de la montre suivront"
+  },
+  {
+    "fichier": "montre-2.jpg",
+    "site": "Wristler",
+    "page": "https://wristler.eu/fr/montres/245938-richard-mille-unknown",
+    "type": "produit",
+    "note": "l'annonce précise que les photos originales de la montre suivront"
+  },
+  {
+    "fichier": "montre-3.jpg",
+    "site": "Wristler",
+    "page": "https://wristler.eu/fr/montres/245938-richard-mille-unknown",
+    "type": "produit",
+    "note": "l'annonce précise que les photos originales de la montre suivront"
+  },
+  {
+    "fichier": "grille-1.png",
+    "site": "FDJ",
+    "page": "https://www.fdj.fr/jeux-de-tirage/euromillions-my-million",
+    "type": "produit",
+    "note": "capture recadrée sur la grille"
+  },
+  {
+    "fichier": "en-attente-accord/ferrari-1.jpg",
+    "site": "Ferrari",
+    "page": "https://www.ferrari.com/fr-FR/auto/ferrari-12cilindri",
+    "type": "produit",
+    "note": "en attente d'accord"
+  },
+  {
+    "fichier": "en-attente-accord/ferrari-2.png",
+    "site": "Ferrari",
+    "page": "https://www.ferrari.com/fr-FR/auto/ferrari-12cilindri",
+    "type": "produit",
+    "note": "en attente d'accord"
+  },
+  {
+    "fichier": "en-attente-accord/ferrari-3.png",
+    "site": "Ferrari",
+    "page": "https://www.ferrari.com/fr-FR/auto/ferrari-12cilindri",
+    "type": "produit",
+    "note": "en attente d'accord"
+  }
+]
