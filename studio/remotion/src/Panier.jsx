@@ -174,7 +174,7 @@ const Fin = ({tl, f}) => {
     <div style={{position: 'absolute', top: 560, fontFamily: 'Inter', fontWeight: 800, fontSize: 80, color: c.texte}}>{tl.fin_texte[0]}</div>
     <div style={{position: 'absolute', top: 660, fontFamily: 'Anton', fontSize: 200, color: c.accent, transform: `scale(${s})`, whiteSpace: 'nowrap'}}>{tl.fin_texte[1]}</div>
     <div style={{position: 'absolute', top: 950, fontFamily: 'Inter', fontWeight: 800, fontSize: 84, color: c.texte, opacity: interpolate(f, [50, 60], [0, 1], clamp)}}>{tl.fin_texte[2]}</div>
-    <div style={{position: 'absolute', top: 1110, fontFamily: 'Inter', fontWeight: 700, fontSize: 40, color: c.accent, letterSpacing: 4}}>PANIER N°{tl.numero}</div>
+    {(tl.marque.affichage || {numero_panier: true}).numero_panier && <div style={{position: 'absolute', top: 1110, fontFamily: 'Inter', fontWeight: 700, fontSize: 40, color: c.accent, letterSpacing: 4}}>PANIER N°{tl.numero}</div>}
   </AbsoluteFill>;
 };
 
@@ -204,19 +204,20 @@ export const Panier = ({tl}) => {
 
 const Plan = ({tl, plan, n}) => {
   const f = useCurrentFrame();
+  const aff = tl.marque.affichage || {sources: true, mention_illustration: true, numero_panier: true};
   if (plan.scene === 'accroche') return <Accroche tl={tl} f={f} />;
   if (plan.scene === 'fin') return <Fin tl={tl} f={f} />;
   if (plan.scene === 'prix') return <CartePrix tl={tl} plan={plan} f={f} />;
-  if (plan.scene === 'split') return <><Split tl={tl} plan={plan} f={f} /><Petit style={{right: 48, top: 1462}}>Source : {plan.credit}</Petit></>;
+  if (plan.scene === 'split') return <><Split tl={tl} plan={plan} f={f} />{aff.sources && <Petit style={{right: 48, top: 1462}}>Source : {plan.credit}</Petit>}</>;
   if (plan.scene === 'revelation') return <Revelation tl={tl} f={f} n={n} />;
   const c = tl.marque.couleurs;
   return <AbsoluteFill>
     <Media plan={plan} f={f} n={n} />
     <Voile />
     {plan.type === 'produit' && plan.achat !== undefined && <Etiquette tl={tl} plan={plan} f={f} />}
-    {plan.type === 'ambiance' && <div style={{position: 'absolute', left: 48, top: 1462, fontFamily: 'Inter', fontWeight: 700, fontSize: 26, color: c.fond, background: '#ffffffcc', padding: '4px 14px', borderRadius: 8}}>Image d'illustration</div>}
+    {aff.mention_illustration && plan.type === 'ambiance' && <div style={{position: 'absolute', left: 48, top: 1462, fontFamily: 'Inter', fontWeight: 700, fontSize: 26, color: c.fond, background: '#ffffffcc', padding: '4px 14px', borderRadius: 8}}>Image d'illustration</div>}
     {plan.texte && <div style={{position: 'absolute', left: 0, right: 0, top: 640, textAlign: 'center', fontFamily: 'Anton', fontSize: 120, color: c.texte, textShadow: '0 6px 24px #000'}}>{plan.texte}</div>}
     {plan.badge && <Badge tl={tl} texte={plan.badge} f={plan.badge_a_f ? plan.de + f - plan.badge_a_f : f - 6} haut={plan.prix_a_f ? 520 : 420} />}
-    {plan.credit && <Petit style={{right: 48, top: 1466}}>Source : {plan.credit}</Petit>}
+    {aff.sources && plan.credit && <Petit style={{right: 48, top: 1466}}>Source : {plan.credit}</Petit>}
   </AbsoluteFill>;
 };

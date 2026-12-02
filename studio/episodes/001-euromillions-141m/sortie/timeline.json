@@ -15,7 +15,12 @@
   },
   "police_titres": "Anton",
   "police_texte": "Inter",
-  "logo": null
+  "logo": null,
+  "affichage": {
+   "sources": false,
+   "mention_illustration": false,
+   "numero_panier": false
+  }
  },
  "numero": 1,
  "budget": 141899445,
