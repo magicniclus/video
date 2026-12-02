@@ -1,0 +1,1630 @@
+{
+ "fps": 30,
+ "largeur": 1080,
+ "hauteur": 1920,
+ "duree": 1992,
+ "marque": {
+  "nom_chaine": "",
+  "phrase_ouverture": "",
+  "phrase_fin": "Il reste {reste}. Je les file à qui ?",
+  "couleurs": {
+   "fond": "#0B0B0C",
+   "texte": "#FFFFFF",
+   "accent": "#D4AF37",
+   "depense": "#E5484D"
+  },
+  "police_titres": "Anton",
+  "police_texte": "Inter",
+  "logo": null
+ },
+ "numero": 1,
+ "budget": 141899445,
+ "achats": [
+  {
+   "nom": "Appartement Monaco, Tour Odéon, 38e étage",
+   "prix": 55000000,
+   "court": "Appartement, Tour Odéon"
+  },
+  {
+   "nom": "Chalet Courchevel 1850, six niveaux",
+   "prix": 21000000,
+   "court": "Chalet Courchevel 1850"
+  },
+  {
+   "nom": "Yacht Princess 30M (2019)",
+   "prix": 7700000,
+   "court": "Yacht Princess 30M"
+  },
+  {
+   "nom": "Cirrus Vision Jet G2+ (2024)",
+   "prix": 3131909,
+   "court": "Cirrus Vision Jet G2+"
+  },
+  {
+   "nom": "Ferrari 12Cilindri",
+   "prix": 387751,
+   "court": "Ferrari 12Cilindri"
+  },
+  {
+   "nom": "Richard Mille RM 65-01",
+   "prix": 385000,
+   "court": "Richard Mille RM 65-01"
+  },
+  {
+   "nom": "Grille EuroMillions",
+   "prix": 2.5,
+   "court": "Grille EuroMillions"
+  }
+ ],
+ "nb": 7,
+ "etapes": [
+  {
+   "achat": 0,
+   "f": 561,
+   "avant": 141899445,
+   "apres": 86899445,
+   "prix": 55000000
+  },
+  {
+   "achat": 1,
+   "f": 818,
+   "avant": 86899445,
+   "apres": 65899445,
+   "prix": 21000000
+  },
+  {
+   "achat": 2,
+   "f": 1015,
+   "avant": 65899445,
+   "apres": 58199445,
+   "prix": 7700000
+  },
+  {
+   "achat": 3,
+   "f": 1306,
+   "avant": 58199445,
+   "apres": 55067536,
+   "prix": 3131909
+  },
+  {
+   "achat": 4,
+   "f": 1444,
+   "avant": 55067536,
+   "apres": 54679785,
+   "prix": 387751
+  },
+  {
+   "achat": 5,
+   "f": 1636,
+   "avant": 54679785,
+   "apres": 54294785,
+   "prix": 385000
+  },
+  {
+   "achat": 6,
+   "f": 1820,
+   "avant": 54294785,
+   "apres": 54294782.5,
+   "prix": 2.5
+  }
+ ],
+ "reste": 54294782.5,
+ "reste_parle": "54 millions",
+ "accroche": {
+  "date": "10 novembre 2026",
+  "jeu": "EuroMillions",
+  "montant": 141899445
+ },
+ "fin_texte": [
+  "Il reste",
+  "54 millions.",
+  "Je les file à qui ?"
+ ],
+ "voix": "ep/001-euromillions-141m/sortie/voix.wav",
+ "plans": [
+  {
+   "t": 0.0,
+   "scene": "accroche",
+   "titre": "Accroche : résultat de tirage",
+   "bruitage": "impact + roulement de compteur",
+   "de": 0,
+   "a": 177
+  },
+  {
+   "t": 5.9,
+   "media": "clips/monaco/casino-nuit.mp4",
+   "type": "ambiance",
+   "mode": "plein",
+   "mv": [
+    0.5,
+    0.5,
+    1.0,
+    0.5,
+    0.5,
+    1.08
+   ],
+   "texte": "Si c'était moi…",
+   "credit": "Mixkit",
+   "bruitage": "whoosh doux",
+   "titre": "Monaco, ambiance",
+   "de": 177,
+   "a": 313
+  },
+  {
+   "t": 10.42,
+   "achat": 0,
+   "media": "ep/001-euromillions-141m/sortie/medias/appartement-1.jpg",
+   "type": "ambiance",
+   "mode": "pose",
+   "mv": [
+    0.74,
+    0.55,
+    1.0,
+    0.74,
+    0.42,
+    1.12
+   ],
+   "credit": "odeon.mc",
+   "bruitage": "whoosh",
+   "titre": "Tour Odéon, travelling vertical",
+   "de": 313,
+   "a": 387
+  },
+  {
+   "t": 12.9,
+   "achat": 0,
+   "media": "ep/001-euromillions-141m/sortie/medias/appartement-2.jpg",
+   "type": "ambiance",
+   "mode": "pose",
+   "mv": [
+    0.3,
+    0.5,
+    1.0,
+    0.62,
+    0.5,
+    1.0
+   ],
+   "badge": "38e étage",
+   "credit": "odeon.mc",
+   "titre": "Vue depuis la terrasse, travelling horizontal",
+   "de": 387,
+   "a": 421
+  },
+  {
+   "t": 14.04,
+   "achat": 0,
+   "media": "ep/001-euromillions-141m/sortie/medias/appartement-3.jpg",
+   "type": "ambiance",
+   "mode": "pose",
+   "mv": [
+    0.65,
+    0.5,
+    1.0,
+    0.3,
+    0.5,
+    1.0
+   ],
+   "badge": "600 m²",
+   "credit": "odeon.mc",
+   "titre": "Séjour vitré, travelling horizontal",
+   "de": 421,
+   "a": 488
+  },
+  {
+   "t": 16.28,
+   "achat": 0,
+   "media": "ep/001-euromillions-141m/sortie/medias/appartement-4.jpg",
+   "type": "ambiance",
+   "mode": "pose",
+   "mv": [
+    0.5,
+    0.5,
+    1.0,
+    0.5,
+    0.5,
+    1.07
+   ],
+   "credit": "odeon.mc",
+   "titre": "Salon, zoom lent",
+   "de": 488,
+   "a": 561
+  },
+  {
+   "t": 18.7,
+   "achat": 0,
+   "scene": "prix",
+   "prix": true,
+   "bruitage": "transaction + compteur",
+   "titre": "Carte prix : 55 000 000 €",
+   "de": 561,
+   "a": 599
+  },
+  {
+   "t": 19.96,
+   "achat": 1,
+   "media": "ep/001-euromillions-141m/sortie/medias/chalet-1.jpg",
+   "type": "produit",
+   "mode": "plein",
+   "mv": [
+    0.42,
+    0.5,
+    1.12,
+    0.42,
+    0.5,
+    1.0
+   ],
+   "credit": "Leggett Prestige",
+   "bruitage": "whoosh",
+   "titre": "Chalet, extérieur : dézoom",
+   "de": 599,
+   "a": 648
+  },
+  {
+   "t": 21.6,
+   "achat": 1,
+   "media": "clips/montagne/pistes-drone.mp4",
+   "type": "ambiance",
+   "mode": "plein",
+   "mv": [
+    0.5,
+    0.5,
+    1.0,
+    0.5,
+    0.5,
+    1.0
+   ],
+   "credit": "Mixkit",
+   "titre": "Pistes (extrait libre)",
+   "de": 648,
+   "a": 683
+  },
+  {
+   "t": 22.76,
+   "achat": 1,
+   "media": "ep/001-euromillions-141m/sortie/medias/chalet-2.jpg",
+   "type": "produit",
+   "mode": "plein",
+   "mv": [
+    0.25,
+    0.5,
+    1.0,
+    0.62,
+    0.5,
+    1.0
+   ],
+   "badge": "6 niveaux",
+   "credit": "Leggett Prestige",
+   "titre": "Salon : travelling horizontal (mot « cinéma » : pas de photo du cinéma)",
+   "de": 683,
+   "a": 741
+  },
+  {
+   "t": 24.7,
+   "achat": 1,
+   "media": "ep/001-euromillions-141m/sortie/medias/chalet-3.jpg",
+   "type": "produit",
+   "mode": "plein",
+   "mv": [
+    0.62,
+    0.5,
+    1.0,
+    0.4,
+    0.5,
+    1.0
+   ],
+   "credit": "Leggett Prestige",
+   "titre": "Piscine intérieure : travelling",
+   "de": 741,
+   "a": 787
+  },
+  {
+   "t": 26.22,
+   "achat": 1,
+   "media": "ep/001-euromillions-141m/sortie/medias/chalet-4.jpg",
+   "type": "produit",
+   "mode": "pose",
+   "mv": [
+    0.55,
+    0.5,
+    1.0,
+    0.95,
+    0.9,
+    1.3
+   ],
+   "badge": "Baignoire dorée",
+   "prix_a": 27.26,
+   "credit": "Leggett Prestige",
+   "bruitage": "transaction + compteur",
+   "titre": "Zoom ciblé sur la baignoire dorée + prix",
+   "de": 787,
+   "a": 848,
+   "prix_a_f": 818
+  },
+  {
+   "t": 28.28,
+   "achat": 2,
+   "media": "clips/monaco/port-vu-de-haut.mp4",
+   "type": "ambiance",
+   "mode": "plein",
+   "mv": [
+    0.5,
+    0.5,
+    1.0,
+    0.5,
+    0.5,
+    1.06
+   ],
+   "credit": "Mixkit",
+   "bruitage": "ambiance marine",
+   "titre": "Port de Monaco vu de haut",
+   "de": 848,
+   "a": 948
+  },
+  {
+   "t": 31.6,
+   "achat": 2,
+   "media": "clips/mer/yacht-au-port.mp4",
+   "type": "ambiance",
+   "mode": "plein",
+   "mv": [
+    0.5,
+    0.5,
+    1.0,
+    0.5,
+    0.5,
+    1.0
+   ],
+   "badge": "5 cabines + jet-ski",
+   "credit": "Mixkit",
+   "titre": "Yacht à quai (extrait libre, pas le Princess)",
+   "de": 948,
+   "a": 1015
+  },
+  {
+   "t": 33.82,
+   "achat": 2,
+   "scene": "prix",
+   "prix": true,
+   "bruitage": "transaction + compteur",
+   "titre": "Carte prix : 7 700 000 €",
+   "de": 1015,
+   "a": 1069
+  },
+  {
+   "t": 35.64,
+   "media": "clips/avion/jet-leger-piste.mp4",
+   "type": "ambiance",
+   "mode": "plein",
+   "mv": [
+    0.5,
+    0.5,
+    1.0,
+    0.5,
+    0.5,
+    1.1
+   ],
+   "credit": "Mixkit",
+   "abonnement": [
+    1068,
+    1122
+   ],
+   "bruitage": "pop discret (abonnement)",
+   "titre": "Jet léger + pastille Abonne-toi",
+   "de": 1069,
+   "a": 1126
+  },
+  {
+   "t": 37.52,
+   "achat": 3,
+   "media": "ep/001-euromillions-141m/sortie/medias/cirrus-1.jpg",
+   "type": "produit",
+   "mode": "pose",
+   "mv": [
+    0.5,
+    0.5,
+    1.0,
+    0.5,
+    0.5,
+    1.1
+   ],
+   "credit": "Cirrus Aircraft",
+   "bruitage": "whoosh",
+   "titre": "Cirrus de l'annonce : zoom lent",
+   "de": 1126,
+   "a": 1168
+  },
+  {
+   "t": 38.94,
+   "achat": 3,
+   "media": "ep/001-euromillions-141m/sortie/medias/cirrus-2.jpg",
+   "type": "ambiance",
+   "mode": "pose",
+   "mv": [
+    0.42,
+    0.5,
+    1.0,
+    0.6,
+    0.5,
+    1.0
+   ],
+   "credit": "Cirrus Aircraft",
+   "titre": "Vision Jet en vol (photo officielle)",
+   "de": 1168,
+   "a": 1248
+  },
+  {
+   "t": 41.6,
+   "achat": 3,
+   "media": "ep/001-euromillions-141m/sortie/medias/cirrus-3.jpg",
+   "type": "ambiance",
+   "mode": "pose",
+   "mv": [
+    0.7,
+    0.5,
+    1.0,
+    0.8,
+    0.4,
+    1.1
+   ],
+   "badge": "Parachute intégré",
+   "badge_a": 42.96,
+   "credit": "Cirrus Aircraft",
+   "titre": "Parachute : incrustation sur le mot",
+   "de": 1248,
+   "a": 1306,
+   "badge_a_f": 1289
+  },
+  {
+   "t": 43.54,
+   "achat": 3,
+   "media": "ep/001-euromillions-141m/sortie/medias/cirrus-1.jpg",
+   "type": "produit",
+   "mode": "pose",
+   "mv": [
+    0.5,
+    0.5,
+    1.1,
+    0.5,
+    0.5,
+    1.0
+   ],
+   "prix_a": 43.54,
+   "credit": "Cirrus Aircraft",
+   "bruitage": "transaction + compteur",
+   "titre": "Prix : 3 131 909 € (la voix dit « 3 millions »)",
+   "de": 1306,
+   "a": 1334,
+   "prix_a_f": 1306
+  },
+  {
+   "t": 44.46,
+   "achat": 4,
+   "media": "ep/001-euromillions-141m/sortie/medias/ferrari-1.jpg",
+   "type": "produit",
+   "mode": "pose",
+   "mv": [
+    0.4,
+    0.55,
+    1.0,
+    0.6,
+    0.55,
+    1.0
+   ],
+   "credit": "Ferrari",
+   "bruitage": "moteur V12 bref",
+   "titre": "Ferrari : travelling horizontal",
+   "de": 1334,
+   "a": 1380
+  },
+  {
+   "t": 46.0,
+   "achat": 4,
+   "media": "ep/001-euromillions-141m/sortie/medias/ferrari-2.jpg",
+   "type": "produit",
+   "mode": "pose",
+   "mv": [
+    0.58,
+    0.5,
+    1.0,
+    0.58,
+    0.5,
+    1.12
+   ],
+   "credit": "Ferrari",
+   "titre": "Face avant : zoom",
+   "de": 1380,
+   "a": 1416
+  },
+  {
+   "t": 47.2,
+   "achat": 4,
+   "media": "ep/001-euromillions-141m/sortie/medias/ferrari-3.jpg",
+   "type": "produit",
+   "mode": "pose",
+   "mv": [
+    0.86,
+    0.6,
+    1.0,
+    0.86,
+    0.5,
+    1.1
+   ],
+   "badge": "V12 - 830 ch",
+   "credit": "Ferrari",
+   "titre": "Vue du V12 + incrustation",
+   "de": 1416,
+   "a": 1444
+  },
+  {
+   "t": 48.14,
+   "achat": 4,
+   "media": "ep/001-euromillions-141m/sortie/medias/ferrari-1.jpg",
+   "type": "produit",
+   "mode": "pose",
+   "mv": [
+    0.5,
+    0.55,
+    1.12,
+    0.5,
+    0.55,
+    1.0
+   ],
+   "prix_a": 48.14,
+   "credit": "Ferrari",
+   "bruitage": "transaction + compteur",
+   "titre": "Prix : 387 751 €",
+   "de": 1444,
+   "a": 1525,
+   "prix_a_f": 1444
+  },
+  {
+   "t": 50.84,
+   "achat": 5,
+   "media": "ep/001-euromillions-141m/sortie/medias/montre-1.jpg",
+   "type": "produit",
+   "mode": "pose",
+   "mv": [
+    0.5,
+    0.5,
+    1.0,
+    0.5,
+    0.42,
+    1.18
+   ],
+   "credit": "Wristler",
+   "bruitage": "clic mécanique",
+   "titre": "Montre : zoom sur le cadran",
+   "de": 1525,
+   "a": 1572
+  },
+  {
+   "t": 52.4,
+   "achat": 5,
+   "media": "ep/001-euromillions-141m/sortie/medias/montre-2.jpg",
+   "type": "produit",
+   "mode": "pose",
+   "mv": [
+    0.45,
+    0.5,
+    1.0,
+    0.6,
+    0.5,
+    1.0
+   ],
+   "credit": "Wristler",
+   "titre": "Trois-quarts : travelling",
+   "de": 1572,
+   "a": 1636
+  },
+  {
+   "t": 54.52,
+   "achat": 5,
+   "media": "ep/001-euromillions-141m/sortie/medias/montre-3.jpg",
+   "type": "produit",
+   "mode": "pose",
+   "mv": [
+    0.5,
+    0.5,
+    1.1,
+    0.5,
+    0.5,
+    1.0
+   ],
+   "prix_a": 54.52,
+   "credit": "Wristler",
+   "bruitage": "transaction + compteur",
+   "titre": "Profil + prix : 385 000 €",
+   "de": 1636,
+   "a": 1690,
+   "prix_a_f": 1636
+  },
+  {
+   "t": 56.32,
+   "achat": 5,
+   "scene": "split",
+   "haut": "ep/001-euromillions-141m/sortie/medias/montre-1.jpg",
+   "bas": "ep/001-euromillions-141m/sortie/medias/ferrari-2.jpg",
+   "credit": "Wristler / Ferrari",
+   "bruitage": "impact léger",
+   "titre": "Écran divisé montre / Ferrari, deux prix côte à côte",
+   "de": 1690,
+   "a": 1744
+  },
+  {
+   "t": 58.14,
+   "scene": "revelation",
+   "titre": "Révélation : « Dernier achat » (masque animé)",
+   "bruitage": "montée de tension",
+   "de": 1744,
+   "a": 1783
+  },
+  {
+   "t": 59.44,
+   "achat": 6,
+   "media": "ep/001-euromillions-141m/sortie/medias/grille-1.jpg",
+   "type": "produit",
+   "mode": "pose",
+   "mv": [
+    0.35,
+    0.5,
+    1.0,
+    0.62,
+    0.5,
+    1.0
+   ],
+   "prix_a": 60.66,
+   "credit": "FDJ",
+   "bruitage": "pop d'humour + compteur",
+   "titre": "Grille EuroMillions : 2,50 €",
+   "de": 1783,
+   "a": 1879,
+   "prix_a_f": 1820
+  },
+  {
+   "t": 62.64,
+   "scene": "fin",
+   "titre": "Fin : reste + question",
+   "bruitage": "impact final",
+   "de": 1879,
+   "a": 1992
+  }
+ ],
+ "sous_titres": [
+  {
+   "de": 0,
+   "a": 68,
+   "mots": [
+    {
+     "m": "Mardi",
+     "de": 0
+    },
+    {
+     "m": "10",
+     "de": 17
+    },
+    {
+     "m": "novembre",
+     "de": 25
+    },
+    {
+     "m": "2026.",
+     "de": 40
+    }
+   ]
+  },
+  {
+   "de": 68,
+   "a": 134,
+   "mots": [
+    {
+     "m": "Un",
+     "de": 68
+    },
+    {
+     "m": "seul",
+     "de": 80
+    },
+    {
+     "m": "ticket",
+     "de": 86
+    },
+    {
+     "m": "gagne",
+     "de": 97
+    },
+    {
+     "m": "141",
+     "de": 109
+    }
+   ]
+  },
+  {
+   "de": 134,
+   "a": 177,
+   "mots": [
+    {
+     "m": "millions",
+     "de": 134
+    },
+    {
+     "m": "d'euros",
+     "de": 143
+    },
+    {
+     "m": "à",
+     "de": 155
+    },
+    {
+     "m": "l'EuroMillions.",
+     "de": 161
+    }
+   ]
+  },
+  {
+   "de": 177,
+   "a": 216,
+   "mots": [
+    {
+     "m": "Si",
+     "de": 177
+    },
+    {
+     "m": "c'était",
+     "de": 190
+    },
+    {
+     "m": "moi,",
+     "de": 199
+    }
+   ]
+  },
+  {
+   "de": 217,
+   "a": 258,
+   "mots": [
+    {
+     "m": "voilà",
+     "de": 217
+    },
+    {
+     "m": "mes",
+     "de": 223
+    },
+    {
+     "m": "premières",
+     "de": 229
+    },
+    {
+     "m": "dépenses.",
+     "de": 239
+    }
+   ]
+  },
+  {
+   "de": 258,
+   "a": 292,
+   "mots": [
+    {
+     "m": "Et",
+     "de": 258
+    },
+    {
+     "m": "la",
+     "de": 266
+    },
+    {
+     "m": "dernière",
+     "de": 274
+    },
+    {
+     "m": "va",
+     "de": 281
+    },
+    {
+     "m": "vous",
+     "de": 286
+    }
+   ]
+  },
+  {
+   "de": 292,
+   "a": 313,
+   "mots": [
+    {
+     "m": "surprendre.",
+     "de": 292
+    }
+   ]
+  },
+  {
+   "de": 313,
+   "a": 340,
+   "mots": [
+    {
+     "m": "L'appartement.",
+     "de": 313
+    }
+   ]
+  },
+  {
+   "de": 340,
+   "a": 390,
+   "mots": [
+    {
+     "m": "Monaco,",
+     "de": 340
+    },
+    {
+     "m": "Tour",
+     "de": 368
+    },
+    {
+     "m": "Odéon,",
+     "de": 370
+    }
+   ]
+  },
+  {
+   "de": 391,
+   "a": 421,
+   "mots": [
+    {
+     "m": "38e",
+     "de": 391
+    },
+    {
+     "m": "étage.",
+     "de": 404
+    }
+   ]
+  },
+  {
+   "de": 421,
+   "a": 465,
+   "mots": [
+    {
+     "m": "600",
+     "de": 421
+    },
+    {
+     "m": "mètres",
+     "de": 436
+    },
+    {
+     "m": "carrés,",
+     "de": 448
+    }
+   ]
+  },
+  {
+   "de": 466,
+   "a": 510,
+   "mots": [
+    {
+     "m": "une",
+     "de": 466
+    },
+    {
+     "m": "piscine,",
+     "de": 470
+    },
+    {
+     "m": "et",
+     "de": 488
+    },
+    {
+     "m": "le",
+     "de": 496
+    },
+    {
+     "m": "restaurant",
+     "de": 503
+    }
+   ]
+  },
+  {
+   "de": 510,
+   "a": 545,
+   "mots": [
+    {
+     "m": "de",
+     "de": 510
+    },
+    {
+     "m": "l'immeuble",
+     "de": 515
+    },
+    {
+     "m": "te",
+     "de": 528
+    },
+    {
+     "m": "livre",
+     "de": 535
+    },
+    {
+     "m": "à",
+     "de": 540
+    }
+   ]
+  },
+  {
+   "de": 545,
+   "a": 561,
+   "mots": [
+    {
+     "m": "ta",
+     "de": 545
+    },
+    {
+     "m": "porte.",
+     "de": 548
+    }
+   ]
+  },
+  {
+   "de": 561,
+   "a": 599,
+   "mots": [
+    {
+     "m": "55",
+     "de": 561
+    },
+    {
+     "m": "millions.",
+     "de": 582
+    }
+   ]
+  },
+  {
+   "de": 599,
+   "a": 623,
+   "mots": [
+    {
+     "m": "Le",
+     "de": 599
+    },
+    {
+     "m": "chalet.",
+     "de": 610
+    }
+   ]
+  },
+  {
+   "de": 623,
+   "a": 683,
+   "mots": [
+    {
+     "m": "Courchevel",
+     "de": 623
+    },
+    {
+     "m": "1850.",
+     "de": 649
+    }
+   ]
+  },
+  {
+   "de": 683,
+   "a": 740,
+   "mots": [
+    {
+     "m": "Six",
+     "de": 683
+    },
+    {
+     "m": "niveaux,",
+     "de": 695
+    },
+    {
+     "m": "un",
+     "de": 715
+    },
+    {
+     "m": "cinéma,",
+     "de": 721
+    }
+   ]
+  },
+  {
+   "de": 741,
+   "a": 787,
+   "mots": [
+    {
+     "m": "un",
+     "de": 741
+    },
+    {
+     "m": "ascenseur",
+     "de": 746
+    },
+    {
+     "m": "à",
+     "de": 757
+    },
+    {
+     "m": "voitures",
+     "de": 761
+    },
+    {
+     "m": "et",
+     "de": 773
+    }
+   ]
+  },
+  {
+   "de": 787,
+   "a": 818,
+   "mots": [
+    {
+     "m": "une",
+     "de": 787
+    },
+    {
+     "m": "baignoire",
+     "de": 791
+    },
+    {
+     "m": "dorée.",
+     "de": 802
+    }
+   ]
+  },
+  {
+   "de": 818,
+   "a": 848,
+   "mots": [
+    {
+     "m": "21",
+     "de": 818
+    },
+    {
+     "m": "millions.",
+     "de": 835
+    }
+   ]
+  },
+  {
+   "de": 848,
+   "a": 874,
+   "mots": [
+    {
+     "m": "Le",
+     "de": 848
+    },
+    {
+     "m": "bateau.",
+     "de": 859
+    }
+   ]
+  },
+  {
+   "de": 874,
+   "a": 927,
+   "mots": [
+    {
+     "m": "Un",
+     "de": 874
+    },
+    {
+     "m": "Princess",
+     "de": 883
+    },
+    {
+     "m": "de",
+     "de": 899
+    },
+    {
+     "m": "30",
+     "de": 905
+    },
+    {
+     "m": "mètres,",
+     "de": 913
+    }
+   ]
+  },
+  {
+   "de": 927,
+   "a": 948,
+   "mots": [
+    {
+     "m": "à",
+     "de": 927
+    },
+    {
+     "m": "Monaco.",
+     "de": 931
+    }
+   ]
+  },
+  {
+   "de": 948,
+   "a": 996,
+   "mots": [
+    {
+     "m": "Cinq",
+     "de": 948
+    },
+    {
+     "m": "cabines,",
+     "de": 959
+    },
+    {
+     "m": "et",
+     "de": 974
+    },
+    {
+     "m": "le",
+     "de": 981
+    },
+    {
+     "m": "jet-ski",
+     "de": 986
+    }
+   ]
+  },
+  {
+   "de": 996,
+   "a": 1015,
+   "mots": [
+    {
+     "m": "est",
+     "de": 996
+    },
+    {
+     "m": "compris.",
+     "de": 1006
+    }
+   ]
+  },
+  {
+   "de": 1015,
+   "a": 1069,
+   "mots": [
+    {
+     "m": "7",
+     "de": 1015
+    },
+    {
+     "m": "millions",
+     "de": 1030
+    },
+    {
+     "m": "700",
+     "de": 1043
+    },
+    {
+     "m": "000",
+     "de": 1053
+    },
+    {
+     "m": "euros.",
+     "de": 1059
+    }
+   ]
+  },
+  {
+   "de": 1069,
+   "a": 1090,
+   "mots": [
+    {
+     "m": "Le",
+     "de": 1069
+    },
+    {
+     "m": "jet.",
+     "de": 1078
+    }
+   ]
+  },
+  {
+   "de": 1090,
+   "a": 1125,
+   "mots": [
+    {
+     "m": "Pas",
+     "de": 1090
+    },
+    {
+     "m": "un",
+     "de": 1102
+    },
+    {
+     "m": "gros,",
+     "de": 1111
+    }
+   ]
+  },
+  {
+   "de": 1126,
+   "a": 1168,
+   "mots": [
+    {
+     "m": "un",
+     "de": 1126
+    },
+    {
+     "m": "Cirrus",
+     "de": 1131
+    },
+    {
+     "m": "Vision",
+     "de": 1145
+    },
+    {
+     "m": "Jet.",
+     "de": 1155
+    }
+   ]
+  },
+  {
+   "de": 1168,
+   "a": 1209,
+   "mots": [
+    {
+     "m": "Je",
+     "de": 1168
+    },
+    {
+     "m": "le",
+     "de": 1178
+    },
+    {
+     "m": "pilote",
+     "de": 1183
+    },
+    {
+     "m": "moi-même,",
+     "de": 1189
+    }
+   ]
+  },
+  {
+   "de": 1210,
+   "a": 1248,
+   "mots": [
+    {
+     "m": "la",
+     "de": 1210
+    },
+    {
+     "m": "formation",
+     "de": 1214
+    },
+    {
+     "m": "est",
+     "de": 1225
+    },
+    {
+     "m": "comprise,",
+     "de": 1234
+    }
+   ]
+  },
+  {
+   "de": 1248,
+   "a": 1289,
+   "mots": [
+    {
+     "m": "et",
+     "de": 1248
+    },
+    {
+     "m": "l'avion",
+     "de": 1255
+    },
+    {
+     "m": "a",
+     "de": 1267
+    },
+    {
+     "m": "son",
+     "de": 1273
+    },
+    {
+     "m": "propre",
+     "de": 1279
+    }
+   ]
+  },
+  {
+   "de": 1289,
+   "a": 1306,
+   "mots": [
+    {
+     "m": "parachute.",
+     "de": 1289
+    }
+   ]
+  },
+  {
+   "de": 1306,
+   "a": 1334,
+   "mots": [
+    {
+     "m": "3",
+     "de": 1306
+    },
+    {
+     "m": "millions.",
+     "de": 1320
+    }
+   ]
+  },
+  {
+   "de": 1334,
+   "a": 1361,
+   "mots": [
+    {
+     "m": "La",
+     "de": 1334
+    },
+    {
+     "m": "voiture.",
+     "de": 1342
+    }
+   ]
+  },
+  {
+   "de": 1361,
+   "a": 1416,
+   "mots": [
+    {
+     "m": "Ferrari",
+     "de": 1361
+    },
+    {
+     "m": "12Cilindri.",
+     "de": 1380
+    }
+   ]
+  },
+  {
+   "de": 1416,
+   "a": 1444,
+   "mots": [
+    {
+     "m": "12",
+     "de": 1416
+    },
+    {
+     "m": "cylindres.",
+     "de": 1424
+    }
+   ]
+  },
+  {
+   "de": 1444,
+   "a": 1525,
+   "mots": [
+    {
+     "m": "387",
+     "de": 1444
+    },
+    {
+     "m": "751",
+     "de": 1478
+    },
+    {
+     "m": "euros.",
+     "de": 1513
+    }
+   ]
+  },
+  {
+   "de": 1525,
+   "a": 1549,
+   "mots": [
+    {
+     "m": "La",
+     "de": 1525
+    },
+    {
+     "m": "montre.",
+     "de": 1535
+    }
+   ]
+  },
+  {
+   "de": 1549,
+   "a": 1636,
+   "mots": [
+    {
+     "m": "Richard",
+     "de": 1549
+    },
+    {
+     "m": "Mille",
+     "de": 1564
+    },
+    {
+     "m": "RM",
+     "de": 1588
+    },
+    {
+     "m": "65-01.",
+     "de": 1612
+    }
+   ]
+  },
+  {
+   "de": 1636,
+   "a": 1690,
+   "mots": [
+    {
+     "m": "385",
+     "de": 1636
+    },
+    {
+     "m": "000",
+     "de": 1671
+    },
+    {
+     "m": "euros.",
+     "de": 1675
+    }
+   ]
+  },
+  {
+   "de": 1690,
+   "a": 1719,
+   "mots": [
+    {
+     "m": "Le",
+     "de": 1690
+    },
+    {
+     "m": "prix",
+     "de": 1698
+    },
+    {
+     "m": "de",
+     "de": 1702
+    },
+    {
+     "m": "la",
+     "de": 1705
+    },
+    {
+     "m": "Ferrari.",
+     "de": 1709
+    }
+   ]
+  },
+  {
+   "de": 1719,
+   "a": 1744,
+   "mots": [
+    {
+     "m": "Au",
+     "de": 1719
+    },
+    {
+     "m": "poignet.",
+     "de": 1732
+    }
+   ]
+  },
+  {
+   "de": 1744,
+   "a": 1783,
+   "mots": [
+    {
+     "m": "Et",
+     "de": 1744
+    },
+    {
+     "m": "la",
+     "de": 1753
+    },
+    {
+     "m": "dernière",
+     "de": 1759
+    },
+    {
+     "m": "dépense.",
+     "de": 1764
+    }
+   ]
+  },
+  {
+   "de": 1783,
+   "a": 1820,
+   "mots": [
+    {
+     "m": "Une",
+     "de": 1783
+    },
+    {
+     "m": "grille",
+     "de": 1795
+    },
+    {
+     "m": "d'EuroMillions.",
+     "de": 1801
+    }
+   ]
+  },
+  {
+   "de": 1820,
+   "a": 1859,
+   "mots": [
+    {
+     "m": "2,50",
+     "de": 1820
+    },
+    {
+     "m": "euros.",
+     "de": 1852
+    }
+   ]
+  },
+  {
+   "de": 1859,
+   "a": 1879,
+   "mots": [
+    {
+     "m": "On",
+     "de": 1859
+    },
+    {
+     "m": "sait",
+     "de": 1864
+    },
+    {
+     "m": "jamais.",
+     "de": 1870
+    }
+   ]
+  },
+  {
+   "de": 1879,
+   "a": 1932,
+   "mots": [
+    {
+     "m": "Il",
+     "de": 1879
+    },
+    {
+     "m": "reste",
+     "de": 1890
+    },
+    {
+     "m": "54",
+     "de": 1900
+    },
+    {
+     "m": "millions.",
+     "de": 1916
+    }
+   ]
+  },
+  {
+   "de": 1932,
+   "a": 1973,
+   "mots": [
+    {
+     "m": "Je",
+     "de": 1932
+    },
+    {
+     "m": "les",
+     "de": 1946
+    },
+    {
+     "m": "file",
+     "de": 1950
+    },
+    {
+     "m": "à",
+     "de": 1954
+    },
+    {
+     "m": "qui ?",
+     "de": 1960
+    }
+   ]
+  }
+ ]
+}

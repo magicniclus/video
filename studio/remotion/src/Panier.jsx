@@ -1,0 +1,222 @@
+import React from 'react';
+import {AbsoluteFill, Audio, Img, OffthreadVideo, Sequence, staticFile, useCurrentFrame, interpolate, spring, Easing} from 'remotion';
+
+// Zones interdites : 12 % en haut, 22 % en bas (interface des applications)
+const HAUT = 232, BAS = 1920 - 424;
+const ease = Easing.bezier(0.4, 0, 0.2, 1);
+const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'};
+
+const eur = (v) => {
+  const ent = Math.floor(v + 1e-6), cts = Math.round((v - ent) * 100);
+  const s = String(ent).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+  return (cts ? `${s},${String(cts).padStart(2, '0')}` : s) + ' €';
+};
+const prixCourt = (v) => v >= 1e6 ? `${(v / 1e6).toLocaleString('fr-FR', {maximumFractionDigits: 1})} M€` : eur(v);
+
+const Polices = () => (
+  <style>{`
+    @font-face{font-family:'Anton';src:url(${staticFile('fonts/Anton.woff2')}) format('woff2');}
+    @font-face{font-family:'Inter';src:url(${staticFile('fonts/Inter.woff2')}) format('woff2');font-weight:100 900;}
+  `}</style>
+);
+
+// Média animé : plein écran recadré, ou image nette posée sur son propre fond flouté
+const Media = ({plan, f, n}) => {
+  const [x0, y0, z0, x1, y1, z1] = plan.mv || [0.5, 0.5, 1, 0.5, 0.5, 1];
+  const p = interpolate(f, [0, Math.max(n - 1, 1)], [0, 1], {...clamp, easing: Easing.bezier(0.3, 0, 0.5, 1)});
+  const x = x0 + (x1 - x0) * p, y = y0 + (y1 - y0) * p, z = z0 + (z1 - z0) * p;
+  const src = staticFile(plan.media);
+  const video = plan.media.endsWith('.mp4');
+  const pos = `${x * 100}% ${y * 100}%`;
+  if (video) {
+    return <AbsoluteFill style={{overflow: 'hidden'}}>
+      <OffthreadVideo src={src} muted style={{width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${z})`}} />
+    </AbsoluteFill>;
+  }
+  if (plan.mode === 'pose') {
+    return <AbsoluteFill style={{overflow: 'hidden', backgroundColor: '#000'}}>
+      <Img src={src} style={{position: 'absolute', inset: -80, width: 1240, height: 2080, objectFit: 'cover', filter: 'blur(38px) brightness(0.55)'}} />
+      <div style={{position: 'absolute', left: 0, right: 0, top: 470, height: 980, overflow: 'hidden', boxShadow: '0 30px 80px #000a'}}>
+        <Img src={src} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: pos, transform: `scale(${z})`, transformOrigin: pos}} />
+      </div>
+    </AbsoluteFill>;
+  }
+  return <AbsoluteFill style={{overflow: 'hidden'}}>
+    <Img src={src} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: pos, transform: `scale(${z})`, transformOrigin: pos}} />
+  </AbsoluteFill>;
+};
+
+const Voile = () => <AbsoluteFill style={{background: 'linear-gradient(#000b 0%, #0000 26%, #0000 52%, #000c 82%, #000e 100%)'}} />;
+
+const Compteur = ({tl, frame}) => {
+  const c = tl.marque.couleurs;
+  let val = tl.budget, actif = null;
+  for (const e of tl.etapes) {
+    if (frame >= e.f) {
+      const p = interpolate(frame, [e.f, e.f + 18], [0, 1], {...clamp, easing: ease});
+      val = e.avant + (e.apres - e.avant) * p;
+      if (p >= 1) val = e.apres;
+      actif = frame < e.f + 48 ? e : null;
+    }
+  }
+  const enBaisse = actif && frame < actif.f + 18;
+  const entree = spring({frame: frame - 170, fps: 30, config: {damping: 14}});
+  return <div style={{position: 'absolute', top: HAUT + 14, left: 48, right: 48, height: 124, display: 'flex', alignItems: 'center', justifyContent: 'space-between',
+    padding: '0 34px', background: c.fond + 'ee', border: `3px solid ${c.accent}`, borderRadius: 28, transform: `translateY(${(1 - entree) * -60}px)`, opacity: entree}}>
+    <span style={{fontFamily: 'Inter', fontWeight: 700, fontSize: 30, letterSpacing: 3, color: c.accent}}>RESTE</span>
+    <span style={{fontFamily: 'Anton', fontSize: 74, color: actif ? c.depense : c.texte, fontVariantNumeric: 'tabular-nums', transform: `scale(${enBaisse ? 1.04 : 1})`}}>{eur(enBaisse ? Math.round(val) : val)}</span>
+    {actif && <div style={{position: 'absolute', right: 30, top: 136, fontFamily: 'Inter', fontWeight: 800, fontSize: 44, color: c.depense,
+      background: c.fond + 'ee', padding: '6px 22px', borderRadius: 999, opacity: interpolate(frame, [actif.f, actif.f + 5, actif.f + 40, actif.f + 48], [0, 1, 1, 0], clamp)}}>− {eur(actif.prix)}</div>}
+  </div>;
+};
+
+const Etiquette = ({tl, plan, f}) => {
+  const c = tl.marque.couleurs, a = tl.achats[plan.achat];
+  const etape = tl.etapes.find((e) => e.achat === plan.achat);
+  const prixVisible = etape && plan.de + f >= etape.f;
+  const pop = prixVisible ? spring({frame: plan.de + f - etape.f, fps: 30, config: {damping: 11, stiffness: 180}}) : 0;
+  const entree = spring({frame: f, fps: 30, config: {damping: 16}});
+  return <div style={{position: 'absolute', left: 0, top: 1150, transform: `translateX(${(1 - entree) * -500}px)`, background: c.fond, borderLeft: `14px solid ${c.accent}`,
+    padding: '18px 34px 20px 30px', borderRadius: '0 22px 22px 0', maxWidth: 900}}>
+    <div style={{fontFamily: 'Inter', fontWeight: 700, fontSize: 44, color: c.texte}}>{a.court}</div>
+    {prixVisible && <div style={{fontFamily: 'Anton', fontSize: 78, color: c.accent, transform: `scale(${0.6 + 0.4 * pop})`, transformOrigin: 'left center', lineHeight: 1.15}}>{eur(a.prix)}</div>}
+  </div>;
+};
+
+const Badge = ({tl, texte, f, haut = 420}) => {
+  const c = tl.marque.couleurs, s = spring({frame: f, fps: 30, config: {damping: 12, stiffness: 170}});
+  if (f < 0) return null;
+  return <div style={{position: 'absolute', right: 48, top: haut, fontFamily: 'Inter', fontWeight: 800, fontSize: 46, color: c.fond, background: c.texte,
+    padding: '12px 28px', borderRadius: 16, transform: `scale(${s}) rotate(-2deg)`, transformOrigin: 'right center', boxShadow: '0 10px 30px #0008'}}>{texte}</div>;
+};
+
+const Abonnement = ({tl, frame, de, a}) => {
+  if (frame < de || frame > a) return null;
+  const c = tl.marque.couleurs;
+  const s = spring({frame: frame - de, fps: 30, config: {damping: 9, stiffness: 190}}) * interpolate(frame, [a - 7, a], [1, 0], clamp);
+  return <div style={{position: 'absolute', left: 48, top: 420, display: 'flex', alignItems: 'center', gap: 16, fontFamily: 'Inter', fontWeight: 800, fontSize: 42,
+    color: c.fond, background: c.accent, padding: '14px 30px 14px 22px', borderRadius: 999, transform: `scale(${s})`, transformOrigin: 'left center', boxShadow: '0 10px 30px #0008'}}>
+    <svg width="44" height="44" viewBox="0 0 24 24"><path fill={c.fond} d="M12 22a2.5 2.5 0 0 0 2.5-2.5h-5A2.5 2.5 0 0 0 12 22Zm7-6V11a7 7 0 0 0-5.5-6.84V3.5a1.5 1.5 0 0 0-3 0v.66A7 7 0 0 0 5 11v5l-2 2v1h18v-1l-2-2Z"/></svg>
+    Abonne-toi
+  </div>;
+};
+
+const SousTitres = ({tl, frame}) => {
+  const g = tl.sous_titres.find((s) => frame >= s.de && frame < s.a);
+  if (!g) return null;
+  const c = tl.marque.couleurs;
+  let courant = 0; g.mots.forEach((m, i) => { if (frame >= m.de) courant = i; });
+  return <div style={{position: 'absolute', left: 60, right: 60, top: 1322, height: 130, display: 'flex', flexWrap: 'wrap', justifyContent: 'center', alignItems: 'center', gap: '0 18px',
+    fontFamily: 'Inter', fontWeight: 800, fontSize: g.mots.map((m) => m.m).join(' ').length > 26 ? 52 : 62, lineHeight: 1.1, textAlign: 'center',
+    textShadow: '0 4px 14px #000, 0 0 4px #000'}}>
+    {g.mots.map((m, i) => <span key={i} style={{color: i === courant ? c.accent : c.texte, transform: `scale(${i === courant ? 1.06 : 1})`}}>{m.m}</span>)}
+  </div>;
+};
+
+const Petit = ({children, style}) => <div style={{position: 'absolute', fontFamily: 'Inter', fontWeight: 500, fontSize: 26, color: '#fff', opacity: 0.85, textShadow: '0 2px 6px #000', ...style}}>{children}</div>;
+
+const Accroche = ({tl, f}) => {
+  const c = tl.marque.couleurs;
+  const s1 = spring({frame: f - 2, fps: 30, config: {damping: 14}});
+  const s2 = spring({frame: f - 14, fps: 30, config: {damping: 12}});
+  const p = interpolate(f, [70, 120], [0, 1], {...clamp, easing: Easing.out(Easing.cubic)});
+  const montant = Math.round(tl.accroche.montant * p);
+  const boules = [10, 11, 20, 26];
+  return <AbsoluteFill style={{background: `radial-gradient(circle at 50% 42%, #3a2f10 0%, ${c.fond} 62%)`, alignItems: 'center', justifyContent: 'center'}}>
+    <div style={{position: 'absolute', top: 470, fontFamily: 'Inter', fontWeight: 700, fontSize: 30, letterSpacing: 8, color: c.accent, opacity: s1}}>RÉSULTAT DU TIRAGE</div>
+    <div style={{position: 'absolute', top: 540, fontFamily: 'Inter', fontWeight: 800, fontSize: 64, letterSpacing: 3, color: c.texte, opacity: s1, transform: `translateY(${(1 - s1) * 30}px)`}}>10 NOVEMBRE 2026</div>
+    <div style={{position: 'absolute', top: 650, fontFamily: 'Anton', fontSize: 150, color: c.accent, transform: `scale(${s2})`}}>EUROMILLIONS</div>
+    <div style={{position: 'absolute', top: 880, fontFamily: 'Anton', fontSize: 168, color: c.texte, fontVariantNumeric: 'tabular-nums', opacity: f >= 66 ? 1 : 0, whiteSpace: 'nowrap'}}>{eur(montant)}</div>
+    <div style={{position: 'absolute', top: 1120, fontFamily: 'Inter', fontWeight: 700, fontSize: 44, color: c.texte, opacity: interpolate(f, [84, 96], [0, 1], clamp)}}>1 seul ticket gagnant</div>
+  </AbsoluteFill>;
+};
+
+const CartePrix = ({tl, plan, f}) => {
+  const c = tl.marque.couleurs, a = tl.achats[plan.achat];
+  const s = spring({frame: f, fps: 30, config: {damping: 11, stiffness: 160}});
+  return <AbsoluteFill style={{background: `radial-gradient(circle at 50% 45%, #2a220c 0%, ${c.fond} 65%)`, alignItems: 'center', justifyContent: 'center'}}>
+    <div style={{position: 'absolute', top: 700, fontFamily: 'Inter', fontWeight: 700, fontSize: 54, color: c.texte, textAlign: 'center', width: 960}}>{a.court}</div>
+    <div style={{position: 'absolute', top: 800, fontFamily: 'Anton', fontSize: 150, color: c.accent, transform: `scale(${0.5 + 0.5 * s})`, whiteSpace: 'nowrap'}}>{eur(a.prix)}</div>
+  </AbsoluteFill>;
+};
+
+const Split = ({tl, plan, f}) => {
+  const c = tl.marque.couleurs, s = spring({frame: f, fps: 30, config: {damping: 15}});
+  const bloc = (src, nom, prix, haut, dx) => <div style={{position: 'absolute', left: 0, right: 0, top: haut, height: 500, overflow: 'hidden', transform: `translateX(${(1 - s) * dx}px)`, background: '#000'}}>
+    <Img src={staticFile(src)} style={{width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${1 + f * 0.0012})`}} />
+    <div style={{position: 'absolute', left: 0, bottom: 0, background: c.fond, borderLeft: `12px solid ${c.accent}`, padding: '10px 26px', borderRadius: '0 18px 0 0'}}>
+      <div style={{fontFamily: 'Inter', fontWeight: 700, fontSize: 34, color: c.texte}}>{nom}</div>
+      <div style={{fontFamily: 'Anton', fontSize: 66, color: c.accent, lineHeight: 1.1}}>{eur(prix)}</div>
+    </div>
+  </div>;
+  return <AbsoluteFill style={{background: c.fond}}>
+    {bloc(plan.haut, tl.achats[5].court, tl.achats[5].prix, 400, -1080)}
+    {bloc(plan.bas, tl.achats[4].court, tl.achats[4].prix, 912, 1080)}
+    <div style={{position: 'absolute', left: 440, top: 856, width: 200, height: 100, borderRadius: 999, background: c.accent, color: c.fond, fontFamily: 'Anton', fontSize: 64,
+      display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `scale(${s})`}}>≈</div>
+  </AbsoluteFill>;
+};
+
+const Revelation = ({tl, f, n}) => {
+  const c = tl.marque.couleurs;
+  const o = interpolate(f, [0, 14], [0, 100], {...clamp, easing: ease});
+  return <AbsoluteFill style={{background: c.fond, alignItems: 'center', justifyContent: 'center'}}>
+    <div style={{position: 'absolute', top: 760, left: 0, right: 0, height: 220, background: c.accent, clipPath: `inset(0 ${100 - o}% 0 0)`, display: 'flex', alignItems: 'center', justifyContent: 'center',
+      fontFamily: 'Anton', fontSize: 130, color: c.fond}}>DERNIER ACHAT</div>
+    <div style={{position: 'absolute', top: 1010, fontFamily: 'Anton', fontSize: 200, color: c.texte, opacity: interpolate(f, [14, 22], [0, 1], clamp)}}>?</div>
+  </AbsoluteFill>;
+};
+
+const Fin = ({tl, f}) => {
+  const c = tl.marque.couleurs;
+  const s = spring({frame: f - 8, fps: 30, config: {damping: 11}});
+  return <AbsoluteFill style={{background: `radial-gradient(circle at 50% 45%, #3a2f10 0%, ${c.fond} 62%)`, alignItems: 'center'}}>
+    <div style={{position: 'absolute', top: 560, fontFamily: 'Inter', fontWeight: 800, fontSize: 80, color: c.texte}}>{tl.fin_texte[0]}</div>
+    <div style={{position: 'absolute', top: 660, fontFamily: 'Anton', fontSize: 200, color: c.accent, transform: `scale(${s})`, whiteSpace: 'nowrap'}}>{tl.fin_texte[1]}</div>
+    <div style={{position: 'absolute', top: 950, fontFamily: 'Inter', fontWeight: 800, fontSize: 84, color: c.texte, opacity: interpolate(f, [50, 60], [0, 1], clamp)}}>{tl.fin_texte[2]}</div>
+    <div style={{position: 'absolute', top: 1110, fontFamily: 'Inter', fontWeight: 700, fontSize: 40, color: c.accent, letterSpacing: 4}}>PANIER N°{tl.numero}</div>
+  </AbsoluteFill>;
+};
+
+export const Panier = ({tl}) => {
+  const frame = useCurrentFrame();
+  if (!tl) return <AbsoluteFill style={{background: '#000'}} />;
+  const c = tl.marque.couleurs;
+  const abo = tl.plans.find((p) => p.abonnement);
+  const planCourant = tl.plans.find((p) => frame >= p.de && frame < p.a) || tl.plans[tl.plans.length - 1];
+  const habillage = !['accroche', 'fin'].includes(planCourant.scene);
+  return <AbsoluteFill style={{backgroundColor: c.fond}}>
+    <Polices />
+    {tl.plans.map((plan, i) => {
+      const n = plan.a - plan.de;
+      return <Sequence key={i} from={plan.de} durationInFrames={n} layout="none">
+        <Plan tl={tl} plan={plan} n={n} />
+      </Sequence>;
+    })}
+    {habillage && <Compteur tl={tl} frame={frame} />}
+    {habillage && planCourant.achat !== undefined && <div style={{position: 'absolute', right: 48, top: 1070, fontFamily: 'Inter', fontWeight: 800, fontSize: 38, color: c.texte,
+      background: c.fond + 'cc', padding: '6px 20px', borderRadius: 999}}>{planCourant.achat + 1}/{tl.nb}</div>}
+    {abo && <Abonnement tl={tl} frame={frame} de={abo.abonnement[0]} a={abo.abonnement[1]} />}
+    {planCourant.scene !== 'fin' && <SousTitres tl={tl} frame={frame} />}
+    <Audio src={staticFile(tl.voix)} />
+  </AbsoluteFill>;
+};
+
+const Plan = ({tl, plan, n}) => {
+  const f = useCurrentFrame();
+  if (plan.scene === 'accroche') return <Accroche tl={tl} f={f} />;
+  if (plan.scene === 'fin') return <Fin tl={tl} f={f} />;
+  if (plan.scene === 'prix') return <CartePrix tl={tl} plan={plan} f={f} />;
+  if (plan.scene === 'split') return <><Split tl={tl} plan={plan} f={f} /><Petit style={{right: 48, top: 1462}}>Source : {plan.credit}</Petit></>;
+  if (plan.scene === 'revelation') return <Revelation tl={tl} f={f} n={n} />;
+  const c = tl.marque.couleurs;
+  return <AbsoluteFill>
+    <Media plan={plan} f={f} n={n} />
+    <Voile />
+    {plan.type === 'produit' && plan.achat !== undefined && <Etiquette tl={tl} plan={plan} f={f} />}
+    {plan.type === 'ambiance' && <div style={{position: 'absolute', left: 48, top: 1462, fontFamily: 'Inter', fontWeight: 700, fontSize: 26, color: c.fond, background: '#ffffffcc', padding: '4px 14px', borderRadius: 8}}>Image d'illustration</div>}
+    {plan.texte && <div style={{position: 'absolute', left: 0, right: 0, top: 640, textAlign: 'center', fontFamily: 'Anton', fontSize: 120, color: c.texte, textShadow: '0 6px 24px #000'}}>{plan.texte}</div>}
+    {plan.badge && <Badge tl={tl} texte={plan.badge} f={plan.badge_a_f ? plan.de + f - plan.badge_a_f : f - 6} haut={plan.prix_a_f ? 520 : 420} />}
+    {plan.credit && <Petit style={{right: 48, top: 1466}}>Source : {plan.credit}</Petit>}
+  </AbsoluteFill>;
+};

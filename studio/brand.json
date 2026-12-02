@@ -2,8 +2,13 @@
   "nom_chaine": "",
   "phrase_ouverture": "",
   "phrase_fin": "Il reste {reste}. Je les file à qui ?",
-  "couleurs": { "fond": "#0B0B0C", "texte": "#FFFFFF", "accent": "#D4AF37", "depense": "#E5484D" },
-  "police_titres": "",
-  "police_texte": "",
+  "couleurs": {
+    "fond": "#0B0B0C",
+    "texte": "#FFFFFF",
+    "accent": "#D4AF37",
+    "depense": "#E5484D"
+  },
+  "police_titres": "Anton",
+  "police_texte": "Inter",
   "logo": null
 }

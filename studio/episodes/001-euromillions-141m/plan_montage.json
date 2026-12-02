@@ -1,0 +1,504 @@
+{
+ "note": "Rempli en regardant chaque média. Temps en secondes sur la voix coupée. mode: plein (recadrage plein écran) ou pose (image nette au centre sur son fond flouté, pour ne pas dépasser la résolution réelle). mv = [x0,y0,z0,x1,y1,z1] : point visé (0-1) et zoom, début -> fin.",
+ "plans": [
+  {
+   "t": 0.0,
+   "scene": "accroche",
+   "titre": "Accroche : résultat de tirage",
+   "bruitage": "impact + roulement de compteur"
+  },
+  {
+   "t": 5.9,
+   "media": "clips/monaco/casino-nuit.mp4",
+   "type": "ambiance",
+   "mode": "plein",
+   "mv": [
+    0.5,
+    0.5,
+    1.0,
+    0.5,
+    0.5,
+    1.08
+   ],
+   "texte": "Si c'était moi…",
+   "credit": "Mixkit",
+   "bruitage": "whoosh doux",
+   "titre": "Monaco, ambiance"
+  },
+  {
+   "t": 10.42,
+   "achat": 0,
+   "media": "appartement-1.jpg",
+   "type": "ambiance",
+   "mode": "pose",
+   "mv": [
+    0.74,
+    0.55,
+    1.0,
+    0.74,
+    0.42,
+    1.12
+   ],
+   "credit": "odeon.mc",
+   "bruitage": "whoosh",
+   "titre": "Tour Odéon, travelling vertical"
+  },
+  {
+   "t": 12.9,
+   "achat": 0,
+   "media": "appartement-2.jpg",
+   "type": "ambiance",
+   "mode": "pose",
+   "mv": [
+    0.3,
+    0.5,
+    1.0,
+    0.62,
+    0.5,
+    1.0
+   ],
+   "badge": "38e étage",
+   "credit": "odeon.mc",
+   "titre": "Vue depuis la terrasse, travelling horizontal"
+  },
+  {
+   "t": 14.04,
+   "achat": 0,
+   "media": "appartement-3.jpg",
+   "type": "ambiance",
+   "mode": "pose",
+   "mv": [
+    0.65,
+    0.5,
+    1.0,
+    0.3,
+    0.5,
+    1.0
+   ],
+   "badge": "600 m²",
+   "credit": "odeon.mc",
+   "titre": "Séjour vitré, travelling horizontal"
+  },
+  {
+   "t": 16.28,
+   "achat": 0,
+   "media": "appartement-4.jpg",
+   "type": "ambiance",
+   "mode": "pose",
+   "mv": [
+    0.5,
+    0.5,
+    1.0,
+    0.5,
+    0.5,
+    1.07
+   ],
+   "credit": "odeon.mc",
+   "titre": "Salon, zoom lent"
+  },
+  {
+   "t": 18.7,
+   "achat": 0,
+   "scene": "prix",
+   "prix": true,
+   "bruitage": "transaction + compteur",
+   "titre": "Carte prix : 55 000 000 €"
+  },
+  {
+   "t": 19.96,
+   "achat": 1,
+   "media": "chalet-1.jpg",
+   "type": "produit",
+   "mode": "plein",
+   "mv": [
+    0.42,
+    0.5,
+    1.12,
+    0.42,
+    0.5,
+    1.0
+   ],
+   "credit": "Leggett Prestige",
+   "bruitage": "whoosh",
+   "titre": "Chalet, extérieur : dézoom"
+  },
+  {
+   "t": 21.6,
+   "achat": 1,
+   "media": "clips/montagne/pistes-drone.mp4",
+   "type": "ambiance",
+   "mode": "plein",
+   "mv": [
+    0.5,
+    0.5,
+    1.0,
+    0.5,
+    0.5,
+    1.0
+   ],
+   "credit": "Mixkit",
+   "titre": "Pistes (extrait libre)"
+  },
+  {
+   "t": 22.76,
+   "achat": 1,
+   "media": "chalet-2.jpg",
+   "type": "produit",
+   "mode": "plein",
+   "mv": [
+    0.25,
+    0.5,
+    1.0,
+    0.62,
+    0.5,
+    1.0
+   ],
+   "badge": "6 niveaux",
+   "credit": "Leggett Prestige",
+   "titre": "Salon : travelling horizontal (mot « cinéma » : pas de photo du cinéma)"
+  },
+  {
+   "t": 24.7,
+   "achat": 1,
+   "media": "chalet-3.jpg",
+   "type": "produit",
+   "mode": "plein",
+   "mv": [
+    0.62,
+    0.5,
+    1.0,
+    0.4,
+    0.5,
+    1.0
+   ],
+   "credit": "Leggett Prestige",
+   "titre": "Piscine intérieure : travelling"
+  },
+  {
+   "t": 26.22,
+   "achat": 1,
+   "media": "chalet-4.jpg",
+   "type": "produit",
+   "mode": "pose",
+   "mv": [
+    0.55,
+    0.5,
+    1.0,
+    0.95,
+    0.9,
+    1.3
+   ],
+   "badge": "Baignoire dorée",
+   "prix_a": 27.26,
+   "credit": "Leggett Prestige",
+   "bruitage": "transaction + compteur",
+   "titre": "Zoom ciblé sur la baignoire dorée + prix"
+  },
+  {
+   "t": 28.28,
+   "achat": 2,
+   "media": "clips/monaco/port-vu-de-haut.mp4",
+   "type": "ambiance",
+   "mode": "plein",
+   "mv": [
+    0.5,
+    0.5,
+    1.0,
+    0.5,
+    0.5,
+    1.06
+   ],
+   "credit": "Mixkit",
+   "bruitage": "ambiance marine",
+   "titre": "Port de Monaco vu de haut"
+  },
+  {
+   "t": 31.6,
+   "achat": 2,
+   "media": "clips/mer/yacht-au-port.mp4",
+   "type": "ambiance",
+   "mode": "plein",
+   "mv": [
+    0.5,
+    0.5,
+    1.0,
+    0.5,
+    0.5,
+    1.0
+   ],
+   "badge": "5 cabines + jet-ski",
+   "credit": "Mixkit",
+   "titre": "Yacht à quai (extrait libre, pas le Princess)"
+  },
+  {
+   "t": 33.82,
+   "achat": 2,
+   "scene": "prix",
+   "prix": true,
+   "bruitage": "transaction + compteur",
+   "titre": "Carte prix : 7 700 000 €"
+  },
+  {
+   "t": 35.64,
+   "media": "clips/avion/jet-leger-piste.mp4",
+   "type": "ambiance",
+   "mode": "plein",
+   "mv": [
+    0.5,
+    0.5,
+    1.0,
+    0.5,
+    0.5,
+    1.1
+   ],
+   "credit": "Mixkit",
+   "abonnement": [
+    35.6,
+    37.4
+   ],
+   "bruitage": "pop discret (abonnement)",
+   "titre": "Jet léger + pastille Abonne-toi"
+  },
+  {
+   "t": 37.52,
+   "achat": 3,
+   "media": "cirrus-1.jpg",
+   "type": "produit",
+   "mode": "pose",
+   "mv": [
+    0.5,
+    0.5,
+    1.0,
+    0.5,
+    0.5,
+    1.1
+   ],
+   "credit": "Cirrus Aircraft",
+   "bruitage": "whoosh",
+   "titre": "Cirrus de l'annonce : zoom lent"
+  },
+  {
+   "t": 38.94,
+   "achat": 3,
+   "media": "cirrus-2.jpg",
+   "type": "ambiance",
+   "mode": "pose",
+   "mv": [
+    0.42,
+    0.5,
+    1.0,
+    0.6,
+    0.5,
+    1.0
+   ],
+   "credit": "Cirrus Aircraft",
+   "titre": "Vision Jet en vol (photo officielle)"
+  },
+  {
+   "t": 41.6,
+   "achat": 3,
+   "media": "cirrus-3.jpg",
+   "type": "ambiance",
+   "mode": "pose",
+   "mv": [
+    0.7,
+    0.5,
+    1.0,
+    0.8,
+    0.4,
+    1.1
+   ],
+   "badge": "Parachute intégré",
+   "badge_a": 42.96,
+   "credit": "Cirrus Aircraft",
+   "titre": "Parachute : incrustation sur le mot"
+  },
+  {
+   "t": 43.54,
+   "achat": 3,
+   "media": "cirrus-1.jpg",
+   "type": "produit",
+   "mode": "pose",
+   "mv": [
+    0.5,
+    0.5,
+    1.1,
+    0.5,
+    0.5,
+    1.0
+   ],
+   "prix_a": 43.54,
+   "credit": "Cirrus Aircraft",
+   "bruitage": "transaction + compteur",
+   "titre": "Prix : 3 131 909 € (la voix dit « 3 millions »)"
+  },
+  {
+   "t": 44.46,
+   "achat": 4,
+   "media": "ferrari-1.jpg",
+   "type": "produit",
+   "mode": "pose",
+   "mv": [
+    0.4,
+    0.55,
+    1.0,
+    0.6,
+    0.55,
+    1.0
+   ],
+   "credit": "Ferrari",
+   "bruitage": "moteur V12 bref",
+   "titre": "Ferrari : travelling horizontal"
+  },
+  {
+   "t": 46.0,
+   "achat": 4,
+   "media": "ferrari-2.jpg",
+   "type": "produit",
+   "mode": "pose",
+   "mv": [
+    0.58,
+    0.5,
+    1.0,
+    0.58,
+    0.5,
+    1.12
+   ],
+   "credit": "Ferrari",
+   "titre": "Face avant : zoom"
+  },
+  {
+   "t": 47.2,
+   "achat": 4,
+   "media": "ferrari-3.jpg",
+   "type": "produit",
+   "mode": "pose",
+   "mv": [
+    0.86,
+    0.6,
+    1.0,
+    0.86,
+    0.5,
+    1.1
+   ],
+   "badge": "V12 - 830 ch",
+   "credit": "Ferrari",
+   "titre": "Vue du V12 + incrustation"
+  },
+  {
+   "t": 48.14,
+   "achat": 4,
+   "media": "ferrari-1.jpg",
+   "type": "produit",
+   "mode": "pose",
+   "mv": [
+    0.5,
+    0.55,
+    1.12,
+    0.5,
+    0.55,
+    1.0
+   ],
+   "prix_a": 48.14,
+   "credit": "Ferrari",
+   "bruitage": "transaction + compteur",
+   "titre": "Prix : 387 751 €"
+  },
+  {
+   "t": 50.84,
+   "achat": 5,
+   "media": "montre-1.jpg",
+   "type": "produit",
+   "mode": "pose",
+   "mv": [
+    0.5,
+    0.5,
+    1.0,
+    0.5,
+    0.42,
+    1.18
+   ],
+   "credit": "Wristler",
+   "bruitage": "clic mécanique",
+   "titre": "Montre : zoom sur le cadran"
+  },
+  {
+   "t": 52.4,
+   "achat": 5,
+   "media": "montre-2.jpg",
+   "type": "produit",
+   "mode": "pose",
+   "mv": [
+    0.45,
+    0.5,
+    1.0,
+    0.6,
+    0.5,
+    1.0
+   ],
+   "credit": "Wristler",
+   "titre": "Trois-quarts : travelling"
+  },
+  {
+   "t": 54.52,
+   "achat": 5,
+   "media": "montre-3.jpg",
+   "type": "produit",
+   "mode": "pose",
+   "mv": [
+    0.5,
+    0.5,
+    1.1,
+    0.5,
+    0.5,
+    1.0
+   ],
+   "prix_a": 54.52,
+   "credit": "Wristler",
+   "bruitage": "transaction + compteur",
+   "titre": "Profil + prix : 385 000 €"
+  },
+  {
+   "t": 56.32,
+   "achat": 5,
+   "scene": "split",
+   "haut": "montre-1.jpg",
+   "bas": "ferrari-2.jpg",
+   "credit": "Wristler / Ferrari",
+   "bruitage": "impact léger",
+   "titre": "Écran divisé montre / Ferrari, deux prix côte à côte"
+  },
+  {
+   "t": 58.14,
+   "scene": "revelation",
+   "titre": "Révélation : « Dernier achat » (masque animé)",
+   "bruitage": "montée de tension"
+  },
+  {
+   "t": 59.44,
+   "achat": 6,
+   "media": "grille-1.jpg",
+   "type": "produit",
+   "mode": "pose",
+   "mv": [
+    0.35,
+    0.5,
+    1.0,
+    0.62,
+    0.5,
+    1.0
+   ],
+   "prix_a": 60.66,
+   "credit": "FDJ",
+   "bruitage": "pop d'humour + compteur",
+   "titre": "Grille EuroMillions : 2,50 €"
+  },
+  {
+   "t": 62.64,
+   "scene": "fin",
+   "titre": "Fin : reste + question",
+   "bruitage": "impact final"
+  }
+ ],
+ "fin": 66.4
+}
