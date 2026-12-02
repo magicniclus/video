@@ -188,11 +188,11 @@
     0.9,
     1.3
    ],
-   "badge": "Baignoire dorée",
    "prix_a": 27.26,
    "credit": "Leggett Prestige",
    "bruitage": "transaction + compteur",
-   "titre": "Zoom ciblé sur la baignoire dorée + prix"
+   "titre": "Zoom ciblé sur la baignoire dorée + prix",
+   "etiquette_haut": 500
   },
   {
    "t": 28.28,
@@ -491,7 +491,8 @@
    "prix_a": 60.66,
    "credit": "FDJ",
    "bruitage": "pop d'humour + compteur",
-   "titre": "Grille EuroMillions : 2,50 €"
+   "titre": "Grille EuroMillions : 2,50 €",
+   "etiquette_haut": 500
   },
   {
    "t": 62.64,

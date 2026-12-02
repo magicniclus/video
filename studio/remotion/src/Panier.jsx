@@ -76,7 +76,7 @@ const Etiquette = ({tl, plan, f}) => {
   const prixVisible = etape && plan.de + f >= etape.f;
   const pop = prixVisible ? spring({frame: plan.de + f - etape.f, fps: 30, config: {damping: 11, stiffness: 180}}) : 0;
   const entree = spring({frame: f, fps: 30, config: {damping: 16}});
-  return <div style={{position: 'absolute', left: 0, top: 1150, transform: `translateX(${(1 - entree) * -500}px)`, background: c.fond, borderLeft: `14px solid ${c.accent}`,
+  return <div style={{position: 'absolute', left: 0, top: plan.etiquette_haut || 1150, transform: `translateX(${(1 - entree) * -500}px)`, background: c.fond, borderLeft: `14px solid ${c.accent}`,
     padding: '18px 34px 20px 30px', borderRadius: '0 22px 22px 0', maxWidth: 900}}>
     <div style={{fontFamily: 'Inter', fontWeight: 700, fontSize: 44, color: c.texte}}>{a.court}</div>
     {prixVisible && <div style={{fontFamily: 'Anton', fontSize: 78, color: c.accent, transform: `scale(${0.6 + 0.4 * pop})`, transformOrigin: 'left center', lineHeight: 1.15}}>{eur(a.prix)}</div>}
