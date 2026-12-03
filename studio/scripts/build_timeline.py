@@ -4,22 +4,66 @@ usage: build_timeline.py <dossier_episode>"""
 import json, sys, os, re
 ep = sys.argv[1].rstrip("/"); FPS = 30
 P = json.load(open(f"{ep}/panier.json")); M = json.load(open(f"{ep}/plan_montage.json"))
-T = json.load(open(f"{ep}/sortie/transcription_brute.json"))["mots"]
+TR = json.load(open(f"{ep}/sortie/transcription_brute.json")); T = TR["mots"]
+if not os.path.exists(f"{ep}/sortie/transcription_brute.json"): sys.exit("pas de transcription")
 brand = json.load(open(os.path.join(os.path.dirname(ep.rstrip("/")), "..", "brand.json")))
-achats = [dict(nom=a["nom"], prix=a["prix"]) for a in P["achats"]] + [dict(nom=P["objet_mystere"]["nom"], prix=P["objet_mystere"]["prix"])]
+achats = [dict(nom=a["nom"], prix=a["prix"], **({"court": a["court"]} if "court" in a else {})) for a in P["achats"]]
+if P.get("objet_mystere", {}).get("nom"): achats.append(dict(nom=P["objet_mystere"]["nom"], prix=P["objet_mystere"]["prix"]))
 NOMS = ["Appartement, Tour Odéon", "Chalet Courchevel 1850", "Yacht Princess 30M", "Cirrus Vision Jet G2+", "Ferrari 12Cilindri", "Richard Mille RM 65-01", "Grille EuroMillions"]
-for a, n in zip(achats, NOMS): a["court"] = n
+for a, n in zip(achats, NOMS): a.setdefault("court", n)
 def fr(x): return int(round(x * FPS))
+import difflib, unicodedata
+# sous-titres : recolle apostrophes et traits d'union, corrige les noms propres, groupes de 3 à 5 mots
+def norm(w):
+    w = unicodedata.normalize("NFD", w.lower())
+    return re.sub(r"[^a-z0-9]", "", "".join(c for c in w if unicodedata.category(c) != "Mn"))
+mots = []
+for w in T:
+    m = w["mot"]
+    if mots and (m[:1] in "'-,?"): mots[-1]["mot"] += m; mots[-1]["fin"] = w["fin"]
+    else: mots.append(dict(w))
+# texte réellement prononcé (ponctué, noms propres justes) : chaque mot reçoit l'horodatage du mot reconnu
+ref = open(f"{ep}/texte_prononce.txt", encoding="utf-8").read().replace(" ?", "§?").replace(" :", "§:").split()
+ref = [r.replace("§", "\u00a0") for r in ref]
+sm = difflib.SequenceMatcher(None, [norm(m["mot"]) for m in mots], [norm(r) for r in ref], autojunk=False)
+fus = []
+for tag, i1, i2, j1, j2 in sm.get_opcodes():
+    if tag == "equal":
+        for k in range(i2 - i1): fus.append(dict(mot=ref[j1 + k], debut=mots[i1 + k]["debut"], fin=mots[i1 + k]["fin"]))
+    elif j2 > j1:
+        t0 = mots[i1]["debut"] if i2 > i1 else fus[-1]["fin"]; t1 = mots[i2 - 1]["fin"] if i2 > i1 else t0 + 0.2; n = j2 - j1
+        for k in range(n): fus.append(dict(mot=ref[j1 + k], debut=t0 + (t1 - t0) * k / n, fin=t0 + (t1 - t0) * (k + 1) / n))
+# instants désignés par un mot du texte : "sur" (+ "occ", "fin", "dec") -> secondes sur la voix
+def instant(v):
+    if not isinstance(v, dict): return v
+    cible = [norm(x) for x in v["sur"].split()]
+    n = [norm(w["mot"]) for w in fus]; vus = 0
+    for a in range(len(n) - len(cible) + 1):
+        if all(n[a + b] == cible[b] or (b == 0 and n[a + b].endswith(cible[b]) and len(cible[b]) > 3) for b in range(len(cible))):
+            vus += 1
+            if vus == v.get("occ", 1):
+                w = fus[a + len(cible) - 1] if v.get("fin") else fus[a]
+                return round((w["fin"] if v.get("fin") else w["debut"]) + v.get("dec", 0), 3)
+    sys.exit(f"déclencheur introuvable dans la voix : {v}")
+M["fin"] = instant(M["fin"])
+for pl in M["plans"]:
+    for cle in ("t", "prix_a", "badge_a"):
+        if cle in pl: pl[cle] = instant(pl[cle])
+    if "abonnement" in pl: pl["abonnement"] = [instant(x) for x in pl["abonnement"]]
+    if "t" not in pl: sys.exit(f"plan sans instant : {pl}")
 plans, fin = M["plans"], M["fin"]
 # instants de prix par achat -> étapes du compteur
-etapes, reste = [], P["budget"]
+CP = P.get("compteur", dict(sens="descend", libelle="RESTE", depart=P["budget"]))
+monte = CP["sens"] == "monte"
+etapes, reste = [], CP["depart"]
 for i, pl in enumerate(plans):
     t = pl.get("prix_a", pl["t"] if pl.get("prix") else None)
     if t is not None and not any(e["achat"] == pl["achat"] for e in etapes):
-        avant = reste; reste = round(reste - achats[pl["achat"]]["prix"], 2)
+        avant = reste; reste = round(reste + (1 if monte else -1) * achats[pl["achat"]]["prix"], 2)
         etapes.append(dict(achat=pl["achat"], f=fr(t), avant=avant, apres=reste, prix=achats[pl["achat"]]["prix"]))
 total = round(sum(a["prix"] for a in achats), 2)
-assert abs(reste - (P["budget"] - total)) < 0.001 and reste > 0, "reste incohérent"
+assert abs(reste - (CP["depart"] + total if monte else P["budget"] - total)) < 0.001 and reste > 0 and total <= P["budget"], "compteur incohérent"
+assert len(etapes) == len(achats), "un achat n'a pas d'instant de prix"
 out_plans = []
 for i, pl in enumerate(plans):
     d = dict(pl); d["de"] = fr(pl["t"]); d["a"] = fr(plans[i + 1]["t"] if i + 1 < len(plans) else fin)
@@ -31,27 +75,6 @@ for i, pl in enumerate(plans):
     for k in ("haut", "bas"):
         if k in d: d[k] = f"ep/{os.path.basename(ep)}/sortie/medias/{d[k]}"
     out_plans.append(d)
-# sous-titres : recolle apostrophes et traits d'union, corrige les noms propres, groupes de 3 à 5 mots
-import difflib, unicodedata
-def norm(w):
-    w = unicodedata.normalize("NFD", w.lower())
-    return re.sub(r"[^a-z0-9]", "", "".join(c for c in w if unicodedata.category(c) != "Mn"))
-mots = []
-for w in T:
-    m = w["mot"]
-    if mots and (m[:1] in "'-,?"): mots[-1]["mot"] += m; mots[-1]["fin"] = w["fin"]
-    else: mots.append(dict(w))
-# texte réellement prononcé (ponctué, noms propres justes) : chaque mot reçoit l'horodatage du mot reconnu
-ref = open(f"{ep}/texte_prononce.txt", encoding="utf-8").read().replace(" ?", "§?").split()
-ref = [r.replace("§", "\u00a0") for r in ref]
-sm = difflib.SequenceMatcher(None, [norm(m["mot"]) for m in mots], [norm(r) for r in ref], autojunk=False)
-fus = []
-for tag, i1, i2, j1, j2 in sm.get_opcodes():
-    if tag == "equal":
-        for k in range(i2 - i1): fus.append(dict(mot=ref[j1 + k], debut=mots[i1 + k]["debut"], fin=mots[i1 + k]["fin"]))
-    elif j2 > j1:
-        t0 = mots[i1]["debut"] if i2 > i1 else fus[-1]["fin"]; t1 = mots[i2 - 1]["fin"] if i2 > i1 else t0 + 0.2; n = j2 - j1
-        for k in range(n): fus.append(dict(mot=ref[j1 + k], debut=t0 + (t1 - t0) * k / n, fin=t0 + (t1 - t0) * (k + 1) / n))
 groupes, g = [], []
 for j, w in enumerate(fus):
     g.append(w); f = w["mot"][-1:]
@@ -62,9 +85,14 @@ st = [dict(de=fr(g[0]["debut"]), a=fr(g[-1]["fin"]) + 4, mots=[dict(m=w["mot"], 
 for a, b in zip(st, st[1:]): a["a"] = min(max(a["a"], b["de"] - 1), b["de"])
 def parle(v):
     return f"{int(v // 1_000_000)} millions"
+aff = {**brand.get("affichage", {}), **P.get("affichage", {})}
+if aff: brand["affichage"] = aff
+accroche = P["accroche_ecran"] if "accroche_ecran" in P else dict(date="10 novembre 2026", jeu="EuroMillions", montant=P["budget"])
+fin_texte = P.get("fin_ecran") or ["Il reste", parle(reste) + ".", "Je les file à qui ?"]
+entree = next((d["a"] for d in out_plans if d.get("scene") in ("accroche", "montant")), 170) if "compteur" in P else 170
 tl = dict(fps=FPS, largeur=1080, hauteur=1920, duree=fr(fin), marque=brand, numero=P["numero"], budget=P["budget"], achats=achats, nb=len(achats),
-          etapes=etapes, reste=reste, reste_parle=parle(reste), accroche=dict(date="10 novembre 2026", jeu="EuroMillions", montant=P["budget"]),
-          fin_texte=["Il reste", parle(reste) + ".", "Je les file à qui ?"], voix=f"ep/{os.path.basename(ep)}/sortie/voix.wav", plans=out_plans, sous_titres=st)
+          etapes=etapes, reste=reste, reste_parle=parle(reste), accroche=accroche, fin_texte=fin_texte, compteur=dict(CP, entree=entree), provisoire=bool(TR.get("provisoire")),
+          **({"fin_question_f": fr(instant(P["fin_question"]))} if "fin_question" in P else {}), voix=f"ep/{os.path.basename(ep)}/sortie/voix.wav", plans=out_plans, sous_titres=st)
 json.dump(tl, open(f"{ep}/sortie/timeline.json", "w"), ensure_ascii=False, indent=1)
 print("plans", len(out_plans), "| durée", fin, "s | reste", reste, "| étapes", [(e["achat"], e["f"] / FPS, e["apres"]) for e in etapes])
 print(" / ".join(" ".join(w["m"] for w in g["mots"]) for g in st))

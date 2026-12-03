@@ -13,7 +13,7 @@ def image(i_pl):
     if "prix_a_f" in pl: f = min(pl["a"] - 2, pl["prix_a_f"] + 22)
     if "badge_a_f" in pl: f = min(pl["a"] - 2, pl["badge_a_f"] + 12)
     if "abonnement" in pl: f = pl["abonnement"][0] + 20
-    if pl.get("scene") in ("prix", "accroche", "fin"): f = pl["a"] - 4
+    if pl.get("scene") in ("prix", "accroche", "fin", "montant", "carton"): f = pl["a"] - 4
     out = f"{vig}/plan-{i + 1:02d}.png"
     cmd = ["npx", "remotion", "still", "src/index.jsx", "Panier", out, "--props=props.json", f"--frame={f}", "--scale=0.3334", "--log=error"]
     for essai in range(3):  # un navigateur qui ne répond pas est relancé au lieu de bloquer la planche
@@ -24,7 +24,7 @@ def image(i_pl):
     return out, f
 with ThreadPoolExecutor(3) as ex: res = list(ex.map(image, enumerate(tl["plans"])))
 def val(frame):
-    v = tl["budget"]
+    v = tl.get("compteur", {}).get("depart", tl["budget"])
     for e in tl["etapes"]:
         if frame >= e["f"]: v = e["apres"]
     s = f"{v:,.2f}".replace(",", " ").replace(".", ",")
@@ -50,8 +50,8 @@ h1{{font-size:30px;margin:0 0 6px}}p{{margin:0 0 18px;color:#bbb;font-size:18px}
 .c{{background:#1c1c1e;border-radius:10px;padding:8px;font-size:14px}}.c img{{width:100%;border-radius:6px;display:block}}.n{{font-weight:700;margin:6px 0 2px;font-size:15px}}
 .h{{color:#D4AF37;font-weight:700;margin-bottom:4px}}.t{{font-size:11px;padding:1px 6px;border-radius:4px;background:#444;float:right}}.PRODUIT{{background:#1f6f3f}}.ILLUSTRATION{{background:#7a5a12}}
 .x{{color:#ff8a8a;font-weight:700}}</style>
-<h1>Storyboard · Panier n°{tl['numero']} · {tl['duree'] / fps:.1f} s · {len(tl['plans'])} plans · reste {val(tl['duree'])}</h1>
-<p>Calé sur la voix réellement prononcée dans le fichier fourni. Vert = image du bien, ocre = image d'illustration, gris = animation de la chaîne.</p><div class=g>{cartes}</div>"""
+<h1>Storyboard · Panier n°{tl['numero']} · {tl['duree'] / fps:.1f} s · {len(tl['plans'])} plans · compteur final {val(tl['duree'])}</h1>
+<p>{'MINUTAGE PROVISOIRE : voix non reçue, durées estimées d’après le texte. Les plans sont accrochés aux mots et se recaleront seuls sur la vraie voix.' if tl.get('provisoire') else 'Calé sur la voix réellement prononcée dans le fichier fourni.'} Vert = image du bien, ocre = image d'illustration, gris = animation de la chaîne.</p><div class=g>{cartes}</div>"""
 open(f"{ep}/sortie/storyboard.html", "w").write(page)
 js = f"""const {{chromium}}=require(process.env.PLAYWRIGHT_MODULE||'playwright');(async()=>{{const b=await chromium.launch();const p=await b.newPage({{viewport:{{width:2488,height:1000}}}});
 await p.goto('file://{ep}/sortie/storyboard.html');await p.waitForTimeout(800);await p.screenshot({{path:'{ep}/sortie/storyboard.png',fullPage:true}});await b.close();}})();"""

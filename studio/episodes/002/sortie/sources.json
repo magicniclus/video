@@ -1,0 +1,108 @@
+[
+ {
+  "achat": "Range Rover SV Ultra",
+  "prix": 281045,
+  "page": "https://www.rangerover.com/fr-fr/range-rover/models-and-specifications.html",
+  "images": [
+   "range-1.jpg",
+   "range-2.jpg"
+  ],
+  "credit": "rangerover.com",
+  "verifie_le": "2026-12-03",
+  "page_images": "https://www.rangerover.com/fr-fr/range-rover/sv-ultra.html"
+ },
+ {
+  "achat": "Ferrari 12Cilindri Spider",
+  "prix": 650000,
+  "page": "https://preowned.ferrari.com/en-US/a/europe/used-ferrari/france/charles-pozzi-paris/ferrari-12cilindri-spider/IljixbcgVnJGsKsQfDGsrt4f0NLCQbze22fZXhWL4LmdvHtZmF9qzLe2jwj8EvueuIYTHSfd%2FxZMuEH%2FtPf5Dh%2B37ulmL3QXbDGMFblGEQ%3D%3D",
+  "images": [
+   "spider-1.jpg",
+   "spider-2.jpg"
+  ],
+  "credit": "Ferrari Approved",
+  "verifie_le": "2026-12-03"
+ },
+ {
+  "achat": "Robe Schiaparelli Stingray",
+  "prix": 45000,
+  "page": "https://schiaparelli.com/collections/robes-du-soir/products/s1wgw2f6dr0052ta2003999?country=FR",
+  "images": [
+   "robe-1.jpg",
+   "robe-3.jpg",
+   "robe-2.jpg"
+  ],
+  "credit": "schiaparelli.com",
+  "verifie_le": "2026-12-03"
+ },
+ {
+  "achat": "Hermès Birkin 35 Himalaya",
+  "prix": 165000,
+  "page": "https://www.collectorsquare.com/sacs/hermes/birkin/sac-a-main-hermes-birkin-35-cm-himalaya-en-crocodile-niloticus-blanc-421585.html",
+  "images": [
+   "birkin-1.jpg",
+   "birkin-2.jpg"
+  ],
+  "credit": "Collector Square",
+  "verifie_le": "2026-12-03",
+  "note": "page lue par requête simple ; le navigateur automatique reçoit un refus 403, preuve en texte (preuves/birkin.txt)"
+ },
+ {
+  "achat": "Tiffany, Bird on a Rock",
+  "prix": 510000,
+  "page": "https://www.tiffany.fr/jewelry/necklaces-pendants/schlumberger-bird-on-a-rock-platinum-and-18k-yellow-gold-rubellite-tourmaline-necklaces-pendants-1053685379.html",
+  "images": [
+   "collier-1.jpg"
+  ],
+  "credit": "tiffany.fr",
+  "verifie_le": "2026-12-03",
+  "note": "collier-2.jpg : recadrage de collier-1.jpg, fond blanc de la photo prolongé vers le bas (aucun élément ajouté)"
+ },
+ {
+  "achat": "Escalier de la tour Eiffel",
+  "prix": 450160,
+  "page": "https://www.artcurial.com/ventes/6529/lots/31-a",
+  "images": [
+   "escalier-1.jpg",
+   "escalier-2.jpg"
+  ],
+  "credit": "Artcurial",
+  "verifie_le": "2026-12-03"
+ },
+ {
+  "achat": "Domaine viticole, Var",
+  "prix": 4770000,
+  "page": "https://www.vineatransaction.com/fr/une-propriete-unique-avec-chapelle-dinspiration-gothique",
+  "images": [
+   "domaine-1.jpg",
+   "domaine-3.jpg",
+   "domaine-2.jpg",
+   "domaine-4.jpg"
+  ],
+  "credit": "Vinea Transaction",
+  "verifie_le": "2026-12-03"
+ },
+ {
+  "achat": "rappel épisode 1",
+  "images": [
+   "odeon-1.jpg"
+  ],
+  "credit": "odeon.mc",
+  "page": "https://www.odeon.mc/fr/residences"
+ },
+ {
+  "achat": "rappel épisode 1",
+  "images": [
+   "ferrari-rouge-1.jpg"
+  ],
+  "credit": "ferrari.com"
+ },
+ {
+  "achat": "illustration tour Eiffel",
+  "images": [
+   "tour-eiffel-1.jpg"
+  ],
+  "credit": "Artcurial (photo d'archive BnF publiée sur la page du lot)",
+  "page": "https://www.artcurial.com/ventes/6529/lots/31-a",
+  "note": "Wikimedia et Mixkit ont refusé les téléchargements (429) ; photo d'archive du lot utilisée à la place"
+ }
+]

@@ -50,7 +50,8 @@ const Voile = () => <AbsoluteFill style={{background: 'linear-gradient(#000b 0%,
 
 const Compteur = ({tl, frame, etape}) => {
   const c = tl.marque.couleurs;
-  let val = tl.budget, actif = null;
+  const cp = tl.compteur || {sens: 'descend', libelle: 'RESTE', depart: tl.budget, entree: 170};
+  let val = cp.depart, actif = null;
   for (const e of tl.etapes) {
     if (frame >= e.f) {
       const p = interpolate(frame, [e.f, e.f + 18], [0, 1], {...clamp, easing: ease});
@@ -60,16 +61,16 @@ const Compteur = ({tl, frame, etape}) => {
     }
   }
   const enBaisse = actif && frame < actif.f + 18;
-  const entree = spring({frame: frame - 170, fps: 30, config: {damping: 14}});
+  const entree = spring({frame: frame - cp.entree, fps: 30, config: {damping: 14}});
   return <div style={{position: 'absolute', top: HAUT + 14, left: 48, right: 48, height: 136, display: 'flex', alignItems: 'center', justifyContent: 'space-between',
     padding: '0 34px 16px', background: c.fond + 'ee', border: `3px solid ${c.accent}`, borderRadius: 28, transform: `translateY(${(1 - entree) * -60}px)`, opacity: entree}}>
-    <span style={{fontFamily: 'Inter', fontWeight: 700, fontSize: 30, letterSpacing: 3, color: c.accent}}>RESTE</span>
+    <span style={{fontFamily: 'Inter', fontWeight: 700, fontSize: 30, letterSpacing: 3, color: c.accent}}>{cp.libelle}</span>
     <div style={{position: 'absolute', left: 34, right: 34, bottom: 16, height: 8, display: 'flex', gap: 8}}>
       {tl.achats.map((_, i) => <div key={i} style={{flex: 1, borderRadius: 4, background: i < etape ? c.accent : '#ffffff2e'}} />)}
     </div>
     <span style={{fontFamily: 'Anton', fontSize: 74, color: actif ? c.depense : c.texte, fontVariantNumeric: 'tabular-nums', transform: `scale(${enBaisse ? 1.04 : 1})`}}>{eur(enBaisse ? Math.round(val) : val)}</span>
     {actif && <div style={{position: 'absolute', right: 30, top: 148, fontFamily: 'Inter', fontWeight: 800, fontSize: 44, color: c.depense,
-      background: c.fond + 'ee', padding: '6px 22px', borderRadius: 999, opacity: interpolate(frame, [actif.f, actif.f + 5, actif.f + 40, actif.f + 48], [0, 1, 1, 0], clamp)}}>− {eur(actif.prix)}</div>}
+      background: c.fond + 'ee', padding: '6px 22px', borderRadius: 999, opacity: interpolate(frame, [actif.f, actif.f + 5, actif.f + 40, actif.f + 48], [0, 1, 1, 0], clamp)}}>{cp.sens === 'monte' ? '+' : '−'} {eur(actif.prix)}</div>}
   </div>;
 };
 
@@ -134,6 +135,26 @@ const Accroche = ({tl, f}) => {
   </AbsoluteFill>;
 };
 
+// Accroche courte : le montant seul, plein écran, puis le nom de la chaîne
+const Montant = ({tl, f}) => {
+  const c = tl.marque.couleurs;
+  const s = spring({frame: f - 1, fps: 30, config: {damping: 13, stiffness: 150}});
+  return <AbsoluteFill style={{background: `radial-gradient(circle at 50% 46%, #3a2f10 0%, ${c.fond} 62%)`, alignItems: 'center'}}>
+    <div style={{position: 'absolute', top: 700, fontFamily: 'Inter', fontWeight: 700, fontSize: 32, letterSpacing: 7, color: c.accent, opacity: s}}>{tl.accroche.surtitre}</div>
+    <div style={{position: 'absolute', top: 780, fontFamily: 'Anton', fontSize: 168, color: c.texte, fontVariantNumeric: 'tabular-nums', whiteSpace: 'nowrap', transform: `scale(${0.7 + 0.3 * s})`}}>{eur(tl.accroche.montant)}</div>
+    {tl.marque.nom_chaine && <div style={{position: 'absolute', top: 1040, fontFamily: 'Inter', fontWeight: 700, fontSize: 34, letterSpacing: 6, color: c.texte, opacity: 0.8 * interpolate(f, [12, 22], [0, 1], clamp)}}>{tl.marque.nom_chaine.toUpperCase()}</div>}
+  </AbsoluteFill>;
+};
+
+// Carton de transition : une ligne en très grand sur le fond de la chaîne
+const Carton = ({tl, plan, f}) => {
+  const c = tl.marque.couleurs, o = interpolate(f, [0, 10], [0, 100], {...clamp, easing: ease});
+  return <AbsoluteFill style={{background: `radial-gradient(circle at 50% 46%, #2a220c 0%, ${c.fond} 65%)`, alignItems: 'center'}}>
+    <div style={{position: 'absolute', top: 800, left: 0, right: 0, textAlign: 'center', fontFamily: 'Anton', fontSize: 150, color: c.texte, clipPath: `inset(0 ${100 - o}% 0 0)`}}>{plan.carton}</div>
+    <div style={{position: 'absolute', top: 1010, width: 220 * o / 100, height: 10, borderRadius: 5, background: c.accent}} />
+  </AbsoluteFill>;
+};
+
 const CartePrix = ({tl, plan, f}) => {
   const c = tl.marque.couleurs, a = tl.achats[plan.achat];
   const s = spring({frame: f, fps: 30, config: {damping: 11, stiffness: 160}});
@@ -170,13 +191,13 @@ const Revelation = ({tl, f, n}) => {
   </AbsoluteFill>;
 };
 
-const Fin = ({tl, f}) => {
+const Fin = ({tl, f, plan}) => {
   const c = tl.marque.couleurs;
   const s = spring({frame: f - 8, fps: 30, config: {damping: 11}});
   return <AbsoluteFill style={{background: `radial-gradient(circle at 50% 45%, #3a2f10 0%, ${c.fond} 62%)`, alignItems: 'center'}}>
     <div style={{position: 'absolute', top: 560, fontFamily: 'Inter', fontWeight: 800, fontSize: 80, color: c.texte}}>{tl.fin_texte[0]}</div>
-    <div style={{position: 'absolute', top: 660, fontFamily: 'Anton', fontSize: 200, color: c.accent, transform: `scale(${s})`, whiteSpace: 'nowrap'}}>{tl.fin_texte[1]}</div>
-    <div style={{position: 'absolute', top: 950, fontFamily: 'Inter', fontWeight: 800, fontSize: 84, color: c.texte, opacity: interpolate(f, [50, 60], [0, 1], clamp)}}>{tl.fin_texte[2]}</div>
+    <div style={{position: 'absolute', top: 660, fontFamily: 'Anton', fontSize: tl.fin_texte[1].length > 9 ? 168 : 200, color: c.accent, transform: `scale(${s})`, whiteSpace: 'nowrap'}}>{tl.fin_texte[1]}</div>
+    <div style={{position: 'absolute', top: 950, left: 70, right: 70, textAlign: 'center', lineHeight: 1.15, fontFamily: 'Inter', fontWeight: 800, fontSize: 84, color: c.texte, opacity: interpolate(f, tl.fin_question_f ? [tl.fin_question_f - plan.de, tl.fin_question_f - plan.de + 8] : [50, 60], [0, 1], clamp)}}>{tl.fin_texte[2]}</div>
     {(tl.marque.affichage || {numero_panier: true}).numero_panier && <div style={{position: 'absolute', top: 1110, fontFamily: 'Inter', fontWeight: 700, fontSize: 40, color: c.accent, letterSpacing: 4}}>PANIER N°{tl.numero}</div>}
   </AbsoluteFill>;
 };
@@ -187,7 +208,7 @@ export const Panier = ({tl}) => {
   const c = tl.marque.couleurs;
   const abo = tl.plans.find((p) => p.abonnement);
   const planCourant = tl.plans.find((p) => frame >= p.de && frame < p.a) || tl.plans[tl.plans.length - 1];
-  const habillage = !['accroche', 'fin'].includes(planCourant.scene);
+  const habillage = !['accroche', 'fin', 'montant'].includes(planCourant.scene);
   return <AbsoluteFill style={{backgroundColor: c.fond}}>
     <Polices />
     {tl.plans.map((plan, i) => {
@@ -207,7 +228,9 @@ const Plan = ({tl, plan, n}) => {
   const f = useCurrentFrame();
   const aff = tl.marque.affichage || {sources: true, mention_illustration: true, numero_panier: true};
   if (plan.scene === 'accroche') return <Accroche tl={tl} f={f} />;
-  if (plan.scene === 'fin') return <Fin tl={tl} f={f} />;
+  if (plan.scene === 'fin') return <Fin tl={tl} f={f} plan={plan} />;
+  if (plan.scene === 'montant') return <Montant tl={tl} f={f} />;
+  if (plan.scene === 'carton') return <Carton tl={tl} plan={plan} f={f} />;
   if (plan.scene === 'prix') return <CartePrix tl={tl} plan={plan} f={f} />;
   if (plan.scene === 'split') return <><Split tl={tl} plan={plan} f={f} />{aff.sources && <Petit style={{right: 48, top: 1462}}>Source : {plan.credit}</Petit>}</>;
   if (plan.scene === 'revelation') return <Revelation tl={tl} f={f} n={n} />;
@@ -218,7 +241,7 @@ const Plan = ({tl, plan, n}) => {
     {plan.type === 'produit' && plan.achat !== undefined && <Etiquette tl={tl} plan={plan} f={f} />}
     {aff.mention_illustration && plan.type === 'ambiance' && <div style={{position: 'absolute', left: 48, top: 1462, fontFamily: 'Inter', fontWeight: 700, fontSize: 26, color: c.fond, background: '#ffffffcc', padding: '4px 14px', borderRadius: 8}}>Image d'illustration</div>}
     {plan.texte && <div style={{position: 'absolute', left: 0, right: 0, top: 640, textAlign: 'center', fontFamily: 'Anton', fontSize: 120, color: c.texte, textShadow: '0 6px 24px #000'}}>{plan.texte}</div>}
-    {plan.badge && <Badge tl={tl} texte={plan.badge} f={plan.badge_a_f ? plan.de + f - plan.badge_a_f : f - 6} haut={plan.prix_a_f ? 520 : 420} />}
+    {plan.badge && <Badge tl={tl} texte={plan.badge} f={plan.badge_a_f ? plan.de + f - plan.badge_a_f : f - 6} haut={plan.badge_haut || (plan.prix_a_f ? 520 : 420)} />}
     {aff.sources && plan.credit && <Petit style={{right: 48, top: 1466}}>Source : {plan.credit}</Petit>}
   </AbsoluteFill>;
 };

@@ -4,7 +4,7 @@
  "hauteur": 1920,
  "duree": 1992,
  "marque": {
-  "nom_chaine": "",
+  "nom_chaine": "North of Studio",
   "phrase_ouverture": "",
   "phrase_fin": "Il reste {reste}. Je les file à qui ?",
   "couleurs": {
@@ -125,6 +125,13 @@
   "54 millions.",
   "Je les file à qui ?"
  ],
+ "compteur": {
+  "sens": "descend",
+  "libelle": "RESTE",
+  "depart": 141899445,
+  "entree": 170
+ },
+ "provisoire": false,
  "voix": "ep/001-euromillions-141m/sortie/voix.wav",
  "plans": [
   {
