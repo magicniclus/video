@@ -11,8 +11,8 @@
     "depart": 0
   },
   "affichage": {
-    "sources": true,
-    "mention_illustration": true,
+    "sources": false,
+    "mention_illustration": false,
     "numero_panier": false
   },
   "accroche_ecran": {

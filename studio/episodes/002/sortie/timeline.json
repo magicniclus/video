@@ -17,8 +17,8 @@
   "police_texte": "Inter",
   "logo": null,
   "affichage": {
-   "sources": true,
-   "mention_illustration": true,
+   "sources": false,
+   "mention_illustration": false,
    "numero_panier": false
   }
  },
