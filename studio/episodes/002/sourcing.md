@@ -6,7 +6,8 @@
 
 ## À lire avant les tableaux
 
-- **Prix :** recopiés tels qu'affichés, sans arrondi. Aucun n'est estimé.
+- **Prix :** recopiés tels qu'affichés, sans arrondi.
+- **Estimations :** là où aucun prix n'est publié, j'estime au plus cher, comme demandé. Il y en a deux (dressing, robe haute couture). Elles sont marquées **ESTIMATION**, avec leur base, et ne sont jamais mélangées aux prix relevés.
 - **Conversions :** cours de référence BCE publiés le 2 décembre 2026 (derniers disponibles) : 1 € = 1,0856 $ = 0,83385 £ = 0,9223 CHF.
 - **Photos :** « oui » signifie que la page contient des photos officielles. Sauf mention contraire, je n'ai pas ouvert les images une à une : l'absence de filigrane reste à contrôler au moment des captures.
 - **Voitures d'occasion :** les annonces n'écrivent pas « TTC » et ne mentionnent pas le malus. Elles changent vite : trois prix vus dans des résultats de recherche étaient déjà faux une fois la page ouverte.
@@ -37,7 +38,9 @@ Autres prix lus sur la page Range Rover : SV 228 000,00 € ; SV Black 245 200,0
 
 ## 3. Dressing sur mesure (marbre, bois précieux, vitrines)
 
-**Rien de fiable pour ce cahier des charges.** Aucun fabricant haut de gamme ne publie de tarif (Poliform, Rimadesio, Porro, Boffi, Lema, Clive Christian, Smallbone, California Closets, Schmidt, Quadro), et les revendeurs affichent « prix sur demande ». Je n'ai trouvé aucun projet réel avec marbre, bois précieux et vitrines dont le prix soit publié. Je ne donne donc aucune estimation.
+**Aucun prix publié pour ce cahier des charges.** Aucun fabricant haut de gamme ne publie de tarif (Poliform, Rimadesio, Porro, Boffi, Lema, Clive Christian, Smallbone, California Closets, Schmidt, Quadro), et les revendeurs affichent « prix sur demande ».
+
+**ESTIMATION au plus cher : 300 000 €.** C'est mon chiffre, pas un prix relevé. Les seuls repères publiés que j'ai trouvés s'arrêtent bien plus bas : un projet réel en marbre Calacatta classé « 25 001 à 50 000 $ » sur [Houzz](https://www.houzz.com/hznb/projects/contemporary-closet-pj-vj~6926980) (au plus 46 057,48 €), et la composition Molteni&C ci-dessous à 72 186 € prix plein, en mélaminé, pour 12 m² environ. J'ai compté une pièce deux à trois fois plus grande, en placage de bois précieux, avec îlot en marbre, vitrines éclairées et pose. Seul un devis d'agenceur donnerait un vrai prix.
 
 Ce qui existe avec un prix affiché, à défaut :
 
@@ -49,7 +52,11 @@ Ce qui existe avec un prix affiché, à défaut :
 
 ## 4. Robe d'exception
 
-**Haute couture : aucune maison ne publie ses prix.** Les pièces ci-dessous sont des robes du soir avec prix affiché sur le site officiel de la maison.
+**Haute couture : aucune maison ne publie ses prix.**
+
+**ESTIMATION au plus cher : 1 000 000 €** pour une robe du soir haute couture brodée, sur mesure. Base : la presse donne ce plafond, « 9 000 à 1 million » d'euros selon [Marie Claire UK](https://marieclaire.co.uk/news/fashion-news/facts-about-haute-couture-fashion-week-4421), et « près de 1 million de dollars » (921 149,59 €), à partir de 50 000 $, selon [Bloomberg Línea](https://www.bloomberglinea.com/estilo-de-vida/hasta-us800000-por-un-vestido-las-reglas-que-hacen-tan-cara-la-alta-costura/). C'est un plafond de fourchette, pas le prix d'une robe précise : aucune référence exacte ne peut y être attachée.
+
+Les pièces ci-dessous sont des robes du soir avec prix affiché sur le site officiel de la maison.
 
 | Produit précis | Prix | Lien | Date | Photos | Intérêt à l'écran |
 |---|---|---|---|---|---|
@@ -125,14 +132,17 @@ Aucune galerie d'art ni bien à Paris ou Monaco trouvé avec un prix affiché.
 | | **Total exact** | **7 501 235,00 €** |
 
 - **Sans le dressing :** 7 450 705,00 €.
+- **Avec les deux estimations au plus cher** (dressing sur mesure à 300 000 € à la place du Molteni, robe haute couture à 1 000 000 € à la place de la Stingray) : **8 705 705,00 €**, dont 1 300 000 € estimés. Il resterait alors 45 589 077,50 €.
 - **Par rapport à l'épisode 1 :** il restait 54 294 782,50 € ; après cette sélection, il resterait 46 793 547,50 €.
 - **Pourquoi ces choix :** tous sont en euros, sur une page française ou un vendeur français, avec des photos, et tous sauf l'escalier sont encore à vendre. Le Birkin est préféré au Kelly à diamants parce qu'il est achetable aujourd'hui ; le Kelly (330 200 €) fait un meilleur chiffre si un objet déjà vendu vous convient.
 - **L'escalier de la tour Eiffel** est une vente passée (mai 2026) : à présenter comme « adjugé », pas comme disponible.
 
 ## Catégories sans résultat fiable
 
-- **Dressing sur mesure (marbre, bois précieux, vitrines) :** aucun prix publié. Le Molteni&C est un modèle d'exposition en mélaminé, hors du cahier des charges.
-- **Haute couture :** aucune maison ne publie ses prix ; la catégorie robe repose sur du prêt-à-porter du soir.
+- **Dressing sur mesure (marbre, bois précieux, vitrines) :** aucun prix publié ; estimé à 300 000 € (mon chiffre). Le Molteni&C est un modèle d'exposition en mélaminé, hors du cahier des charges.
+- **Haute couture :** aucune maison ne publie ses prix ; estimée à 1 000 000 € (plafond cité par la presse). Les robes à prix affiché sont du prêt-à-porter du soir.
 - **Cadeau ultime, galerie d'art et local à Paris ou Monaco :** rien avec un prix affiché.
 - **Bijoux Cartier, Van Cleef & Arpels, Bulgari, Boucheron :** sites inaccessibles en automatique, aucun prix relevé.
 - **Voitures neuves hors Range Rover :** aucun prix catalogue relevé (sites bloqués ou sans prix) ; les autres voitures sont des occasions de concessions officielles.
+
+Pour ces trois dernières lignes, je n'ai pas estimé : chaque catégorie a déjà des prix réels, et je n'ai aucune base chiffrée pour une galerie ou un bijou précis de ces maisons.
