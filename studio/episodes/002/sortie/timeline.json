@@ -2,7 +2,7 @@
  "fps": 30,
  "largeur": 1080,
  "hauteur": 1920,
- "duree": 1624,
+ "duree": 1373,
  "marque": {
   "nom_chaine": "North of Studio",
   "phrase_ouverture": "",
@@ -65,49 +65,49 @@
  "etapes": [
   {
    "achat": 0,
-   "f": 259,
+   "f": 255,
    "avant": 0,
    "apres": 281045,
    "prix": 281045
   },
   {
    "achat": 1,
-   "f": 420,
+   "f": 374,
    "avant": 281045,
    "apres": 931045,
    "prix": 650000
   },
   {
    "achat": 2,
-   "f": 574,
+   "f": 496,
    "avant": 931045,
    "apres": 976045,
    "prix": 45000
   },
   {
    "achat": 3,
-   "f": 678,
+   "f": 589,
    "avant": 976045,
    "apres": 1141045,
    "prix": 165000
   },
   {
    "achat": 4,
-   "f": 865,
+   "f": 728,
    "avant": 1141045,
    "apres": 1651045,
    "prix": 510000
   },
   {
    "achat": 5,
-   "f": 1042,
+   "f": 867,
    "avant": 1651045,
    "apres": 2101205,
    "prix": 450160
   },
   {
    "achat": 6,
-   "f": 1312,
+   "f": 1093,
    "avant": 2101205,
    "apres": 6871205,
    "prix": 4770000
@@ -128,10 +128,10 @@
   "sens": "monte",
   "libelle": "FACTURE",
   "depart": 0,
-  "entree": 92
+  "entree": 78
  },
- "provisoire": true,
- "fin_question_f": 1523,
+ "provisoire": false,
+ "fin_question_f": 1275,
  "voix": "ep/002/sortie/voix.wav",
  "plans": [
   {
@@ -139,10 +139,10 @@
    "scene": "montant",
    "titre": "Accroche : 141 899 445 € plein écran",
    "de": 0,
-   "a": 92
+   "a": 78
   },
   {
-   "t": 3.06,
+   "t": 2.6,
    "media": "ep/002/sortie/medias/odeon-1.jpg",
    "type": "rappel",
    "mode": "pose",
@@ -157,19 +157,19 @@
    "badge": "Épisode 1",
    "credit": "odeon.mc",
    "titre": "Tour Odéon (reprise de l'épisode 1), compteur 0 €",
-   "de": 92,
-   "a": 150
+   "de": 78,
+   "a": 133
   },
   {
-   "t": 4.99,
+   "t": 4.42,
    "scene": "carton",
    "carton": "POUR MA FEMME",
    "titre": "Carton « Pour ma femme », compteur 0 €",
-   "de": 150,
-   "a": 205
+   "de": 133,
+   "a": 173
   },
   {
-   "t": 6.84,
+   "t": 5.78,
    "achat": 0,
    "media": "ep/002/sortie/medias/range-1.jpg",
    "type": "produit",
@@ -184,11 +184,11 @@
    ],
    "credit": "rangerover.com",
    "titre": "Range Rover SV Ultra, extérieur : zoom avant",
-   "de": 205,
-   "a": 259
+   "de": 173,
+   "a": 255
   },
   {
-   "t": 8.63,
+   "t": 8.5,
    "achat": 0,
    "media": "ep/002/sortie/medias/range-2.jpg",
    "type": "produit",
@@ -201,15 +201,15 @@
     0.5,
     1.0
    ],
-   "prix_a": 8.63,
+   "prix_a": 8.5,
    "credit": "rangerover.com",
    "titre": "Intérieur : travelling + prix",
-   "de": 259,
-   "a": 346,
-   "prix_a_f": 259
+   "de": 255,
+   "a": 305,
+   "prix_a_f": 255
   },
   {
-   "t": 11.55,
+   "t": 10.18,
    "media": "ep/002/sortie/medias/ferrari-rouge-1.jpg",
    "type": "rappel",
    "mode": "pose",
@@ -224,11 +224,11 @@
    "badge": "Épisode 1",
    "credit": "ferrari.com",
    "titre": "Flash : la 12Cilindri rouge de l'épisode 1",
-   "de": 346,
-   "a": 382
+   "de": 305,
+   "a": 338
   },
   {
-   "t": 12.72,
+   "t": 11.28,
    "achat": 1,
    "media": "ep/002/sortie/medias/spider-1.jpg",
    "type": "produit",
@@ -243,11 +243,11 @@
    ],
    "credit": "Ferrari Approved",
    "titre": "12Cilindri Spider, trois quarts avant : travelling",
-   "de": 382,
-   "a": 420
+   "de": 338,
+   "a": 374
   },
   {
-   "t": 13.99,
+   "t": 12.46,
    "achat": 1,
    "media": "ep/002/sortie/medias/spider-2.jpg",
    "type": "produit",
@@ -260,15 +260,15 @@
     0.55,
     1.0
    ],
-   "prix_a": 13.99,
+   "prix_a": 12.46,
    "credit": "Ferrari Approved",
    "titre": "Trois quarts arrière : dézoom + prix",
-   "de": 420,
-   "a": 494,
-   "prix_a_f": 420
+   "de": 374,
+   "a": 423,
+   "prix_a_f": 374
   },
   {
-   "t": 16.46,
+   "t": 14.1,
    "achat": 2,
    "media": "ep/002/sortie/medias/robe-1.jpg",
    "type": "produit",
@@ -284,11 +284,11 @@
    "credit": "schiaparelli.com",
    "titre": "Robe Stingray, packshot : travelling vertical",
    "etiquette_haut": 1180,
-   "de": 494,
-   "a": 532
+   "de": 423,
+   "a": 462
   },
   {
-   "t": 17.74,
+   "t": 15.4,
    "achat": 2,
    "media": "ep/002/sortie/medias/robe-3.jpg",
    "type": "produit",
@@ -303,11 +303,11 @@
    ],
    "credit": "schiaparelli.com",
    "titre": "Gros plan sur les cristaux",
-   "de": 532,
-   "a": 574
+   "de": 462,
+   "a": 496
   },
   {
-   "t": 19.13,
+   "t": 16.54,
    "achat": 2,
    "media": "ep/002/sortie/medias/robe-2.jpg",
    "type": "produit",
@@ -320,15 +320,15 @@
     0.45,
     1.15
    ],
-   "prix_a": 19.13,
+   "prix_a": 16.54,
    "credit": "schiaparelli.com",
    "titre": "Robe portée : dézoom + prix",
-   "de": 574,
-   "a": 638,
-   "prix_a_f": 574
+   "de": 496,
+   "a": 539,
+   "prix_a_f": 496
   },
   {
-   "t": 21.26,
+   "t": 17.98,
    "achat": 3,
    "media": "ep/002/sortie/medias/birkin-1.jpg",
    "type": "produit",
@@ -343,11 +343,11 @@
    ],
    "credit": "Collector Square",
    "titre": "Birkin Himalaya, face : zoom lent",
-   "de": 638,
-   "a": 678
+   "de": 539,
+   "a": 589
   },
   {
-   "t": 22.59,
+   "t": 19.64,
    "achat": 3,
    "media": "ep/002/sortie/medias/birkin-2.jpg",
    "type": "produit",
@@ -360,15 +360,15 @@
     0.55,
     1.25
    ],
-   "prix_a": 22.59,
+   "prix_a": 19.64,
    "credit": "Collector Square",
    "titre": "Trois quarts : travelling sur le crocodile + prix",
-   "de": 678,
-   "a": 740,
-   "prix_a_f": 678
+   "de": 589,
+   "a": 630,
+   "prix_a_f": 589
   },
   {
-   "t": 24.66,
+   "t": 21.0,
    "achat": 4,
    "media": "ep/002/sortie/medias/collier-1.jpg",
    "type": "produit",
@@ -383,15 +383,15 @@
    ],
    "credit": "tiffany.fr",
    "abonnement": [
-    733,
-    788
+    625,
+    680
    ],
    "titre": "Collier entier + rappel d'abonnement",
-   "de": 740,
-   "a": 780
+   "de": 630,
+   "a": 670
   },
   {
-   "t": 26.0,
+   "t": 22.32,
    "achat": 4,
    "media": "ep/002/sortie/medias/collier-2.jpg",
    "type": "produit",
@@ -405,17 +405,17 @@
     1.14
    ],
    "badge": "12 carats",
-   "badge_a": 27.66,
-   "prix_a": 28.82,
+   "badge_a": 23.32,
+   "prix_a": 24.28,
    "credit": "tiffany.fr",
    "titre": "Gros plan : l'oiseau et la pierre, « 12 carats » + prix",
-   "de": 780,
-   "a": 942,
-   "prix_a_f": 865,
-   "badge_a_f": 830
+   "de": 670,
+   "a": 784,
+   "prix_a_f": 728,
+   "badge_a_f": 700
   },
   {
-   "t": 31.41,
+   "t": 26.14,
    "achat": 5,
    "media": "ep/002/sortie/medias/escalier-1.jpg",
    "type": "produit",
@@ -430,11 +430,11 @@
    ],
    "credit": "Artcurial",
    "titre": "Le tronçon d'escalier : travelling vertical",
-   "de": 942,
-   "a": 995
+   "de": 784,
+   "a": 824
   },
   {
-   "t": 33.18,
+   "t": 27.46,
    "achat": 5,
    "media": "ep/002/sortie/medias/tour-eiffel-1.jpg",
    "type": "ambiance",
@@ -449,11 +449,11 @@
    ],
    "credit": "Artcurial (photo d'archive BnF)",
    "titre": "La tour Eiffel en 1889, photo d'archive du lot",
-   "de": 995,
-   "a": 1025
+   "de": 824,
+   "a": 844
   },
   {
-   "t": 34.17,
+   "t": 28.14,
    "achat": 5,
    "media": "ep/002/sortie/medias/escalier-2.jpg",
    "type": "produit",
@@ -467,16 +467,16 @@
     1.25
    ],
    "badge": "Adjugé - Artcurial, mai 2026",
-   "prix_a": 34.74,
+   "prix_a": 28.9,
    "credit": "Artcurial",
    "titre": "Plaque « Escalier d'origine, tour Eiffel, 1889 » + adjugé",
    "badge_haut": 980,
-   "de": 1025,
-   "a": 1144,
-   "prix_a_f": 1042
+   "de": 844,
+   "a": 951,
+   "prix_a_f": 867
   },
   {
-   "t": 38.12,
+   "t": 31.7,
    "achat": 6,
    "media": "ep/002/sortie/medias/domaine-1.jpg",
    "type": "produit",
@@ -491,11 +491,11 @@
    ],
    "credit": "Vinea Transaction",
    "titre": "Vue drone du domaine : travelling",
-   "de": 1144,
-   "a": 1169
+   "de": 951,
+   "a": 982
   },
   {
-   "t": 38.98,
+   "t": 32.74,
    "achat": 6,
    "media": "ep/002/sortie/medias/domaine-3.jpg",
    "type": "produit",
@@ -510,11 +510,11 @@
    ],
    "credit": "Vinea Transaction",
    "titre": "Les vignes : zoom avant",
-   "de": 1169,
-   "a": 1234
+   "de": 982,
+   "a": 1027
   },
   {
-   "t": 41.12,
+   "t": 34.22,
    "achat": 6,
    "media": "ep/002/sortie/medias/domaine-2.jpg",
    "type": "produit",
@@ -529,11 +529,11 @@
    ],
    "credit": "Vinea Transaction",
    "titre": "La chapelle vue du drone : zoom ciblé",
-   "de": 1234,
-   "a": 1280
+   "de": 1027,
+   "a": 1067
   },
   {
-   "t": 42.68,
+   "t": 35.56,
    "achat": 6,
    "media": "ep/002/sortie/medias/domaine-4.jpg",
    "type": "produit",
@@ -547,567 +547,567 @@
     1.08
    ],
    "texte": "À son nom",
-   "prix_a": 43.73,
+   "prix_a": 36.44,
    "credit": "Vinea Transaction",
    "titre": "La maison de maître, « À son nom » + prix",
-   "de": 1280,
-   "a": 1401,
-   "prix_a_f": 1312
+   "de": 1067,
+   "a": 1165,
+   "prix_a_f": 1093
   },
   {
-   "t": 46.71,
+   "t": 38.82,
    "scene": "fin",
    "titre": "Fin : total figé puis question",
-   "de": 1401,
-   "a": 1624
+   "de": 1165,
+   "a": 1373
   }
  ],
  "sous_titres": [
   {
-   "de": 8,
-   "a": 91,
+   "de": 0,
+   "a": 77,
    "mots": [
     {
      "m": "141",
-     "de": 8
+     "de": 0
     },
     {
      "m": "millions",
-     "de": 40
+     "de": 28
     },
     {
      "m": "à",
-     "de": 52
+     "de": 40
     },
     {
      "m": "l'EuroMillions.",
-     "de": 59
+     "de": 46
     }
    ]
   },
   {
-   "de": 92,
-   "a": 149,
+   "de": 78,
+   "a": 132,
    "mots": [
     {
      "m": "Monaco,",
-     "de": 92
+     "de": 78
     },
     {
      "m": "c'était",
-     "de": 113
+     "de": 98
     },
     {
      "m": "pour",
-     "de": 125
+     "de": 107
     },
     {
      "m": "moi.",
-     "de": 132
+     "de": 113
     }
    ]
   },
   {
-   "de": 150,
-   "a": 197,
+   "de": 133,
+   "a": 167,
    "mots": [
     {
      "m": "Voilà",
-     "de": 150
+     "de": 133
     },
     {
      "m": "pour",
-     "de": 162
+     "de": 139
     },
     {
      "m": "ma",
-     "de": 169
+     "de": 145
     },
     {
      "m": "femme.",
-     "de": 176
+     "de": 149
     }
    ]
   },
   {
-   "de": 198,
-   "a": 258,
+   "de": 168,
+   "a": 254,
    "mots": [
     {
      "m": "Un",
-     "de": 198
+     "de": 168
     },
     {
      "m": "Range",
-     "de": 205
+     "de": 173
     },
     {
      "m": "Rover",
-     "de": 217
+     "de": 182
     },
     {
      "m": "SV",
-     "de": 229
+     "de": 194
     },
     {
      "m": "Ultra.",
-     "de": 236
+     "de": 209
     }
    ]
   },
   {
-   "de": 259,
-   "a": 345,
+   "de": 255,
+   "a": 304,
    "mots": [
     {
      "m": "281",
-     "de": 259
+     "de": 255
     },
     {
      "m": "045",
-     "de": 302
+     "de": 264
     },
     {
      "m": "euros.",
-     "de": 324
+     "de": 284
     }
    ]
   },
   {
-   "de": 346,
-   "a": 419,
+   "de": 305,
+   "a": 373,
    "mots": [
     {
      "m": "Ma",
-     "de": 346
+     "de": 305
     },
     {
      "m": "Ferrari,",
-     "de": 353
+     "de": 311
     },
     {
      "m": "en",
-     "de": 375
+     "de": 335
     },
     {
      "m": "décapotable.",
-     "de": 382
+     "de": 338
     }
    ]
   },
   {
-   "de": 420,
-   "a": 481,
+   "de": 374,
+   "a": 417,
    "mots": [
     {
      "m": "650",
-     "de": 420
+     "de": 374
     },
     {
      "m": "000",
-     "de": 447
+     "de": 388
     },
     {
      "m": "euros.",
-     "de": 459
+     "de": 399
     }
    ]
   },
   {
-   "de": 482,
-   "a": 531,
+   "de": 418,
+   "a": 461,
    "mots": [
     {
      "m": "Une",
-     "de": 482
+     "de": 418
     },
     {
      "m": "robe",
-     "de": 494
+     "de": 423
     },
     {
      "m": "Schiaparelli,",
-     "de": 506
+     "de": 430
     }
    ]
   },
   {
-   "de": 532,
-   "a": 573,
+   "de": 462,
+   "a": 495,
    "mots": [
     {
      "m": "brodée",
-     "de": 532
+     "de": 462
     },
     {
      "m": "de",
-     "de": 544
+     "de": 469
     },
     {
      "m": "cristaux.",
-     "de": 551
+     "de": 475
     }
    ]
   },
   {
-   "de": 574,
-   "a": 630,
+   "de": 496,
+   "a": 533,
    "mots": [
     {
      "m": "45",
-     "de": 574
+     "de": 496
     },
     {
      "m": "000",
-     "de": 596
+     "de": 509
     },
     {
      "m": "euros.",
-     "de": 608
+     "de": 515
     }
    ]
   },
   {
-   "de": 631,
-   "a": 677,
+   "de": 534,
+   "a": 588,
    "mots": [
     {
      "m": "Un",
-     "de": 631
+     "de": 534
     },
     {
      "m": "Birkin",
-     "de": 638
+     "de": 539
     },
     {
      "m": "Himalaya.",
-     "de": 650
+     "de": 553
     }
    ]
   },
   {
-   "de": 678,
-   "a": 739,
+   "de": 589,
+   "a": 629,
    "mots": [
     {
      "m": "165",
-     "de": 678
+     "de": 589
     },
     {
      "m": "000",
-     "de": 705
+     "de": 607
     },
     {
      "m": "euros.",
-     "de": 717
+     "de": 611
     }
    ]
   },
   {
-   "de": 740,
-   "a": 779,
+   "de": 630,
+   "a": 669,
    "mots": [
     {
      "m": "L'oiseau",
-     "de": 740
+     "de": 630
     },
     {
      "m": "de",
-     "de": 752
+     "de": 640
     },
     {
      "m": "Tiffany,",
-     "de": 759
+     "de": 646
     }
    ]
   },
   {
-   "de": 780,
-   "a": 830,
+   "de": 670,
+   "a": 700,
    "mots": [
     {
      "m": "posé",
-     "de": 780
+     "de": 670
     },
     {
      "m": "sur",
-     "de": 792
+     "de": 674
     },
     {
      "m": "une",
-     "de": 799
+     "de": 679
     },
     {
      "m": "pierre",
-     "de": 811
+     "de": 685
     },
     {
      "m": "de",
-     "de": 823
+     "de": 692
     }
    ]
   },
   {
-   "de": 830,
-   "a": 864,
+   "de": 700,
+   "a": 727,
    "mots": [
     {
      "m": "12",
-     "de": 830
+     "de": 700
     },
     {
      "m": "carats.",
-     "de": 842
+     "de": 706
     }
    ]
   },
   {
-   "de": 865,
-   "a": 915,
+   "de": 728,
+   "a": 766,
    "mots": [
     {
      "m": "510",
-     "de": 865
+     "de": 728
     },
     {
      "m": "000",
-     "de": 882
+     "de": 742
     },
     {
      "m": "euros.",
-     "de": 894
+     "de": 748
     }
    ]
   },
   {
-   "de": 916,
-   "a": 982,
+   "de": 767,
+   "a": 813,
    "mots": [
     {
      "m": "Un",
-     "de": 916
+     "de": 767
     },
     {
      "m": "morceau",
-     "de": 923
+     "de": 771
     },
     {
      "m": "de",
-     "de": 935
+     "de": 780
     },
     {
      "m": "l'escalier",
-     "de": 942
+     "de": 784
     },
     {
      "m": "d'origine",
-     "de": 959
+     "de": 797
+    }
+   ]
+  },
+  {
+   "de": 813,
+   "a": 844,
+   "mots": [
+    {
+     "m": "de",
+     "de": 813
+    },
+    {
+     "m": "la",
+     "de": 819
+    },
+    {
+     "m": "tour",
+     "de": 824
+    },
+    {
+     "m": "Eiffel.",
+     "de": 829
+    }
+   ]
+  },
+  {
+   "de": 844,
+   "a": 940,
+   "mots": [
+    {
+     "m": "Adjugé",
+     "de": 844
+    },
+    {
+     "m": "450",
+     "de": 867
+    },
+    {
+     "m": "160",
+     "de": 892
+    },
+    {
+     "m": "euros.",
+     "de": 917
+    }
+   ]
+  },
+  {
+   "de": 941,
+   "a": 982,
+   "mots": [
+    {
+     "m": "Et",
+     "de": 941
+    },
+    {
+     "m": "le",
+     "de": 944
+    },
+    {
+     "m": "vrai",
+     "de": 951
+    },
+    {
+     "m": "cadeau :",
+     "de": 956
+    },
+    {
+     "m": "un",
+     "de": 978
     }
    ]
   },
   {
    "de": 982,
-   "a": 1024,
-   "mots": [
-    {
-     "m": "de",
-     "de": 982
-    },
-    {
-     "m": "la",
-     "de": 989
-    },
-    {
-     "m": "tour",
-     "de": 995
-    },
-    {
-     "m": "Eiffel.",
-     "de": 1002
-    }
-   ]
-  },
-  {
-   "de": 1025,
-   "a": 1129,
-   "mots": [
-    {
-     "m": "Adjugé",
-     "de": 1025
-    },
-    {
-     "m": "450",
-     "de": 1042
-    },
-    {
-     "m": "160",
-     "de": 1085
-    },
-    {
-     "m": "euros.",
-     "de": 1107
-    }
-   ]
-  },
-  {
-   "de": 1130,
-   "a": 1169,
-   "mots": [
-    {
-     "m": "Et",
-     "de": 1130
-    },
-    {
-     "m": "le",
-     "de": 1137
-    },
-    {
-     "m": "vrai",
-     "de": 1144
-    },
-    {
-     "m": "cadeau :",
-     "de": 1150
-    },
-    {
-     "m": "un",
-     "de": 1162
-    }
-   ]
-  },
-  {
-   "de": 1169,
-   "a": 1233,
+   "a": 1027,
    "mots": [
     {
      "m": "domaine",
-     "de": 1169
+     "de": 982
     },
     {
      "m": "viticole",
-     "de": 1186
+     "de": 992
     },
     {
      "m": "dans",
-     "de": 1209
+     "de": 1009
     },
     {
      "m": "le",
-     "de": 1216
+     "de": 1014
     },
     {
      "m": "Var,",
-     "de": 1222
+     "de": 1021
     }
    ]
   },
   {
-   "de": 1234,
-   "a": 1279,
+   "de": 1027,
+   "a": 1066,
    "mots": [
     {
      "m": "avec",
-     "de": 1234
+     "de": 1027
     },
     {
      "m": "sa",
-     "de": 1246
+     "de": 1039
     },
     {
      "m": "chapelle.",
-     "de": 1252
+     "de": 1045
     }
    ]
   },
   {
-   "de": 1280,
-   "a": 1311,
+   "de": 1067,
+   "a": 1092,
    "mots": [
     {
      "m": "À",
-     "de": 1280
+     "de": 1067
     },
     {
      "m": "son",
-     "de": 1287
+     "de": 1070
     },
     {
      "m": "nom.",
-     "de": 1294
+     "de": 1076
     }
    ]
   },
   {
-   "de": 1312,
-   "a": 1400,
+   "de": 1093,
+   "a": 1164,
    "mots": [
     {
      "m": "4",
-     "de": 1312
+     "de": 1093
     },
     {
      "m": "770",
-     "de": 1334
+     "de": 1100
     },
     {
      "m": "000",
-     "de": 1366
+     "de": 1139
     },
     {
      "m": "euros.",
-     "de": 1378
+     "de": 1144
     }
    ]
   },
   {
-   "de": 1401,
-   "a": 1522,
+   "de": 1165,
+   "a": 1274,
    "mots": [
     {
      "m": "Total :",
-     "de": 1401
+     "de": 1165
     },
     {
      "m": "6",
-     "de": 1413
+     "de": 1187
     },
     {
      "m": "871",
-     "de": 1430
+     "de": 1193
     },
     {
      "m": "205",
-     "de": 1483
+     "de": 1232
     },
     {
      "m": "euros.",
-     "de": 1500
+     "de": 1257
     }
    ]
   },
   {
-   "de": 1523,
-   "a": 1580,
+   "de": 1275,
+   "a": 1329,
    "mots": [
     {
      "m": "Et",
-     "de": 1523
+     "de": 1275
     },
     {
      "m": "vous,",
-     "de": 1530
+     "de": 1280
     },
     {
      "m": "vous",
-     "de": 1541
+     "de": 1294
     },
     {
      "m": "ajouteriez",
-     "de": 1548
+     "de": 1300
     },
     {
      "m": "quoi ?",
-     "de": 1570
+     "de": 1313
     }
    ]
   }
