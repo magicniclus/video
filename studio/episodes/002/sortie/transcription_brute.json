@@ -32,508 +32,508 @@
   },
   {
    "mot": "Monaco,",
-   "debut": 2.6,
-   "fin": 3.0
+   "debut": 2.385,
+   "fin": 2.785
   },
   {
    "mot": "c",
-   "debut": 3.28,
-   "fin": 3.44
+   "debut": 3.065,
+   "fin": 3.225
   },
   {
    "mot": "'était",
-   "debut": 3.44,
-   "fin": 3.56
+   "debut": 3.225,
+   "fin": 3.345
   },
   {
    "mot": "pour",
-   "debut": 3.56,
-   "fin": 3.76
+   "debut": 3.345,
+   "fin": 3.545
   },
   {
    "mot": "moi.",
-   "debut": 3.76,
-   "fin": 4.02
+   "debut": 3.545,
+   "fin": 3.805
   },
   {
    "mot": "Voilà",
-   "debut": 4.42,
-   "fin": 4.62
+   "debut": 3.988,
+   "fin": 4.188
   },
   {
    "mot": "pour",
-   "debut": 4.62,
-   "fin": 4.82
+   "debut": 4.188,
+   "fin": 4.388
   },
   {
    "mot": "ma",
-   "debut": 4.82,
-   "fin": 4.98
+   "debut": 4.388,
+   "fin": 4.548
   },
   {
    "mot": "femme.",
-   "debut": 4.98,
-   "fin": 5.22
+   "debut": 4.548,
+   "fin": 4.788
   },
   {
    "mot": "Un",
-   "debut": 5.6,
-   "fin": 5.78
+   "debut": 4.986,
+   "fin": 5.166
   },
   {
    "mot": "Range",
-   "debut": 5.78,
-   "fin": 6.08
+   "debut": 5.166,
+   "fin": 5.466
   },
   {
    "mot": "Rover",
-   "debut": 6.08,
-   "fin": 6.46
+   "debut": 5.466,
+   "fin": 5.846
   },
   {
    "mot": "SV",
-   "debut": 6.46,
-   "fin": 6.98
+   "debut": 5.846,
+   "fin": 6.366
   },
   {
    "mot": "Ultra.",
-   "debut": 6.98,
-   "fin": 7.6
+   "debut": 6.366,
+   "fin": 6.967
   },
   {
    "mot": "281",
-   "debut": 8.5,
-   "fin": 8.8
+   "debut": 7.8,
+   "fin": 8.1
   },
   {
    "mot": "000,",
-   "debut": 8.8,
-   "fin": 9.02
+   "debut": 8.1,
+   "fin": 8.32
   },
   {
    "mot": "45",
-   "debut": 9.02,
-   "fin": 9.48
+   "debut": 8.32,
+   "fin": 8.78
   },
   {
    "mot": "euros.",
-   "debut": 9.48,
-   "fin": 9.88
+   "debut": 8.78,
+   "fin": 9.18
   },
   {
    "mot": "Ma",
-   "debut": 10.18,
-   "fin": 10.38
+   "debut": 9.328,
+   "fin": 9.528
   },
   {
    "mot": "Ferrari,",
-   "debut": 10.38,
-   "fin": 10.86
+   "debut": 9.528,
+   "fin": 10.008
   },
   {
    "mot": "en",
-   "debut": 11.16,
-   "fin": 11.28
+   "debut": 10.308,
+   "fin": 10.428
   },
   {
    "mot": "décapotable.",
-   "debut": 11.28,
-   "fin": 12.02
+   "debut": 10.428,
+   "fin": 11.168
   },
   {
    "mot": "650",
-   "debut": 12.46,
-   "fin": 12.94
+   "debut": 11.561,
+   "fin": 12.041
   },
   {
    "mot": "000",
-   "debut": 12.94,
-   "fin": 13.3
+   "debut": 12.041,
+   "fin": 12.401
   },
   {
    "mot": "euros.",
-   "debut": 13.3,
-   "fin": 13.64
+   "debut": 12.401,
+   "fin": 12.736
   },
   {
    "mot": "Une",
-   "debut": 13.92,
-   "fin": 14.1
+   "debut": 12.864,
+   "fin": 13.044
   },
   {
    "mot": "robe",
-   "debut": 14.1,
-   "fin": 14.32
+   "debut": 13.044,
+   "fin": 13.264
   },
   {
    "mot": "Schiaparelli,",
-   "debut": 14.32,
-   "fin": 15.08
+   "debut": 13.264,
+   "fin": 14.024
   },
   {
    "mot": "brodée",
-   "debut": 15.4,
-   "fin": 15.62
+   "debut": 14.344,
+   "fin": 14.564
   },
   {
    "mot": "de",
-   "debut": 15.62,
-   "fin": 15.84
+   "debut": 14.564,
+   "fin": 14.784
   },
   {
    "mot": "cristaux.",
-   "debut": 15.84,
-   "fin": 16.2
+   "debut": 14.784,
+   "fin": 15.144
   },
   {
    "mot": "45",
-   "debut": 16.54,
-   "fin": 16.96
+   "debut": 15.419,
+   "fin": 15.839
   },
   {
    "mot": "000",
-   "debut": 16.96,
-   "fin": 17.18
+   "debut": 15.839,
+   "fin": 16.059
   },
   {
    "mot": "euros.",
-   "debut": 17.18,
-   "fin": 17.48
+   "debut": 16.059,
+   "fin": 16.359
   },
   {
    "mot": "Un",
-   "debut": 17.8,
-   "fin": 17.98
+   "debut": 16.522,
+   "fin": 16.702
   },
   {
    "mot": "Birkin",
-   "debut": 17.98,
-   "fin": 18.44
+   "debut": 16.702,
+   "fin": 17.162
   },
   {
    "mot": "Himalaya.",
-   "debut": 18.44,
-   "fin": 19.12
+   "debut": 17.162,
+   "fin": 17.842
   },
   {
    "mot": "165",
-   "debut": 19.64,
-   "fin": 20.24
+   "debut": 18.362,
+   "fin": 18.962
   },
   {
    "mot": "000",
-   "debut": 20.24,
-   "fin": 20.36
+   "debut": 18.962,
+   "fin": 19.082
   },
   {
    "mot": "euros.",
-   "debut": 20.36,
-   "fin": 20.68
+   "debut": 19.082,
+   "fin": 19.402
   },
   {
    "mot": "L",
-   "debut": 21.0,
-   "fin": 21.1
+   "debut": 19.596,
+   "fin": 19.696
   },
   {
    "mot": "'oiseau",
-   "debut": 21.1,
-   "fin": 21.34
+   "debut": 19.696,
+   "fin": 19.936
   },
   {
    "mot": "de",
-   "debut": 21.34,
-   "fin": 21.54
+   "debut": 19.936,
+   "fin": 20.136
   },
   {
    "mot": "Tiffany,",
-   "debut": 21.54,
-   "fin": 21.96
+   "debut": 20.136,
+   "fin": 20.556
   },
   {
    "mot": "posé",
-   "debut": 22.32,
-   "fin": 22.46
+   "debut": 20.916,
+   "fin": 21.056
   },
   {
    "mot": "sur",
-   "debut": 22.46,
-   "fin": 22.64
+   "debut": 21.056,
+   "fin": 21.236
   },
   {
    "mot": "une",
-   "debut": 22.64,
-   "fin": 22.82
+   "debut": 21.236,
+   "fin": 21.416
   },
   {
    "mot": "pierre",
-   "debut": 22.82,
-   "fin": 23.06
+   "debut": 21.416,
+   "fin": 21.656
   },
   {
    "mot": "de",
-   "debut": 23.06,
-   "fin": 23.32
+   "debut": 21.656,
+   "fin": 21.916
   },
   {
    "mot": "12",
-   "debut": 23.32,
-   "fin": 23.52
+   "debut": 21.916,
+   "fin": 22.116
   },
   {
    "mot": "carats.",
-   "debut": 23.52,
-   "fin": 23.92
+   "debut": 22.116,
+   "fin": 22.516
   },
   {
    "mot": "510",
-   "debut": 24.28,
-   "fin": 24.72
+   "debut": 22.876,
+   "fin": 23.316
   },
   {
    "mot": "000",
-   "debut": 24.72,
-   "fin": 24.92
+   "debut": 23.316,
+   "fin": 23.516
   },
   {
    "mot": "euros.",
-   "debut": 24.92,
-   "fin": 25.22
+   "debut": 23.516,
+   "fin": 23.816
   },
   {
    "mot": "Un",
-   "debut": 25.56,
-   "fin": 25.7
+   "debut": 23.976,
+   "fin": 24.116
   },
   {
    "mot": "morceau",
-   "debut": 25.7,
-   "fin": 26.0
+   "debut": 24.116,
+   "fin": 24.416
   },
   {
    "mot": "de",
-   "debut": 26.0,
-   "fin": 26.14
+   "debut": 24.416,
+   "fin": 24.556
   },
   {
    "mot": "l",
-   "debut": 26.14,
-   "fin": 26.26
+   "debut": 24.556,
+   "fin": 24.676
   },
   {
    "mot": "'escalier",
-   "debut": 26.26,
-   "fin": 26.58
+   "debut": 24.676,
+   "fin": 24.996
   },
   {
    "mot": "d",
-   "debut": 26.58,
-   "fin": 26.78
+   "debut": 24.996,
+   "fin": 25.196
   },
   {
    "mot": "'origine",
-   "debut": 26.78,
-   "fin": 27.1
+   "debut": 25.196,
+   "fin": 25.516
   },
   {
    "mot": "de",
-   "debut": 27.1,
-   "fin": 27.3
+   "debut": 25.516,
+   "fin": 25.716
   },
   {
    "mot": "la",
-   "debut": 27.3,
-   "fin": 27.46
+   "debut": 25.716,
+   "fin": 25.876
   },
   {
    "mot": "Tour",
-   "debut": 27.46,
-   "fin": 27.62
+   "debut": 25.876,
+   "fin": 26.036
   },
   {
    "mot": "Eiffel.",
-   "debut": 27.62,
-   "fin": 28.14
+   "debut": 26.036,
+   "fin": 26.556
   },
   {
    "mot": "A",
-   "debut": 28.14,
-   "fin": 28.4
+   "debut": 26.556,
+   "fin": 26.816
   },
   {
    "mot": "juger",
-   "debut": 28.4,
-   "fin": 28.9
+   "debut": 26.816,
+   "fin": 27.316
   },
   {
    "mot": "450",
-   "debut": 28.9,
-   "fin": 29.72
+   "debut": 27.316,
+   "fin": 28.136
   },
   {
    "mot": "160",
-   "debut": 29.72,
-   "fin": 30.56
+   "debut": 28.136,
+   "fin": 28.976
   },
   {
    "mot": "euros.",
-   "debut": 30.56,
-   "fin": 31.0
+   "debut": 28.976,
+   "fin": 29.416
   },
   {
    "mot": "Et",
-   "debut": 31.38,
-   "fin": 31.48
+   "debut": 29.643,
+   "fin": 29.743
   },
   {
    "mot": "le",
-   "debut": 31.48,
-   "fin": 31.7
+   "debut": 29.743,
+   "fin": 29.963
   },
   {
    "mot": "vrai",
-   "debut": 31.7,
-   "fin": 31.86
+   "debut": 29.963,
+   "fin": 30.123
   },
   {
    "mot": "cadeau,",
-   "debut": 31.86,
-   "fin": 32.34
+   "debut": 30.123,
+   "fin": 30.577
   },
   {
    "mot": "un",
-   "debut": 32.6,
-   "fin": 32.74
+   "debut": 30.802,
+   "fin": 30.942
   },
   {
    "mot": "domaine",
-   "debut": 32.74,
-   "fin": 33.08
+   "debut": 30.942,
+   "fin": 31.282
   },
   {
    "mot": "viticole",
-   "debut": 33.08,
-   "fin": 33.64
+   "debut": 31.282,
+   "fin": 31.842
   },
   {
    "mot": "dans",
-   "debut": 33.64,
-   "fin": 33.8
+   "debut": 31.842,
+   "fin": 32.002
   },
   {
    "mot": "le",
-   "debut": 33.8,
-   "fin": 34.04
+   "debut": 32.002,
+   "fin": 32.242
   },
   {
    "mot": "Var",
-   "debut": 34.04,
-   "fin": 34.22
+   "debut": 32.242,
+   "fin": 32.422
   },
   {
    "mot": "avec",
-   "debut": 34.22,
-   "fin": 34.64
+   "debut": 32.422,
+   "fin": 32.842
   },
   {
    "mot": "sa",
-   "debut": 34.64,
-   "fin": 34.84
+   "debut": 32.842,
+   "fin": 33.042
   },
   {
    "mot": "chapelle.",
-   "debut": 34.84,
-   "fin": 35.36
+   "debut": 33.042,
+   "fin": 33.534
   },
   {
    "mot": "A",
-   "debut": 35.56,
-   "fin": 35.68
+   "debut": 33.715,
+   "fin": 33.835
   },
   {
    "mot": "son",
-   "debut": 35.68,
-   "fin": 35.86
+   "debut": 33.835,
+   "fin": 34.015
   },
   {
    "mot": "nom,",
-   "debut": 35.86,
-   "fin": 36.08
+   "debut": 34.015,
+   "fin": 34.235
   },
   {
    "mot": "4",
-   "debut": 36.44,
-   "fin": 36.68
+   "debut": 34.517,
+   "fin": 34.757
   },
   {
    "mot": "770",
-   "debut": 36.68,
-   "fin": 37.96
+   "debut": 34.757,
+   "fin": 36.037
   },
   {
    "mot": "000",
-   "debut": 37.96,
-   "fin": 38.14
+   "debut": 36.037,
+   "fin": 36.217
   },
   {
    "mot": "euros.",
-   "debut": 38.14,
-   "fin": 38.58
+   "debut": 36.217,
+   "fin": 36.562
   },
   {
    "mot": "Total,",
-   "debut": 38.82,
-   "fin": 39.08
+   "debut": 36.798,
+   "fin": 37.058
   },
   {
    "mot": "6",
-   "debut": 39.56,
-   "fin": 39.78
+   "debut": 37.538,
+   "fin": 37.758
   },
   {
    "mot": "871",
-   "debut": 39.78,
-   "fin": 41.08
+   "debut": 37.758,
+   "fin": 39.058
   },
   {
    "mot": "205",
-   "debut": 41.08,
-   "fin": 41.9
+   "debut": 39.058,
+   "fin": 39.878
   },
   {
    "mot": "euros.",
-   "debut": 41.9,
-   "fin": 42.18
+   "debut": 39.878,
+   "fin": 40.158
   },
   {
    "mot": "Et",
-   "debut": 42.5,
-   "fin": 42.68
+   "debut": 40.303,
+   "fin": 40.483
   },
   {
    "mot": "vous,",
-   "debut": 42.68,
-   "fin": 42.9
+   "debut": 40.483,
+   "fin": 40.703
   },
   {
    "mot": "vous",
-   "debut": 43.12,
-   "fin": 43.32
+   "debut": 40.923,
+   "fin": 41.123
   },
   {
    "mot": "ajouteriez",
-   "debut": 43.32,
-   "fin": 43.76
+   "debut": 41.123,
+   "fin": 41.563
   },
   {
    "mot": "quoi",
-   "debut": 43.76,
-   "fin": 43.94
+   "debut": 41.563,
+   "fin": 41.743
   },
   {
    "mot": "?",
-   "debut": 43.94,
-   "fin": 44.16
+   "debut": 41.743,
+   "fin": 41.963
   }
  ],
  "mots": [
@@ -569,508 +569,508 @@
   },
   {
    "mot": "Monaco,",
-   "debut": 2.6,
-   "fin": 3.0
+   "debut": 2.385,
+   "fin": 2.785
   },
   {
    "mot": "c",
-   "debut": 3.28,
-   "fin": 3.44
+   "debut": 3.065,
+   "fin": 3.225
   },
   {
    "mot": "'était",
-   "debut": 3.44,
-   "fin": 3.56
+   "debut": 3.225,
+   "fin": 3.345
   },
   {
    "mot": "pour",
-   "debut": 3.56,
-   "fin": 3.76
+   "debut": 3.345,
+   "fin": 3.545
   },
   {
    "mot": "moi.",
-   "debut": 3.76,
-   "fin": 4.02
+   "debut": 3.545,
+   "fin": 3.805
   },
   {
    "mot": "Voilà",
-   "debut": 4.42,
-   "fin": 4.62
+   "debut": 3.988,
+   "fin": 4.188
   },
   {
    "mot": "pour",
-   "debut": 4.62,
-   "fin": 4.82
+   "debut": 4.188,
+   "fin": 4.388
   },
   {
    "mot": "ma",
-   "debut": 4.82,
-   "fin": 4.98
+   "debut": 4.388,
+   "fin": 4.548
   },
   {
    "mot": "femme.",
-   "debut": 4.98,
-   "fin": 5.22
+   "debut": 4.548,
+   "fin": 4.788
   },
   {
    "mot": "Un",
-   "debut": 5.6,
-   "fin": 5.78
+   "debut": 4.986,
+   "fin": 5.166
   },
   {
    "mot": "Range",
-   "debut": 5.78,
-   "fin": 6.08
+   "debut": 5.166,
+   "fin": 5.466
   },
   {
    "mot": "Rover",
-   "debut": 6.08,
-   "fin": 6.46
+   "debut": 5.466,
+   "fin": 5.846
   },
   {
    "mot": "SV",
-   "debut": 6.46,
-   "fin": 6.98
+   "debut": 5.846,
+   "fin": 6.366
   },
   {
    "mot": "Ultra.",
-   "debut": 6.98,
-   "fin": 7.6
+   "debut": 6.366,
+   "fin": 6.967
   },
   {
    "mot": "281",
-   "debut": 8.5,
-   "fin": 8.8
+   "debut": 7.8,
+   "fin": 8.1
   },
   {
    "mot": "000,",
-   "debut": 8.8,
-   "fin": 9.02
+   "debut": 8.1,
+   "fin": 8.32
   },
   {
    "mot": "45",
-   "debut": 9.02,
-   "fin": 9.48
+   "debut": 8.32,
+   "fin": 8.78
   },
   {
    "mot": "euros.",
-   "debut": 9.48,
-   "fin": 9.88
+   "debut": 8.78,
+   "fin": 9.18
   },
   {
    "mot": "Ma",
-   "debut": 10.18,
-   "fin": 10.38
+   "debut": 9.328,
+   "fin": 9.528
   },
   {
    "mot": "Ferrari,",
-   "debut": 10.38,
-   "fin": 10.86
+   "debut": 9.528,
+   "fin": 10.008
   },
   {
    "mot": "en",
-   "debut": 11.16,
-   "fin": 11.28
+   "debut": 10.308,
+   "fin": 10.428
   },
   {
    "mot": "décapotable.",
-   "debut": 11.28,
-   "fin": 12.02
+   "debut": 10.428,
+   "fin": 11.168
   },
   {
    "mot": "650",
-   "debut": 12.46,
-   "fin": 12.94
+   "debut": 11.561,
+   "fin": 12.041
   },
   {
    "mot": "000",
-   "debut": 12.94,
-   "fin": 13.3
+   "debut": 12.041,
+   "fin": 12.401
   },
   {
    "mot": "euros.",
-   "debut": 13.3,
-   "fin": 13.64
+   "debut": 12.401,
+   "fin": 12.736
   },
   {
    "mot": "Une",
-   "debut": 13.92,
-   "fin": 14.1
+   "debut": 12.864,
+   "fin": 13.044
   },
   {
    "mot": "robe",
-   "debut": 14.1,
-   "fin": 14.32
+   "debut": 13.044,
+   "fin": 13.264
   },
   {
    "mot": "Schiaparelli,",
-   "debut": 14.32,
-   "fin": 15.08
+   "debut": 13.264,
+   "fin": 14.024
   },
   {
    "mot": "brodée",
-   "debut": 15.4,
-   "fin": 15.62
+   "debut": 14.344,
+   "fin": 14.564
   },
   {
    "mot": "de",
-   "debut": 15.62,
-   "fin": 15.84
+   "debut": 14.564,
+   "fin": 14.784
   },
   {
    "mot": "cristaux.",
-   "debut": 15.84,
-   "fin": 16.2
+   "debut": 14.784,
+   "fin": 15.144
   },
   {
    "mot": "45",
-   "debut": 16.54,
-   "fin": 16.96
+   "debut": 15.419,
+   "fin": 15.839
   },
   {
    "mot": "000",
-   "debut": 16.96,
-   "fin": 17.18
+   "debut": 15.839,
+   "fin": 16.059
   },
   {
    "mot": "euros.",
-   "debut": 17.18,
-   "fin": 17.48
+   "debut": 16.059,
+   "fin": 16.359
   },
   {
    "mot": "Un",
-   "debut": 17.8,
-   "fin": 17.98
+   "debut": 16.522,
+   "fin": 16.702
   },
   {
    "mot": "Birkin",
-   "debut": 17.98,
-   "fin": 18.44
+   "debut": 16.702,
+   "fin": 17.162
   },
   {
    "mot": "Himalaya.",
-   "debut": 18.44,
-   "fin": 19.12
+   "debut": 17.162,
+   "fin": 17.842
   },
   {
    "mot": "165",
-   "debut": 19.64,
-   "fin": 20.24
+   "debut": 18.362,
+   "fin": 18.962
   },
   {
    "mot": "000",
-   "debut": 20.24,
-   "fin": 20.36
+   "debut": 18.962,
+   "fin": 19.082
   },
   {
    "mot": "euros.",
-   "debut": 20.36,
-   "fin": 20.68
+   "debut": 19.082,
+   "fin": 19.402
   },
   {
    "mot": "L",
-   "debut": 21.0,
-   "fin": 21.1
+   "debut": 19.596,
+   "fin": 19.696
   },
   {
    "mot": "'oiseau",
-   "debut": 21.1,
-   "fin": 21.34
+   "debut": 19.696,
+   "fin": 19.936
   },
   {
    "mot": "de",
-   "debut": 21.34,
-   "fin": 21.54
+   "debut": 19.936,
+   "fin": 20.136
   },
   {
    "mot": "Tiffany,",
-   "debut": 21.54,
-   "fin": 21.96
+   "debut": 20.136,
+   "fin": 20.556
   },
   {
    "mot": "posé",
-   "debut": 22.32,
-   "fin": 22.46
+   "debut": 20.916,
+   "fin": 21.056
   },
   {
    "mot": "sur",
-   "debut": 22.46,
-   "fin": 22.64
+   "debut": 21.056,
+   "fin": 21.236
   },
   {
    "mot": "une",
-   "debut": 22.64,
-   "fin": 22.82
+   "debut": 21.236,
+   "fin": 21.416
   },
   {
    "mot": "pierre",
-   "debut": 22.82,
-   "fin": 23.06
+   "debut": 21.416,
+   "fin": 21.656
   },
   {
    "mot": "de",
-   "debut": 23.06,
-   "fin": 23.32
+   "debut": 21.656,
+   "fin": 21.916
   },
   {
    "mot": "12",
-   "debut": 23.32,
-   "fin": 23.52
+   "debut": 21.916,
+   "fin": 22.116
   },
   {
    "mot": "carats.",
-   "debut": 23.52,
-   "fin": 23.92
+   "debut": 22.116,
+   "fin": 22.516
   },
   {
    "mot": "510",
-   "debut": 24.28,
-   "fin": 24.72
+   "debut": 22.876,
+   "fin": 23.316
   },
   {
    "mot": "000",
-   "debut": 24.72,
-   "fin": 24.92
+   "debut": 23.316,
+   "fin": 23.516
   },
   {
    "mot": "euros.",
-   "debut": 24.92,
-   "fin": 25.22
+   "debut": 23.516,
+   "fin": 23.816
   },
   {
    "mot": "Un",
-   "debut": 25.56,
-   "fin": 25.7
+   "debut": 23.976,
+   "fin": 24.116
   },
   {
    "mot": "morceau",
-   "debut": 25.7,
-   "fin": 26.0
+   "debut": 24.116,
+   "fin": 24.416
   },
   {
    "mot": "de",
-   "debut": 26.0,
-   "fin": 26.14
+   "debut": 24.416,
+   "fin": 24.556
   },
   {
    "mot": "l",
-   "debut": 26.14,
-   "fin": 26.26
+   "debut": 24.556,
+   "fin": 24.676
   },
   {
    "mot": "'escalier",
-   "debut": 26.26,
-   "fin": 26.58
+   "debut": 24.676,
+   "fin": 24.996
   },
   {
    "mot": "d",
-   "debut": 26.58,
-   "fin": 26.78
+   "debut": 24.996,
+   "fin": 25.196
   },
   {
    "mot": "'origine",
-   "debut": 26.78,
-   "fin": 27.1
+   "debut": 25.196,
+   "fin": 25.516
   },
   {
    "mot": "de",
-   "debut": 27.1,
-   "fin": 27.3
+   "debut": 25.516,
+   "fin": 25.716
   },
   {
    "mot": "la",
-   "debut": 27.3,
-   "fin": 27.46
+   "debut": 25.716,
+   "fin": 25.876
   },
   {
    "mot": "Tour",
-   "debut": 27.46,
-   "fin": 27.62
+   "debut": 25.876,
+   "fin": 26.036
   },
   {
    "mot": "Eiffel.",
-   "debut": 27.62,
-   "fin": 28.14
+   "debut": 26.036,
+   "fin": 26.556
   },
   {
    "mot": "A",
-   "debut": 28.14,
-   "fin": 28.4
+   "debut": 26.556,
+   "fin": 26.816
   },
   {
    "mot": "juger",
-   "debut": 28.4,
-   "fin": 28.9
+   "debut": 26.816,
+   "fin": 27.316
   },
   {
    "mot": "450",
-   "debut": 28.9,
-   "fin": 29.72
+   "debut": 27.316,
+   "fin": 28.136
   },
   {
    "mot": "160",
-   "debut": 29.72,
-   "fin": 30.56
+   "debut": 28.136,
+   "fin": 28.976
   },
   {
    "mot": "euros.",
-   "debut": 30.56,
-   "fin": 31.0
+   "debut": 28.976,
+   "fin": 29.416
   },
   {
    "mot": "Et",
-   "debut": 31.38,
-   "fin": 31.48
+   "debut": 29.643,
+   "fin": 29.743
   },
   {
    "mot": "le",
-   "debut": 31.48,
-   "fin": 31.7
+   "debut": 29.743,
+   "fin": 29.963
   },
   {
    "mot": "vrai",
-   "debut": 31.7,
-   "fin": 31.86
+   "debut": 29.963,
+   "fin": 30.123
   },
   {
    "mot": "cadeau,",
-   "debut": 31.86,
-   "fin": 32.34
+   "debut": 30.123,
+   "fin": 30.577
   },
   {
    "mot": "un",
-   "debut": 32.6,
-   "fin": 32.74
+   "debut": 30.802,
+   "fin": 30.942
   },
   {
    "mot": "domaine",
-   "debut": 32.74,
-   "fin": 33.08
+   "debut": 30.942,
+   "fin": 31.282
   },
   {
    "mot": "viticole",
-   "debut": 33.08,
-   "fin": 33.64
+   "debut": 31.282,
+   "fin": 31.842
   },
   {
    "mot": "dans",
-   "debut": 33.64,
-   "fin": 33.8
+   "debut": 31.842,
+   "fin": 32.002
   },
   {
    "mot": "le",
-   "debut": 33.8,
-   "fin": 34.04
+   "debut": 32.002,
+   "fin": 32.242
   },
   {
    "mot": "Var",
-   "debut": 34.04,
-   "fin": 34.22
+   "debut": 32.242,
+   "fin": 32.422
   },
   {
    "mot": "avec",
-   "debut": 34.22,
-   "fin": 34.64
+   "debut": 32.422,
+   "fin": 32.842
   },
   {
    "mot": "sa",
-   "debut": 34.64,
-   "fin": 34.84
+   "debut": 32.842,
+   "fin": 33.042
   },
   {
    "mot": "chapelle.",
-   "debut": 34.84,
-   "fin": 35.36
+   "debut": 33.042,
+   "fin": 33.534
   },
   {
    "mot": "A",
-   "debut": 35.56,
-   "fin": 35.68
+   "debut": 33.715,
+   "fin": 33.835
   },
   {
    "mot": "son",
-   "debut": 35.68,
-   "fin": 35.86
+   "debut": 33.835,
+   "fin": 34.015
   },
   {
    "mot": "nom,",
-   "debut": 35.86,
-   "fin": 36.08
+   "debut": 34.015,
+   "fin": 34.235
   },
   {
    "mot": "4",
-   "debut": 36.44,
-   "fin": 36.68
+   "debut": 34.517,
+   "fin": 34.757
   },
   {
    "mot": "770",
-   "debut": 36.68,
-   "fin": 37.96
+   "debut": 34.757,
+   "fin": 36.037
   },
   {
    "mot": "000",
-   "debut": 37.96,
-   "fin": 38.14
+   "debut": 36.037,
+   "fin": 36.217
   },
   {
    "mot": "euros.",
-   "debut": 38.14,
-   "fin": 38.58
+   "debut": 36.217,
+   "fin": 36.562
   },
   {
    "mot": "Total,",
-   "debut": 38.82,
-   "fin": 39.08
+   "debut": 36.798,
+   "fin": 37.058
   },
   {
    "mot": "6",
-   "debut": 39.56,
-   "fin": 39.78
+   "debut": 37.538,
+   "fin": 37.758
   },
   {
    "mot": "871",
-   "debut": 39.78,
-   "fin": 41.08
+   "debut": 37.758,
+   "fin": 39.058
   },
   {
    "mot": "205",
-   "debut": 41.08,
-   "fin": 41.9
+   "debut": 39.058,
+   "fin": 39.878
   },
   {
    "mot": "euros.",
-   "debut": 41.9,
-   "fin": 42.18
+   "debut": 39.878,
+   "fin": 40.158
   },
   {
    "mot": "Et",
-   "debut": 42.5,
-   "fin": 42.68
+   "debut": 40.303,
+   "fin": 40.483
   },
   {
    "mot": "vous,",
-   "debut": 42.68,
-   "fin": 42.9
+   "debut": 40.483,
+   "fin": 40.703
   },
   {
    "mot": "vous",
-   "debut": 43.12,
-   "fin": 43.32
+   "debut": 40.923,
+   "fin": 41.123
   },
   {
    "mot": "ajouteriez",
-   "debut": 43.32,
-   "fin": 43.76
+   "debut": 41.123,
+   "fin": 41.563
   },
   {
    "mot": "quoi",
-   "debut": 43.76,
-   "fin": 43.94
+   "debut": 41.563,
+   "fin": 41.743
   },
   {
    "mot": "?",
-   "debut": 43.94,
-   "fin": 44.16
+   "debut": 41.743,
+   "fin": 41.963
   }
  ]
 }

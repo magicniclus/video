@@ -134,7 +134,11 @@ Si la voix est un fichier vidéo avec visage, applique les mêmes coupes à l'im
 
 Construis `sortie/timeline.json` à partir de la transcription :
 
-- Accroche (0 à 2 s environ) : montant en très grand + nom de la personne, puis phrase d'ouverture si elle est définie.
+- Accroche (0 à 2 s environ) : la photo la plus spectaculaire de l'épisode, plein écran, avec le montant en très grand par-dessus (+ le nom de la personne s'il y en a une), puis la phrase d'ouverture si elle est définie.
+  - Jamais de carton de texte sur fond noir ou uni en ouverture, et pas de chiffre qui monte de zéro pendant plusieurs secondes : la toute première image doit déjà montrer un bien.
+  - La voix commence dans la première demi-seconde. S'il y a un silence au début de l'enregistrement, coupe-le.
+  - Le premier achat apparaît à l'écran avant la 4e seconde.
+  - Raison : sur la première vidéo publiée (ouverture de 6 s en texte sur fond noir, durée 66 s), plus de la moitié des spectateurs sont partis dans les toutes premières secondes, avec 12 s de visionnage moyen et 75 % d'abandon. L'échantillon était très petit, mais c'est le défaut à corriger en priorité.
 - Un segment par achat. Le segment commence au premier mot qui correspond au nom de l'achat ou à l'un de ses `mots_cles` (comparaison sans accents ni majuscules, tolérante aux pluriels). Il se termine au début du segment suivant.
 - Révélation de l'objet mystère : dernier segment avant la fin, avec un bandeau « Objet mystère ».
 - Fin : phrase de fin avec le reste du budget en très grand (`{reste}` au format parlé, ex. « 2 millions »). Pas de « Panier n°{numero} » à l'écran.
@@ -191,7 +195,8 @@ Contrôle le fichier avec `ffprobe` et dis clairement ce qui passe ou non :
 - résolution et présence de la piste audio ;
 - la voix reste nettement au-dessus de la musique et des bruitages sur toute la durée (écoute trois passages ou mesure les niveaux) ;
 - aucun plan fixe de plus de 3 s sans raison, et aucun mouvement identique sur trois plans de suite ;
-- durée : vise 30 à 60 s, signale au-delà de 90 s ;
+- durée : vise 40 à 45 s, signale au-delà de 55 s et propose alors ce qui peut être raccourci (un achat en moins, une phrase plus courte) ;
+- ouverture : extrais l'image à 0 s et celle à 3,5 s. La première doit montrer une photo plein écran avec le montant, la seconde le premier achat. Si l'une des deux est un carton de texte seul, corrige avant de livrer ;
 - valeur finale du compteur = budget − total des achats = montant affiché dans la phrase de fin ;
 - extrais au moins 5 images (accroche, un prix, le rappel d'abonnement, une incrustation, la fin), recadre chacune en 4:5 au centre (1080 × 1350) et regarde-les : compteur, étiquette, prix, sous-titres et incrustations doivent y être entiers. Si un élément est coupé, corrige la composition et refais le rendu avant de livrer.
 

@@ -4,7 +4,16 @@
   {
    "t": 0.0,
    "scene": "montant",
-   "titre": "Accroche : 141 899 445 € plein écran"
+   "titre": "Accroche : le domaine plein écran + 141 899 445 €",
+   "media": "domaine-1.jpg",
+   "mv": [
+    0.2,
+    0.5,
+    1.0,
+    0.3,
+    0.5,
+    1.08
+   ]
   },
   {
    "t": {
@@ -27,11 +36,23 @@
   },
   {
    "t": {
-    "sur": "Voilà"
+    "sur": "Voilà",
+    "dec": -0.15
    },
-   "scene": "carton",
-   "carton": "POUR MA FEMME",
-   "titre": "Carton « Pour ma femme », compteur 0 €"
+   "achat": 0,
+   "media": "range-1.jpg",
+   "type": "rappel",
+   "mode": "pose",
+   "mv": [
+    0.55,
+    0.5,
+    1.0,
+    0.55,
+    0.5,
+    1.05
+   ],
+   "texte": "Pour ma femme",
+   "titre": "Premier achat à l'écran : Range Rover + « Pour ma femme »"
   },
   {
    "t": {
@@ -44,10 +65,10 @@
    "mv": [
     0.55,
     0.5,
-    1.0,
+    1.05,
     0.55,
     0.5,
-    1.1
+    1.14
    ],
    "credit": "rangerover.com",
    "titre": "Range Rover SV Ultra, extérieur : zoom avant"
@@ -448,6 +469,6 @@
  "fin": {
   "sur": "quoi",
   "fin": true,
-  "dec": 1.6
+  "dec": 1.3
  }
 }

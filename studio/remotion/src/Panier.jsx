@@ -136,13 +136,16 @@ const Accroche = ({tl, f}) => {
 };
 
 // Accroche courte : le montant seul, plein écran, puis le nom de la chaîne
-const Montant = ({tl, f}) => {
+// Accroche : une photo de l'épisode plein écran, le montant par-dessus, lisible dès la toute première image
+const Montant = ({tl, plan, f, n}) => {
   const c = tl.marque.couleurs;
-  const s = spring({frame: f - 1, fps: 30, config: {damping: 13, stiffness: 150}});
+  const s = spring({frame: f + 5, fps: 30, config: {damping: 13, stiffness: 150}});
+  const ombre = '0 6px 28px #000, 0 0 60px #000a';
   return <AbsoluteFill style={{background: `radial-gradient(circle at 50% 46%, #3a2f10 0%, ${c.fond} 62%)`, alignItems: 'center'}}>
-    <div style={{position: 'absolute', top: 700, fontFamily: 'Inter', fontWeight: 700, fontSize: 32, letterSpacing: 7, color: c.accent, opacity: s}}>{tl.accroche.surtitre}</div>
-    <div style={{position: 'absolute', top: 780, fontFamily: 'Anton', fontSize: 168, color: c.texte, fontVariantNumeric: 'tabular-nums', whiteSpace: 'nowrap', transform: `scale(${0.7 + 0.3 * s})`}}>{eur(tl.accroche.montant)}</div>
-    {tl.marque.nom_chaine && <div style={{position: 'absolute', top: 1040, fontFamily: 'Inter', fontWeight: 700, fontSize: 34, letterSpacing: 6, color: c.texte, opacity: 0.8 * interpolate(f, [12, 22], [0, 1], clamp)}}>{tl.marque.nom_chaine.toUpperCase()}</div>}
+    {plan.media && <><Media plan={plan} f={f} n={n} /><AbsoluteFill style={{background: 'linear-gradient(#0007 0%, #0003 30%, #0008 46%, #0008 60%, #0003 78%, #0009 100%)'}} /></>}
+    <div style={{position: 'absolute', top: 700, fontFamily: 'Inter', fontWeight: 700, fontSize: 32, letterSpacing: 7, color: c.accent, textShadow: ombre}}>{tl.accroche.surtitre}</div>
+    <div style={{position: 'absolute', top: 780, fontFamily: 'Anton', fontSize: 168, color: c.texte, fontVariantNumeric: 'tabular-nums', whiteSpace: 'nowrap', textShadow: ombre, transform: `scale(${0.9 + 0.1 * s})`}}>{eur(tl.accroche.montant)}</div>
+    {tl.marque.nom_chaine && <div style={{position: 'absolute', top: 1040, fontFamily: 'Inter', fontWeight: 700, fontSize: 34, letterSpacing: 6, color: c.texte, textShadow: ombre, opacity: 0.9}}>{tl.marque.nom_chaine.toUpperCase()}</div>}
   </AbsoluteFill>;
 };
 
@@ -229,7 +232,7 @@ const Plan = ({tl, plan, n}) => {
   const aff = tl.marque.affichage || {sources: true, mention_illustration: true, numero_panier: true};
   if (plan.scene === 'accroche') return <Accroche tl={tl} f={f} />;
   if (plan.scene === 'fin') return <Fin tl={tl} f={f} plan={plan} />;
-  if (plan.scene === 'montant') return <Montant tl={tl} f={f} />;
+  if (plan.scene === 'montant') return <Montant tl={tl} plan={plan} f={f} n={n} />;
   if (plan.scene === 'carton') return <Carton tl={tl} plan={plan} f={f} />;
   if (plan.scene === 'prix') return <CartePrix tl={tl} plan={plan} f={f} />;
   if (plan.scene === 'split') return <><Split tl={tl} plan={plan} f={f} />{aff.sources && <Petit style={{right: 48, top: 1462}}>Source : {plan.credit}</Petit>}</>;
