@@ -171,7 +171,10 @@ Génère `sortie/storyboard.png` : une planche avec une vignette par plan (image
 Produis dans `sortie/` :
 - `panier-{numero}.mp4` (H.264, AAC, 1080 × 1920) ;
 - `miniature.png` (l'accroche) ;
-- `legende.txt` : un titre court, une description de deux lignes qui reprend la question finale (à qui filer le reste) et demande le montant ou la personne du prochain panier, quelques hashtags.
+- `legende.txt`, en trois blocs prêts à copier, que tu redonnes aussi dans le compte rendu :
+  - TITRE : celui donné par Nicolas, tel quel ; sinon un titre court (moins de 70 caractères) avec le montant et le sujet ;
+  - DESCRIPTION : une phrase de contexte, la liste des achats avec leur prix exact, la question finale de la vidéo mot pour mot, la mention que le scénario est fictif, puis 3 à 5 hashtags ;
+  - TAGS : 15 à 25 mots-clés séparés par des virgules (jeu ou personne, montant, lieux, marques et modèles montrés, « panier de vie », nom de la chaîne), 500 caractères au plus. Aucun tag sur un produit absent de la vidéo.
 
 Contrôle le fichier avec `ffprobe` et dis clairement ce qui passe ou non :
 - résolution et présence de la piste audio ;
