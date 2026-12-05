@@ -170,12 +170,20 @@ Génère `sortie/storyboard.png` : une planche avec une vignette par plan (image
 
 Produis dans `sortie/` :
 - `panier-{numero}.mp4` (H.264, AAC, 1080 × 1920) ;
-- `miniature.png` (l'accroche) ;
+- `miniature.png` (l'accroche, image de secours) ;
 - `legende.txt`, avec un bloc par plateforme, prêt à copier, que tu redonnes aussi dans le compte rendu. Les trois plateformes ne lisent pas les mêmes champs : n'écris jamais un seul texte pour les trois.
   - YOUTUBE SHORTS : TITRE (celui de Nicolas tel quel, sinon moins de 70 caractères avec le montant et le sujet, le mot-clé principal au début) ; DESCRIPTION (une phrase de contexte, la liste des achats avec leur prix exact, la question finale de la vidéo mot pour mot, la mention que le scénario est fictif, 3 hashtags) ; TAGS (15 à 25 mots-clés séparés par des virgules, 500 caractères au plus : jeu ou personne, montant, lieux, marques et modèles montrés, « panier de vie », nom de la chaîne).
   - TIKTOK : une LÉGENDE courte, une à deux lignes : l'accroche avec le montant, puis la question finale, la mention « Scénario fictif », 4 à 5 hashtags. Pas de liste de prix, pas de champ tags.
   - INSTAGRAM REELS : une LÉGENDE dont les deux premières lignes portent l'accroche et la question (seul le début s'affiche avant « plus »), puis la liste des achats avec leur prix, la mention fictive, 5 hashtags au plus.
   - Partout : aucun tag ni hashtag sur un produit absent de la vidéo, et les montants viennent de `panier.json`. Les limites des plateformes changent : en cas de doute, vérifie-les avant d'écrire.
+- `couvertures/couverture-1.png`, `-2.png`, `-3.png` : trois images de couverture verticales (1080 × 1920), à chaque épisode, sans attendre qu'on te les demande. Leur seul but est de faire cliquer.
+  - Trois angles différents, pour que Nicolas puisse choisir ou tester : une personne ou un couple avec une émotion lisible (visage, regard, sourire) ; l'objet le plus désirable de l'épisode en très gros plan ; un mélange des deux (visage + objet en médaillon, ou avant/après).
+  - Photos : prends d'abord celles que Nicolas fournit. Sinon va chercher toi-même des photos ou des extraits vidéo dans les banques libres (une image extraite d'une vidéo libre convient), en plus des photos des achats. Vise le haut de gamme : tenue de soirée, lumière chaude, décor de luxe. Mêmes règles de droits et de `licences.json` qu'au §11 ; jamais la photo d'une personne célèbre, jamais le mannequin d'une marque présenté comme un personnage de l'histoire.
+  - Si aucune photo libre n'est à la hauteur, dis-le franchement, livre quand même les trois meilleures versions possibles, et donne à Nicolas une consigne prête à coller dans un générateur d'images pour obtenir la photo idéale.
+  - Texte : cinq mots au plus en très grand (police des titres), le montant en couleur `accent`, rien d'autre qu'un surtitre court et le nom de la chaîne. Tout doit se lire sur une vignette de téléphone : vérifie en réduisant l'image à 200 px de large.
+  - Cadrage : sujet et texte dans la zone centrale (ils doivent survivre au recadrage 4:5 de la grille Instagram et aux zones interdites du §6) ; aucun texte posé sur un visage ; fort contraste entre le sujet et le fond.
+  - Honnêteté : la couverture promet seulement ce que la vidéo montre (mêmes montants que `panier.json`, pas d'objet absent de l'épisode).
+  - Regarde chaque couverture avant de la livrer et corrige celles où le sujet est coupé, flou ou masqué par le texte.
 
 Contrôle le fichier avec `ffprobe` et dis clairement ce qui passe ou non :
 - résolution et présence de la piste audio ;
