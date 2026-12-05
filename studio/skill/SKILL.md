@@ -184,6 +184,7 @@ Produis dans `sortie/` :
   - Cadrage : sujet et texte dans la zone centrale (ils doivent survivre au recadrage 4:5 de la grille Instagram et aux zones interdites du §6) ; aucun texte posé sur un visage ; fort contraste entre le sujet et le fond.
   - Honnêteté : la couverture promet seulement ce que la vidéo montre (mêmes montants que `panier.json`, pas d'objet absent de l'épisode).
   - Regarde chaque couverture avant de la livrer et corrige celles où le sujet est coupé, flou ou masqué par le texte.
+  - Tests : aucune des trois plateformes n'offre de test A/B intégré pour la couverture d'un Short (l'outil de YouTube exclut les Shorts ; TikTok n'en a pas pour les publications normales ; Instagram propose seulement les « Reels d'essai », montrés d'abord aux non-abonnés). Vérifie que c'est toujours vrai avant de l'affirmer. Dans le compte rendu, indique quelle couverture poster sur quelle plateforme pour comparer (une couverture différente par plateforme, puis la gagnante partout à l'épisode suivant) et rappelle à Nicolas de noter les vues à 48 h.
 
 Contrôle le fichier avec `ffprobe` et dis clairement ce qui passe ou non :
 - résolution et présence de la piste audio ;
