@@ -171,10 +171,11 @@ Génère `sortie/storyboard.png` : une planche avec une vignette par plan (image
 Produis dans `sortie/` :
 - `panier-{numero}.mp4` (H.264, AAC, 1080 × 1920) ;
 - `miniature.png` (l'accroche) ;
-- `legende.txt`, en trois blocs prêts à copier, que tu redonnes aussi dans le compte rendu :
-  - TITRE : celui donné par Nicolas, tel quel ; sinon un titre court (moins de 70 caractères) avec le montant et le sujet ;
-  - DESCRIPTION : une phrase de contexte, la liste des achats avec leur prix exact, la question finale de la vidéo mot pour mot, la mention que le scénario est fictif, puis 3 à 5 hashtags ;
-  - TAGS : 15 à 25 mots-clés séparés par des virgules (jeu ou personne, montant, lieux, marques et modèles montrés, « panier de vie », nom de la chaîne), 500 caractères au plus. Aucun tag sur un produit absent de la vidéo.
+- `legende.txt`, avec un bloc par plateforme, prêt à copier, que tu redonnes aussi dans le compte rendu. Les trois plateformes ne lisent pas les mêmes champs : n'écris jamais un seul texte pour les trois.
+  - YOUTUBE SHORTS : TITRE (celui de Nicolas tel quel, sinon moins de 70 caractères avec le montant et le sujet, le mot-clé principal au début) ; DESCRIPTION (une phrase de contexte, la liste des achats avec leur prix exact, la question finale de la vidéo mot pour mot, la mention que le scénario est fictif, 3 hashtags) ; TAGS (15 à 25 mots-clés séparés par des virgules, 500 caractères au plus : jeu ou personne, montant, lieux, marques et modèles montrés, « panier de vie », nom de la chaîne).
+  - TIKTOK : une LÉGENDE courte, une à deux lignes : l'accroche avec le montant, puis la question finale, la mention « Scénario fictif », 4 à 5 hashtags. Pas de liste de prix, pas de champ tags.
+  - INSTAGRAM REELS : une LÉGENDE dont les deux premières lignes portent l'accroche et la question (seul le début s'affiche avant « plus »), puis la liste des achats avec leur prix, la mention fictive, 5 hashtags au plus.
+  - Partout : aucun tag ni hashtag sur un produit absent de la vidéo, et les montants viennent de `panier.json`. Les limites des plateformes changent : en cas de doute, vérifie-les avant d'écrire.
 
 Contrôle le fichier avec `ffprobe` et dis clairement ce qui passe ou non :
 - résolution et présence de la piste audio ;
