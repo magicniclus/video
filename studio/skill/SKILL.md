@@ -145,7 +145,8 @@ Règles d'image :
 - Format 1080 × 1920, 30 images/s.
 - Chaque image remplit l'écran par recadrage centré, jamais par étirement. Une image paysage ou trop petite est posée nette au centre sur sa propre version floutée en fond.
 - Le mouvement de chaque plan et le rythme des changements suivent le §11 : jamais le même zoom appliqué à toutes les images.
-- Zones interdites pour tout texte : les 12 % du haut et les 22 % du bas, occupés par l'interface des applications.
+- Zone sûre, obligatoire : la même vidéo est publiée telle quelle sur YouTube, TikTok et Instagram, qui ne la montrent pas de la même façon (Instagram la recadre en 4:5 dans le fil et en 3:4 sur le profil, certains téléphones coupent le haut et le bas, chaque appli pose ses boutons par-dessus). Tout ce qui doit se lire ou se voir bouger (compteur, étiquettes, prix, sous-titres, incrustations, rappel d'abonnement, cartons, accroche, écran de fin) tient entre y = 300 et y = 1500 sur l'image de 1920 de haut, et à 48 px au moins des bords gauche et droit. Seule l'image de fond remplit tout l'écran : elle peut être coupée sans dommage, donc ne place jamais le sujet principal d'une photo hors de cette bande.
+- Ne règle jamais ces positions plan par plan : elles sont définies une fois dans la composition (constantes de zone sûre) et tout l'habillage s'y réfère.
 
 ## 7. Habillage (composition Remotion « Panier »)
 
@@ -192,7 +193,7 @@ Contrôle le fichier avec `ffprobe` et dis clairement ce qui passe ou non :
 - aucun plan fixe de plus de 3 s sans raison, et aucun mouvement identique sur trois plans de suite ;
 - durée : vise 30 à 60 s, signale au-delà de 90 s ;
 - valeur finale du compteur = budget − total des achats = montant affiché dans la phrase de fin ;
-- extrais 3 images (début, milieu, fin) et regarde-les pour vérifier qu'aucun texte ne déborde ou ne tombe en zone interdite.
+- extrais au moins 5 images (accroche, un prix, le rappel d'abonnement, une incrustation, la fin), recadre chacune en 4:5 au centre (1080 × 1350) et regarde-les : compteur, étiquette, prix, sous-titres et incrustations doivent y être entiers. Si un élément est coupé, corrige la composition et refais le rendu avant de livrer.
 
 ## 10. Compte rendu
 

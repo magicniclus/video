@@ -1,8 +1,8 @@
 import React from 'react';
 import {AbsoluteFill, Audio, Img, OffthreadVideo, Sequence, staticFile, useCurrentFrame, interpolate, spring, Easing} from 'remotion';
 
-// Zones interdites : 12 % en haut, 22 % en bas (interface des applications)
-const HAUT = 232, BAS = 1920 - 424;
+// Zone sûre : tout l'habillage tient entre y = 300 et y = 1500 (reste visible après recadrage 4:5 d'Instagram et sous l'interface des applis). L'image de fond, elle, peut déborder.
+const HAUT = 286, BAS = 1500;
 const ease = Easing.bezier(0.4, 0, 0.2, 1);
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'};
 
@@ -87,7 +87,7 @@ const Etiquette = ({tl, plan, f}) => {
   </div>;
 };
 
-const Badge = ({tl, texte, f, haut = 420}) => {
+const Badge = ({tl, texte, f, haut = 484}) => {
   const c = tl.marque.couleurs, s = spring({frame: f, fps: 30, config: {damping: 12, stiffness: 170}});
   if (f < 0) return null;
   return <div style={{position: 'absolute', right: 48, top: haut, fontFamily: 'Inter', fontWeight: 800, fontSize: 46, color: c.fond, background: c.texte,
@@ -98,7 +98,7 @@ const Abonnement = ({tl, frame, de, a}) => {
   if (frame < de || frame > a) return null;
   const c = tl.marque.couleurs;
   const s = spring({frame: frame - de, fps: 30, config: {damping: 9, stiffness: 190}}) * interpolate(frame, [a - 7, a], [1, 0], clamp);
-  return <div style={{position: 'absolute', left: 48, top: 420, display: 'flex', alignItems: 'center', gap: 16, fontFamily: 'Inter', fontWeight: 800, fontSize: 42,
+  return <div style={{position: 'absolute', left: 48, top: 484, display: 'flex', alignItems: 'center', gap: 16, fontFamily: 'Inter', fontWeight: 800, fontSize: 42,
     color: c.fond, background: c.accent, padding: '14px 30px 14px 22px', borderRadius: 999, transform: `scale(${s})`, transformOrigin: 'left center', boxShadow: '0 10px 30px #0008'}}>
     <svg width="44" height="44" viewBox="0 0 24 24"><path fill={c.fond} d="M12 22a2.5 2.5 0 0 0 2.5-2.5h-5A2.5 2.5 0 0 0 12 22Zm7-6V11a7 7 0 0 0-5.5-6.84V3.5a1.5 1.5 0 0 0-3 0v.66A7 7 0 0 0 5 11v5l-2 2v1h18v-1l-2-2Z"/></svg>
     Abonne-toi
@@ -241,7 +241,7 @@ const Plan = ({tl, plan, n}) => {
     {plan.type === 'produit' && plan.achat !== undefined && <Etiquette tl={tl} plan={plan} f={f} />}
     {aff.mention_illustration && plan.type === 'ambiance' && <div style={{position: 'absolute', left: 48, top: 1462, fontFamily: 'Inter', fontWeight: 700, fontSize: 26, color: c.fond, background: '#ffffffcc', padding: '4px 14px', borderRadius: 8}}>Image d'illustration</div>}
     {plan.texte && <div style={{position: 'absolute', left: 0, right: 0, top: 640, textAlign: 'center', fontFamily: 'Anton', fontSize: 120, color: c.texte, textShadow: '0 6px 24px #000'}}>{plan.texte}</div>}
-    {plan.badge && <Badge tl={tl} texte={plan.badge} f={plan.badge_a_f ? plan.de + f - plan.badge_a_f : f - 6} haut={plan.badge_haut || (plan.prix_a_f ? 520 : 420)} />}
+    {plan.badge && <Badge tl={tl} texte={plan.badge} f={plan.badge_a_f ? plan.de + f - plan.badge_a_f : f - 6} haut={plan.badge_haut || (plan.prix_a_f ? 584 : 484)} />}
     {aff.sources && plan.credit && <Petit style={{right: 48, top: 1466}}>Source : {plan.credit}</Petit>}
   </AbsoluteFill>;
 };
