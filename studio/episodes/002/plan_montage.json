@@ -1,348 +1,179 @@
 {
- "note": "Chaque plan est accroché à un mot de la voix (sur, occ, fin, dec) : le minutage suit la voix. mv = [x0,y0,z0,x1,y1,z1].",
+ "note": "Chaque plan est accroché à un mot de la voix. mv = [x0,y0,z0,x1,y1,z1]. Toutes les photos en plein écran.",
  "plans": [
   {
    "t": 0.0,
    "scene": "montant",
-   "titre": "Accroche : le domaine plein écran + 141 899 445 €",
-   "media": "domaine-1.jpg",
+   "media": "escalier-1.jpg",
    "mv": [
-    0.2,
     0.5,
-    1.0,
-    0.3,
-    0.5,
-    1.08
-   ]
-  },
-  {
-   "t": {
-    "sur": "Monaco"
-   },
-   "media": "odeon-1.jpg",
-   "type": "rappel",
-   "mode": "pose",
-   "mv": [
-    0.74,
     0.55,
     1.0,
-    0.74,
-    0.45,
-    1.08
-   ],
-   "badge": "Épisode 1",
-   "credit": "odeon.mc",
-   "titre": "Tour Odéon (reprise de l'épisode 1), compteur 0 €"
-  },
-  {
-   "t": {
-    "sur": "Voilà",
-    "dec": -0.15
-   },
-   "achat": 0,
-   "media": "range-1.jpg",
-   "type": "rappel",
-   "mode": "pose",
-   "mv": [
-    0.55,
-    0.5,
-    1.0,
-    0.55,
-    0.5,
-    1.05
-   ],
-   "texte": "Pour ma femme",
-   "titre": "Premier achat à l'écran : Range Rover + « Pour ma femme »"
-  },
-  {
-   "t": {
-    "sur": "Range Rover"
-   },
-   "achat": 0,
-   "media": "range-1.jpg",
-   "type": "produit",
-   "mode": "pose",
-   "mv": [
-    0.55,
-    0.5,
-    1.05,
-    0.55,
-    0.5,
-    1.14
-   ],
-   "credit": "rangerover.com",
-   "titre": "Range Rover SV Ultra, extérieur : zoom avant"
-  },
-  {
-   "t": {
-    "sur": "281"
-   },
-   "achat": 0,
-   "media": "range-2.jpg",
-   "type": "produit",
-   "mode": "plein",
-   "mv": [
-    0.35,
-    0.5,
-    1.0,
-    0.68,
-    0.5,
-    1.0
-   ],
-   "prix_a": {
-    "sur": "281"
-   },
-   "credit": "rangerover.com",
-   "titre": "Intérieur : travelling + prix"
-  },
-  {
-   "t": {
-    "sur": "Ma Ferrari"
-   },
-   "media": "ferrari-rouge-1.jpg",
-   "type": "rappel",
-   "mode": "pose",
-   "mv": [
-    0.72,
-    0.5,
-    1.25,
-    0.72,
-    0.5,
-    1.35
-   ],
-   "badge": "Épisode 1",
-   "credit": "ferrari.com",
-   "titre": "Flash : la 12Cilindri rouge de l'épisode 1"
-  },
-  {
-   "t": {
-    "sur": "décapotable"
-   },
-   "achat": 1,
-   "media": "spider-1.jpg",
-   "type": "produit",
-   "mode": "pose",
-   "mv": [
-    0.42,
-    0.55,
-    1.0,
-    0.56,
-    0.55,
-    1.0
-   ],
-   "credit": "Ferrari Approved",
-   "titre": "12Cilindri Spider, trois quarts avant : travelling"
-  },
-  {
-   "t": {
-    "sur": "650"
-   },
-   "achat": 1,
-   "media": "spider-2.jpg",
-   "type": "produit",
-   "mode": "pose",
-   "mv": [
-    0.5,
-    0.55,
-    1.12,
-    0.5,
-    0.55,
-    1.0
-   ],
-   "prix_a": {
-    "sur": "650"
-   },
-   "credit": "Ferrari Approved",
-   "titre": "Trois quarts arrière : dézoom + prix"
-  },
-  {
-   "t": {
-    "sur": "robe"
-   },
-   "achat": 2,
-   "media": "robe-1.jpg",
-   "type": "produit",
-   "mode": "plein",
-   "mv": [
-    0.5,
-    0.3,
-    1.25,
-    0.5,
-    0.6,
-    1.25
-   ],
-   "credit": "schiaparelli.com",
-   "titre": "Robe Stingray, packshot : travelling vertical",
-   "etiquette_haut": 1180
-  },
-  {
-   "t": {
-    "sur": "brodée"
-   },
-   "achat": 2,
-   "media": "robe-3.jpg",
-   "type": "produit",
-   "mode": "plein",
-   "mv": [
-    0.4,
-    0.3,
-    1.0,
-    0.5,
-    0.55,
-    1.15
-   ],
-   "credit": "schiaparelli.com",
-   "titre": "Gros plan sur les cristaux"
-  },
-  {
-   "t": {
-    "sur": "45"
-   },
-   "achat": 2,
-   "media": "robe-2.jpg",
-   "type": "produit",
-   "mode": "plein",
-   "mv": [
-    0.5,
-    0.35,
-    1.3,
     0.5,
     0.45,
-    1.15
-   ],
-   "prix_a": {
-    "sur": "45"
-   },
-   "credit": "schiaparelli.com",
-   "titre": "Robe portée : dézoom + prix"
-  },
-  {
-   "t": {
-    "sur": "Birkin"
-   },
-   "achat": 3,
-   "media": "birkin-1.jpg",
-   "type": "produit",
-   "mode": "pose",
-   "mv": [
-    0.5,
-    0.55,
-    1.0,
-    0.5,
-    0.55,
     1.1
    ],
-   "credit": "Collector Square",
-   "titre": "Birkin Himalaya, face : zoom lent"
+   "titre": "Accroche : l'escalier plein écran + « 141 M€ »"
   },
   {
    "t": {
-    "sur": "165"
+    "sur": "morceau"
    },
-   "achat": 3,
-   "media": "birkin-2.jpg",
-   "type": "produit",
-   "mode": "pose",
+   "scene": "montant",
+   "media": "escalier-2.jpg",
    "mv": [
-    0.4,
     0.5,
-    1.25,
+    0.4,
+    1.0,
+    0.5,
+    0.36,
+    1.12
+   ],
+   "titre": "La plaque « tour Eiffel 1889 », 141 M€ reste affiché"
+  },
+  {
+   "t": {
+    "sur": "D'abord"
+   },
+   "achat": 0,
+   "media": "spider-1.jpg",
+   "type": "produit",
+   "mv": [
+    0.28,
     0.6,
-    0.55,
-    1.25
+    1.0,
+    0.62,
+    0.6,
+    1.0
+   ],
+   "titre": "Ferrari, trois quarts avant : travelling + étiquette et prix"
+  },
+  {
+   "t": {
+    "sur": "Spider"
+   },
+   "achat": 0,
+   "media": "spider-2.jpg",
+   "type": "produit",
+   "mv": [
+    0.7,
+    0.6,
+    1.05,
+    0.4,
+    0.6,
+    1.0
    ],
    "prix_a": {
-    "sur": "165"
+    "sur": "650"
    },
-   "credit": "Collector Square",
-   "titre": "Trois quarts : travelling sur le crocodile + prix"
+   "titre": "Trois quarts arrière : travelling retour, compteur + 650 000 €"
   },
   {
    "t": {
-    "sur": "L'oiseau"
+    "sur": "Son sac"
    },
-   "achat": 4,
-   "media": "collier-1.jpg",
+   "achat": 1,
+   "media": "birkin-1.jpg",
    "type": "produit",
-   "mode": "pose",
    "mv": [
     0.5,
     0.5,
     1.0,
     0.5,
-    0.6,
+    0.52,
     1.08
    ],
-   "credit": "tiffany.fr",
-   "abonnement": [
-    {
-     "sur": "euros",
-     "occ": 4,
-     "fin": true,
-     "dec": 0.15
+   "apercu": {
+    "media": "escalier-1.jpg",
+    "de": {
+     "sur": "Son sac",
+     "dec": 0.1
     },
-    {
-     "sur": "euros",
-     "occ": 4,
-     "fin": true,
-     "dec": 2.0
-    }
+    "a": {
+     "sur": "Birkin",
+     "dec": 0.25
+    },
+    "texte": "La tour Eiffel arrive…"
+   },
+   "titre": "Birkin de face + RELANCE : aperçu flouté de l'escalier"
+  },
+  {
+   "t": {
+    "sur": "165"
+   },
+   "achat": 1,
+   "media": "birkin-2.jpg",
+   "type": "produit",
+   "mv": [
+    0.45,
+    0.5,
+    1.1,
+    0.55,
+    0.52,
+    1.0
    ],
-   "titre": "Collier entier + rappel d'abonnement"
+   "prix_a": {
+    "sur": "165"
+   },
+   "titre": "Trois quarts, compteur + 165 000 €"
+  },
+  {
+   "t": {
+    "sur": "J'ai hésité"
+   },
+   "scene": "duel",
+   "haut": "birkin-1.jpg",
+   "bas": "kelly-1.jpg",
+   "gris_a": {
+    "sur": "deux fois"
+   },
+   "question": "Toi, lequel ?",
+   "titre": "DUEL : Birkin 165 000 € / Kelly 330 200 €, « Toi, lequel ? », le Kelly se grise"
+  },
+  {
+   "t": {
+    "sur": "Son bijou"
+   },
+   "achat": 2,
+   "media": "collier-1.jpg",
+   "type": "produit",
+   "mv": [
+    0.5,
+    0.5,
+    1.0,
+    0.5,
+    0.56,
+    1.12
+   ],
+   "titre": "Collier entier : zoom vers l'oiseau"
   },
   {
    "t": {
     "sur": "posé"
    },
-   "achat": 4,
+   "achat": 2,
    "media": "collier-2.jpg",
    "type": "produit",
-   "mode": "plein",
    "mv": [
     0.5,
     0.45,
     1.0,
     0.5,
-    0.45,
-    1.14
+    0.5,
+    1.15
    ],
-   "badge": "12 carats",
-   "badge_a": {
-    "sur": "12"
-   },
    "prix_a": {
     "sur": "510"
    },
-   "credit": "tiffany.fr",
-   "titre": "Gros plan : l'oiseau et la pierre, « 12 carats » + prix"
+   "titre": "Gros plan sur l'oiseau et la pierre, compteur + 510 000 €"
   },
   {
    "t": {
-    "sur": "escalier"
+    "sur": "Et le morceau"
    },
-   "achat": 5,
-   "media": "escalier-1.jpg",
-   "type": "produit",
-   "mode": "plein",
-   "mv": [
-    0.5,
-    0.62,
-    1.0,
-    0.5,
-    0.4,
-    1.0
-   ],
-   "credit": "Artcurial",
-   "titre": "Le tronçon d'escalier : travelling vertical"
-  },
-  {
-   "t": {
-    "sur": "tour Eiffel"
-   },
-   "achat": 5,
+   "achat": 3,
    "media": "tour-eiffel-1.jpg",
    "type": "ambiance",
-   "mode": "plein",
    "mv": [
     0.55,
     0.55,
@@ -351,124 +182,184 @@
     0.45,
     1.1
    ],
-   "credit": "Artcurial (photo d'archive BnF)",
-   "titre": "La tour Eiffel en 1889, photo d'archive du lot"
+   "titre": "La tour Eiffel en 1889 (photo d'archive du lot)"
   },
   {
    "t": {
-    "sur": "Adjugé"
+    "sur": "quatorze"
    },
-   "achat": 5,
+   "achat": 3,
+   "media": "escalier-1.jpg",
+   "type": "produit",
+   "mv": [
+    0.5,
+    0.7,
+    1.15,
+    0.5,
+    0.3,
+    1.15
+   ],
+   "badge": "14 marches",
+   "titre": "PROMESSE TENUE : l'escalier, travelling vertical"
+  },
+  {
+   "t": {
+    "sur": "Adjugées"
+   },
+   "achat": 3,
    "media": "escalier-2.jpg",
    "type": "produit",
-   "mode": "plein",
    "mv": [
     0.5,
     0.42,
     1.0,
     0.5,
-    0.35,
-    1.25
+    0.36,
+    1.2
    ],
-   "badge": "Adjugé - Artcurial, mai 2026",
+   "badge": "Adjugé – Artcurial, mai 2026",
+   "badge_haut": 980,
    "prix_a": {
     "sur": "450"
    },
-   "credit": "Artcurial",
-   "titre": "Plaque « Escalier d'origine, tour Eiffel, 1889 » + adjugé",
-   "badge_haut": 980
+   "titre": "La plaque + « Adjugé – Artcurial, mai 2026 », compteur + 450 160 €"
   },
   {
    "t": {
-    "sur": "vrai cadeau"
+    "sur": "Pour l'installer"
    },
-   "achat": 6,
-   "media": "domaine-1.jpg",
-   "type": "produit",
-   "mode": "plein",
+   "media": "domaine-3.jpg",
+   "type": "rappel",
    "mv": [
-    0.2,
+    0.4,
     0.5,
     1.0,
+    0.6,
     0.5,
+    1.06
+   ],
+   "titre": "« Il fallait un jardin » : les vignes + « Abonne-toi »",
+   "abonnement": [
+    {
+     "sur": "euros",
+     "occ": 4,
+     "fin": true,
+     "dec": 0.2
+    },
+    {
+     "sur": "euros",
+     "occ": 4,
+     "fin": true,
+     "dec": 1.8
+    }
+   ]
+  },
+  {
+   "t": {
+    "sur": "Alors"
+   },
+   "achat": 4,
+   "media": "domaine-1.jpg",
+   "type": "produit",
+   "mv": [
+    0.15,
+    0.5,
+    1.0,
+    0.4,
     0.5,
     1.0
    ],
-   "credit": "Vinea Transaction",
    "titre": "Vue drone du domaine : travelling"
-  },
-  {
-   "t": {
-    "sur": "domaine"
-   },
-   "achat": 6,
-   "media": "domaine-3.jpg",
-   "type": "produit",
-   "mode": "plein",
-   "mv": [
-    0.6,
-    0.6,
-    1.0,
-    0.6,
-    0.6,
-    1.1
-   ],
-   "credit": "Vinea Transaction",
-   "titre": "Les vignes : zoom avant"
   },
   {
    "t": {
     "sur": "avec sa"
    },
-   "achat": 6,
+   "achat": 4,
    "media": "domaine-2.jpg",
    "type": "produit",
-   "mode": "plein",
    "mv": [
-    0.56,
-    0.5,
+    0.52,
+    0.45,
     1.0,
-    0.56,
+    0.52,
     0.4,
-    1.25
+    1.2
    ],
-   "credit": "Vinea Transaction",
-   "titre": "La chapelle vue du drone : zoom ciblé"
+   "titre": "La chapelle : zoom ciblé"
   },
   {
    "t": {
-    "sur": "À son nom"
+    "sur": "4,7"
    },
-   "achat": 6,
+   "achat": 4,
    "media": "domaine-4.jpg",
    "type": "produit",
-   "mode": "plein",
    "mv": [
-    0.4,
+    0.3,
     0.5,
     1.0,
+    0.42,
     0.5,
-    0.5,
-    1.08
+    1.06
    ],
-   "texte": "À son nom",
    "prix_a": {
-    "sur": "4 770"
+    "sur": "4,7"
    },
-   "credit": "Vinea Transaction",
-   "titre": "La maison de maître, « À son nom » + prix"
+   "repere": {
+    "cle": "smic_annuel_net",
+    "modele": "= {n} ans de Smic",
+    "source": "Smic net annuel : 18 023,34 € · service-public.fr, déc. 2026"
+   },
+   "repere_a": {
+    "sur": "4,7",
+    "dec": 0.5
+   },
+   "titre": "Maison de maître, compteur + 4 770 000 € + REPÈRE « = 264 ans de Smic »"
   },
   {
    "t": {
-    "sur": "Total"
+    "sur": "Facture"
+   },
+   "media": "domaine-1.jpg",
+   "type": "rappel",
+   "mv": [
+    0.6,
+    0.5,
+    1.1,
+    0.5,
+    0.5,
+    1.0
+   ],
+   "titre": "« Facture » : retour vue d'ensemble, compteur à 6 545 160 €"
+  },
+  {
+   "t": {
+    "sur": "6,5"
+   },
+   "scene": "ticket",
+   "titre": "TICKET DE CAISSE ÉCLAIR : 5 lignes + total 6 545 160 €"
+  },
+  {
+   "t": {
+    "sur": "Il reste"
    },
    "scene": "fin",
-   "titre": "Fin : total figé puis question"
+   "media": "escalier-1.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1.06,
+    0.5,
+    0.55,
+    1.0
+   ],
+   "titre": "Fin sur l'escalier (boucle avec l'ouverture) : « Il reste 135 millions. Je les file à qui ? »"
   }
  ],
  "fin": {
-  "sur": "quoi",
+  "sur": "qui",
   "fin": true,
-  "dec": 1.3
+  "dec": 0.35
  }
 }

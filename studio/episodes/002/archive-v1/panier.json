@@ -1,0 +1,154 @@
+{
+  "numero": 2,
+  "titre": "141 millions à l'EuroMillions : ce que j'offre à ma femme (les vrais prix)",
+  "personne": null,
+  "budget": 141899445,
+  "devise": "EUR",
+  "contexte": "Suite de l'épisode 1. Cadre fictif, première personne : ce que j'offrirais. Prix relevés le 3 décembre 2026 (voir sourcing.md).",
+  "compteur": {
+    "sens": "monte",
+    "libelle": "FACTURE",
+    "depart": 0
+  },
+  "affichage": {
+    "sources": false,
+    "mention_illustration": false,
+    "numero_panier": false
+  },
+  "accroche_ecran": {
+    "surtitre": "EUROMILLIONS · 10 NOVEMBRE 2026",
+    "montant": 141899445
+  },
+  "fin_ecran": [
+    "Total",
+    "6 871 205 €",
+    "Et vous, vous ajouteriez quoi ?"
+  ],
+  "fin_question": {
+    "sur": "Et vous"
+  },
+  "achats": [
+    {
+      "nom": "Range Rover SV Ultra, neuf",
+      "court": "Range Rover SV Ultra",
+      "prix": 281045,
+      "categorie": "voiture",
+      "declencheur": "Range Rover",
+      "mots_cles": [
+        "Range Rover"
+      ],
+      "images": [
+        "range-1.jpg",
+        "range-2.jpg"
+      ],
+      "source": "https://www.rangerover.com/fr-fr/range-rover/models-and-specifications.html",
+      "credit": "rangerover.com",
+      "sponsorise": false,
+      "source_images": "https://www.rangerover.com/fr-fr/range-rover/sv-ultra.html"
+    },
+    {
+      "nom": "Ferrari 12Cilindri Spider 2026, Nero Daytona, 4 167 km, Charles Pozzi Paris (Ferrari Approved)",
+      "court": "Ferrari 12Cilindri Spider",
+      "prix": 650000,
+      "categorie": "voiture",
+      "declencheur": "décapotable",
+      "mots_cles": [
+        "décapotable"
+      ],
+      "images": [
+        "spider-1.jpg",
+        "spider-2.jpg"
+      ],
+      "source": "https://preowned.ferrari.com/en-US/a/europe/used-ferrari/france/charles-pozzi-paris/ferrari-12cilindri-spider/IljixbcgVnJGsKsQfDGsrt4f0NLCQbze22fZXhWL4LmdvHtZmF9qzLe2jwj8EvueuIYTHSfd%2FxZMuEH%2FtPf5Dh%2B37ulmL3QXbDGMFblGEQ%3D%3D",
+      "credit": "Ferrari Approved",
+      "sponsorise": false
+    },
+    {
+      "nom": "Schiaparelli, robe Stingray",
+      "court": "Robe Schiaparelli Stingray",
+      "prix": 45000,
+      "categorie": "mode",
+      "declencheur": "robe",
+      "mots_cles": [
+        "robe"
+      ],
+      "images": [
+        "robe-1.jpg",
+        "robe-3.jpg",
+        "robe-2.jpg"
+      ],
+      "source": "https://schiaparelli.com/collections/robes-du-soir/products/s1wgw2f6dr0052ta2003999?country=FR",
+      "credit": "schiaparelli.com",
+      "sponsorise": false
+    },
+    {
+      "nom": "Hermès Birkin 35 Himalaya, crocodile niloticus blanc, réf. Collector Square 421585",
+      "court": "Hermès Birkin 35 Himalaya",
+      "prix": 165000,
+      "categorie": "mode",
+      "declencheur": "Birkin",
+      "mots_cles": [
+        "Birkin"
+      ],
+      "images": [
+        "birkin-1.jpg",
+        "birkin-2.jpg"
+      ],
+      "source": "https://www.collectorsquare.com/sacs/hermes/birkin/sac-a-main-hermes-birkin-35-cm-himalaya-en-crocodile-niloticus-blanc-421585.html",
+      "credit": "Collector Square",
+      "sponsorise": false
+    },
+    {
+      "nom": "Tiffany & Co., collier Bird on a Rock, rubellite de 12 carats, réf. 75365357",
+      "court": "Tiffany, Bird on a Rock",
+      "prix": 510000,
+      "categorie": "bijou",
+      "declencheur": "oiseau",
+      "mots_cles": [
+        "oiseau"
+      ],
+      "images": [
+        "collier-1.jpg"
+      ],
+      "source": "https://www.tiffany.fr/jewelry/necklaces-pendants/schlumberger-bird-on-a-rock-platinum-and-18k-yellow-gold-rubellite-tourmaline-necklaces-pendants-1053685379.html",
+      "credit": "tiffany.fr",
+      "sponsorise": false
+    },
+    {
+      "nom": "Tronçon de l'escalier d'origine de la tour Eiffel (1889), Artcurial, 21 mai 2026, lot 31 : vente passée",
+      "court": "Escalier de la tour Eiffel",
+      "prix": 450160,
+      "categorie": "objet",
+      "declencheur": "escalier",
+      "mots_cles": [
+        "escalier"
+      ],
+      "images": [
+        "escalier-1.jpg",
+        "escalier-2.jpg"
+      ],
+      "source": "https://www.artcurial.com/ventes/6529/lots/31-a",
+      "credit": "Artcurial",
+      "sponsorise": false
+    },
+    {
+      "nom": "Domaine viticole avec chapelle, Var, Vinea Transaction réf. 251P",
+      "court": "Domaine viticole, Var",
+      "prix": 4770000,
+      "categorie": "maison",
+      "declencheur": "vrai cadeau",
+      "mots_cles": [
+        "vrai cadeau"
+      ],
+      "images": [
+        "domaine-1.jpg",
+        "domaine-3.jpg",
+        "domaine-2.jpg",
+        "domaine-4.jpg"
+      ],
+      "source": "https://www.vineatransaction.com/fr/une-propriete-unique-avec-chapelle-dinspiration-gothique",
+      "credit": "Vinea Transaction",
+      "sponsorise": false
+    }
+  ]
+}

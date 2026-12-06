@@ -47,8 +47,9 @@ def instant(v):
     sys.exit(f"déclencheur introuvable dans la voix : {v}")
 M["fin"] = instant(M["fin"])
 for pl in M["plans"]:
-    for cle in ("t", "prix_a", "badge_a"):
-        if cle in pl: pl[cle] = instant(pl[cle])
+    for cle in [k for k in pl if k == "t" or k.endswith("_a")]:
+        pl[cle] = instant(pl[cle])
+    if "apercu" in pl: pl["apercu"]["de"], pl["apercu"]["a"] = instant(pl["apercu"]["de"]), instant(pl["apercu"]["a"])
     if "abonnement" in pl: pl["abonnement"] = [instant(x) for x in pl["abonnement"]]
     if "t" not in pl: sys.exit(f"plan sans instant : {pl}")
 plans, fin = M["plans"], M["fin"]
@@ -67,8 +68,11 @@ assert len(etapes) == len(achats), "un achat n'a pas d'instant de prix"
 out_plans = []
 for i, pl in enumerate(plans):
     d = dict(pl); d["de"] = fr(pl["t"]); d["a"] = fr(plans[i + 1]["t"] if i + 1 < len(plans) else fin)
-    for k in ("prix_a", "badge_a"):
-        if k in d: d[k + "_f"] = fr(d[k])
+    for k in [k for k in d if k.endswith("_a")]: d[k + "_f"] = fr(d[k])
+    if "apercu" in d: d["apercu"] = dict(d["apercu"], de=fr(d["apercu"]["de"]), a=fr(d["apercu"]["a"]), media=f"ep/{os.path.basename(ep)}/sortie/medias/{d['apercu']['media']}")
+    if "repere" in d:  # repère d'échelle : valeur officielle de reperes.json, calcul arrondi vers le bas
+        R = json.load(open(os.path.join(os.path.dirname(ep), "..", "reperes.json")))[d["repere"]["cle"]]
+        d["repere"] = dict(texte=d["repere"]["modele"].format(n=int(achats[d["achat"]]["prix"] // R["valeur"])), source=d["repere"]["source"])
     if "abonnement" in d: d["abonnement"] = [fr(x) for x in d["abonnement"]]
     m = d.get("media")
     if m and not m.startswith("clips/"): d["media"] = f"ep/{os.path.basename(ep)}/sortie/medias/{m}"
@@ -88,10 +92,11 @@ def parle(v):
 aff = {**brand.get("affichage", {}), **P.get("affichage", {})}
 if aff: brand["affichage"] = aff
 accroche = P["accroche_ecran"] if "accroche_ecran" in P else dict(date="10 novembre 2026", jeu="EuroMillions", montant=P["budget"])
-fin_texte = P.get("fin_ecran") or ["Il reste", parle(reste) + ".", "Je les file à qui ?"]
+reste_budget = round(P["budget"] - total, 2)  # ce qui reste du budget, quel que soit le sens du compteur
+fin_texte = P.get("fin_ecran") or ["Il reste", parle(reste_budget) + ".", "Je les file à qui ?"]
 entree = next((d["a"] for d in out_plans if d.get("scene") in ("accroche", "montant")), 170) if "compteur" in P else 170
-tl = dict(fps=FPS, largeur=1080, hauteur=1920, duree=fr(fin), marque=brand, numero=P["numero"], budget=P["budget"], achats=achats, nb=len(achats),
-          etapes=etapes, reste=reste, reste_parle=parle(reste), accroche=accroche, fin_texte=fin_texte, compteur=dict(CP, entree=entree), provisoire=bool(TR.get("provisoire")),
+tl = dict(fps=FPS, duel=P.get("duel"), largeur=1080, hauteur=1920, duree=fr(fin), marque=brand, numero=P["numero"], budget=P["budget"], achats=achats, nb=len(achats),
+          etapes=etapes, reste=reste_budget, reste_parle=parle(reste_budget), accroche=accroche, fin_texte=fin_texte, compteur=dict(CP, entree=entree), provisoire=bool(TR.get("provisoire")),
           **({"fin_question_f": fr(instant(P["fin_question"]))} if "fin_question" in P else {}), voix=f"ep/{os.path.basename(ep)}/sortie/voix.wav", plans=out_plans, sous_titres=st)
 json.dump(tl, open(f"{ep}/sortie/timeline.json", "w"), ensure_ascii=False, indent=1)
 print("plans", len(out_plans), "| durée", fin, "s | reste", reste, "| étapes", [(e["achat"], e["f"] / FPS, e["apres"]) for e in etapes])

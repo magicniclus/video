@@ -1,0 +1,474 @@
+{
+ "note": "Chaque plan est accroché à un mot de la voix (sur, occ, fin, dec) : le minutage suit la voix. mv = [x0,y0,z0,x1,y1,z1].",
+ "plans": [
+  {
+   "t": 0.0,
+   "scene": "montant",
+   "titre": "Accroche : le domaine plein écran + 141 899 445 €",
+   "media": "domaine-1.jpg",
+   "mv": [
+    0.2,
+    0.5,
+    1.0,
+    0.3,
+    0.5,
+    1.08
+   ]
+  },
+  {
+   "t": {
+    "sur": "Monaco"
+   },
+   "media": "odeon-1.jpg",
+   "type": "rappel",
+   "mode": "pose",
+   "mv": [
+    0.74,
+    0.55,
+    1.0,
+    0.74,
+    0.45,
+    1.08
+   ],
+   "badge": "Épisode 1",
+   "credit": "odeon.mc",
+   "titre": "Tour Odéon (reprise de l'épisode 1), compteur 0 €"
+  },
+  {
+   "t": {
+    "sur": "Voilà",
+    "dec": -0.15
+   },
+   "achat": 0,
+   "media": "range-1.jpg",
+   "type": "rappel",
+   "mode": "pose",
+   "mv": [
+    0.55,
+    0.5,
+    1.0,
+    0.55,
+    0.5,
+    1.05
+   ],
+   "texte": "Pour ma femme",
+   "titre": "Premier achat à l'écran : Range Rover + « Pour ma femme »"
+  },
+  {
+   "t": {
+    "sur": "Range Rover"
+   },
+   "achat": 0,
+   "media": "range-1.jpg",
+   "type": "produit",
+   "mode": "pose",
+   "mv": [
+    0.55,
+    0.5,
+    1.05,
+    0.55,
+    0.5,
+    1.14
+   ],
+   "credit": "rangerover.com",
+   "titre": "Range Rover SV Ultra, extérieur : zoom avant"
+  },
+  {
+   "t": {
+    "sur": "281"
+   },
+   "achat": 0,
+   "media": "range-2.jpg",
+   "type": "produit",
+   "mode": "plein",
+   "mv": [
+    0.35,
+    0.5,
+    1.0,
+    0.68,
+    0.5,
+    1.0
+   ],
+   "prix_a": {
+    "sur": "281"
+   },
+   "credit": "rangerover.com",
+   "titre": "Intérieur : travelling + prix"
+  },
+  {
+   "t": {
+    "sur": "Ma Ferrari"
+   },
+   "media": "ferrari-rouge-1.jpg",
+   "type": "rappel",
+   "mode": "pose",
+   "mv": [
+    0.72,
+    0.5,
+    1.25,
+    0.72,
+    0.5,
+    1.35
+   ],
+   "badge": "Épisode 1",
+   "credit": "ferrari.com",
+   "titre": "Flash : la 12Cilindri rouge de l'épisode 1"
+  },
+  {
+   "t": {
+    "sur": "décapotable"
+   },
+   "achat": 1,
+   "media": "spider-1.jpg",
+   "type": "produit",
+   "mode": "pose",
+   "mv": [
+    0.42,
+    0.55,
+    1.0,
+    0.56,
+    0.55,
+    1.0
+   ],
+   "credit": "Ferrari Approved",
+   "titre": "12Cilindri Spider, trois quarts avant : travelling"
+  },
+  {
+   "t": {
+    "sur": "650"
+   },
+   "achat": 1,
+   "media": "spider-2.jpg",
+   "type": "produit",
+   "mode": "pose",
+   "mv": [
+    0.5,
+    0.55,
+    1.12,
+    0.5,
+    0.55,
+    1.0
+   ],
+   "prix_a": {
+    "sur": "650"
+   },
+   "credit": "Ferrari Approved",
+   "titre": "Trois quarts arrière : dézoom + prix"
+  },
+  {
+   "t": {
+    "sur": "robe"
+   },
+   "achat": 2,
+   "media": "robe-1.jpg",
+   "type": "produit",
+   "mode": "plein",
+   "mv": [
+    0.5,
+    0.3,
+    1.25,
+    0.5,
+    0.6,
+    1.25
+   ],
+   "credit": "schiaparelli.com",
+   "titre": "Robe Stingray, packshot : travelling vertical",
+   "etiquette_haut": 1180
+  },
+  {
+   "t": {
+    "sur": "brodée"
+   },
+   "achat": 2,
+   "media": "robe-3.jpg",
+   "type": "produit",
+   "mode": "plein",
+   "mv": [
+    0.4,
+    0.3,
+    1.0,
+    0.5,
+    0.55,
+    1.15
+   ],
+   "credit": "schiaparelli.com",
+   "titre": "Gros plan sur les cristaux"
+  },
+  {
+   "t": {
+    "sur": "45"
+   },
+   "achat": 2,
+   "media": "robe-2.jpg",
+   "type": "produit",
+   "mode": "plein",
+   "mv": [
+    0.5,
+    0.35,
+    1.3,
+    0.5,
+    0.45,
+    1.15
+   ],
+   "prix_a": {
+    "sur": "45"
+   },
+   "credit": "schiaparelli.com",
+   "titre": "Robe portée : dézoom + prix"
+  },
+  {
+   "t": {
+    "sur": "Birkin"
+   },
+   "achat": 3,
+   "media": "birkin-1.jpg",
+   "type": "produit",
+   "mode": "pose",
+   "mv": [
+    0.5,
+    0.55,
+    1.0,
+    0.5,
+    0.55,
+    1.1
+   ],
+   "credit": "Collector Square",
+   "titre": "Birkin Himalaya, face : zoom lent"
+  },
+  {
+   "t": {
+    "sur": "165"
+   },
+   "achat": 3,
+   "media": "birkin-2.jpg",
+   "type": "produit",
+   "mode": "pose",
+   "mv": [
+    0.4,
+    0.5,
+    1.25,
+    0.6,
+    0.55,
+    1.25
+   ],
+   "prix_a": {
+    "sur": "165"
+   },
+   "credit": "Collector Square",
+   "titre": "Trois quarts : travelling sur le crocodile + prix"
+  },
+  {
+   "t": {
+    "sur": "L'oiseau"
+   },
+   "achat": 4,
+   "media": "collier-1.jpg",
+   "type": "produit",
+   "mode": "pose",
+   "mv": [
+    0.5,
+    0.5,
+    1.0,
+    0.5,
+    0.6,
+    1.08
+   ],
+   "credit": "tiffany.fr",
+   "abonnement": [
+    {
+     "sur": "euros",
+     "occ": 4,
+     "fin": true,
+     "dec": 0.15
+    },
+    {
+     "sur": "euros",
+     "occ": 4,
+     "fin": true,
+     "dec": 2.0
+    }
+   ],
+   "titre": "Collier entier + rappel d'abonnement"
+  },
+  {
+   "t": {
+    "sur": "posé"
+   },
+   "achat": 4,
+   "media": "collier-2.jpg",
+   "type": "produit",
+   "mode": "plein",
+   "mv": [
+    0.5,
+    0.45,
+    1.0,
+    0.5,
+    0.45,
+    1.14
+   ],
+   "badge": "12 carats",
+   "badge_a": {
+    "sur": "12"
+   },
+   "prix_a": {
+    "sur": "510"
+   },
+   "credit": "tiffany.fr",
+   "titre": "Gros plan : l'oiseau et la pierre, « 12 carats » + prix"
+  },
+  {
+   "t": {
+    "sur": "escalier"
+   },
+   "achat": 5,
+   "media": "escalier-1.jpg",
+   "type": "produit",
+   "mode": "plein",
+   "mv": [
+    0.5,
+    0.62,
+    1.0,
+    0.5,
+    0.4,
+    1.0
+   ],
+   "credit": "Artcurial",
+   "titre": "Le tronçon d'escalier : travelling vertical"
+  },
+  {
+   "t": {
+    "sur": "tour Eiffel"
+   },
+   "achat": 5,
+   "media": "tour-eiffel-1.jpg",
+   "type": "ambiance",
+   "mode": "plein",
+   "mv": [
+    0.55,
+    0.55,
+    1.0,
+    0.55,
+    0.45,
+    1.1
+   ],
+   "credit": "Artcurial (photo d'archive BnF)",
+   "titre": "La tour Eiffel en 1889, photo d'archive du lot"
+  },
+  {
+   "t": {
+    "sur": "Adjugé"
+   },
+   "achat": 5,
+   "media": "escalier-2.jpg",
+   "type": "produit",
+   "mode": "plein",
+   "mv": [
+    0.5,
+    0.42,
+    1.0,
+    0.5,
+    0.35,
+    1.25
+   ],
+   "badge": "Adjugé - Artcurial, mai 2026",
+   "prix_a": {
+    "sur": "450"
+   },
+   "credit": "Artcurial",
+   "titre": "Plaque « Escalier d'origine, tour Eiffel, 1889 » + adjugé",
+   "badge_haut": 980
+  },
+  {
+   "t": {
+    "sur": "vrai cadeau"
+   },
+   "achat": 6,
+   "media": "domaine-1.jpg",
+   "type": "produit",
+   "mode": "plein",
+   "mv": [
+    0.2,
+    0.5,
+    1.0,
+    0.5,
+    0.5,
+    1.0
+   ],
+   "credit": "Vinea Transaction",
+   "titre": "Vue drone du domaine : travelling"
+  },
+  {
+   "t": {
+    "sur": "domaine"
+   },
+   "achat": 6,
+   "media": "domaine-3.jpg",
+   "type": "produit",
+   "mode": "plein",
+   "mv": [
+    0.6,
+    0.6,
+    1.0,
+    0.6,
+    0.6,
+    1.1
+   ],
+   "credit": "Vinea Transaction",
+   "titre": "Les vignes : zoom avant"
+  },
+  {
+   "t": {
+    "sur": "avec sa"
+   },
+   "achat": 6,
+   "media": "domaine-2.jpg",
+   "type": "produit",
+   "mode": "plein",
+   "mv": [
+    0.56,
+    0.5,
+    1.0,
+    0.56,
+    0.4,
+    1.25
+   ],
+   "credit": "Vinea Transaction",
+   "titre": "La chapelle vue du drone : zoom ciblé"
+  },
+  {
+   "t": {
+    "sur": "À son nom"
+   },
+   "achat": 6,
+   "media": "domaine-4.jpg",
+   "type": "produit",
+   "mode": "plein",
+   "mv": [
+    0.4,
+    0.5,
+    1.0,
+    0.5,
+    0.5,
+    1.08
+   ],
+   "texte": "À son nom",
+   "prix_a": {
+    "sur": "4 770"
+   },
+   "credit": "Vinea Transaction",
+   "titre": "La maison de maître, « À son nom » + prix"
+  },
+  {
+   "t": {
+    "sur": "Total"
+   },
+   "scene": "fin",
+   "titre": "Fin : total figé puis question"
+  }
+ ],
+ "fin": {
+  "sur": "quoi",
+  "fin": true,
+  "dec": 1.3
+ }
+}
