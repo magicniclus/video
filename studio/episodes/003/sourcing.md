@@ -2,22 +2,26 @@
 
 Relevé du 6 décembre 2026. Chaque prix a été relu sur la page de l'annonce, sauf mention contraire. Fourchette demandée : 900 000 € à 1 100 000 €. Aucun prix n'est estimé.
 
-## 1. Celui qui m'a hébergé six mois : un logement avec une vue forte
+## 1. Celui qui m'a hébergé six mois : une île privée ou une villa face à la mer
 
 | Option | Bien | Prix affiché | Lien | Relevé | Remarques |
 |---|---|---|---|---|---|
-| A | **Villa des années 1920 avec vue mer, Menton** : 206 m², 6 chambres, vue sur la vieille ville et la Méditerranée. Patrice Besse, réf. 414302 | 1 100 000 € (honoraires à la charge du vendeur) | [patrice-besse.com](https://www.patrice-besse.com/annonces/biens-avec-vue-sur-mer-Tout-pres-du-centre-de-Menton--pb414302) | 06/12/2026 | 15 photos ; la photo principale montre la vue depuis le balcon. À rénover. Pile sur la borne haute. |
-| B | **Appartement face au glacier des Bossons, Chamonix** : 100 m² Carrez, 3 chambres, terrasse de 30 m². Barnes Mont-Blanc, réf. 86105983 | 1 090 000 € (honoraires à la charge du vendeur) | [barnes-montblanc.com](https://www.barnes-montblanc.com/achat-immobilier-luxe/chamonix-mont-blanc-74400/les-bossons/appartement-luxe-chamonix-mont-blanc-74400-4123) | 06/12/2026 | 17 photos ; la photo principale est un intérieur, la présence d'une photo du glacier reste à vérifier à la capture. |
-| Réserve | **Maison 1900 sur les pentes du Faron, Toulon** : 200 m², piscine, vue ville et mer. Patrice Besse, réf. 696583 | 995 000 € | [patrice-besse.com](https://www.patrice-besse.com/annonces/biens-avec-vue-sur-mer-a-Toulon-sur-les-pentes-du-Faron--pb696583) | 06/12/2026 | 19 photos ; la photo principale montre la façade, pas la vue. |
+| A | **Île privée Middle Calf Island, Irlande** (West Cork) : 26 hectares, plages, ruines de quatre maisons, inhabitée. Vladi Private Islands | 1 100 000 € (« EUR 1,100,000 ») | [vladi-private-islands.de](https://www.vladi-private-islands.de/en/islands-for-sale/for-sale/europe-atlantic/ireland/middle-calf-island) | 06/12/2026 | Prix relu sur la page. 9 photos, vue aérienne de l'île dans une eau turquoise. Île nue : pas de maison, pas de jetée. Pile sur la borne haute. |
+| B | **Villa avec piscine à débordement au bord de la falaise, Crète** (Drapanos, baie de Souda) : 195 m², 4 chambres. Savills, réf. GRATHSAVF40177 | 1 100 000 € (« Asking price €1,100,000 ») | [savills.com](https://search.savills.com/property-detail/grathsavf40177) | 06/12/2026 | Prix non relu par moi : le site Savills refuse l'accès direct, relevé fait par une recherche déléguée. 9 photos. Niveau bas à aménager. |
+| Réserve | **Villa avec piscine à débordement, Agios Nikolaos, Crète** : 433 m², 6 chambres. Savills, réf. GRATHSAVF37505 | 950 000 € | [savills.com](https://search.savills.com/property-detail/grathsavf37505) | 06/12/2026 | Même réserve sur Savills. 18 photos. |
+| Écartées | Villa à Menton (1 100 000 €), appartement à Chamonix (1 090 000 €), maison à Toulon (995 000 €) : jugées trop ternes. | | | | |
 
-## 2. Celui qui se marie cet été : une église
+## 2. Celui qui se marie cet été : un château
+
+Le script dit « une église, rien que pour lui » : avec un château, la phrase devient « un château, rien que pour lui ».
 
 | Option | Bien | Prix affiché | Lien | Relevé | Remarques |
 |---|---|---|---|---|---|
-| A | **Église inscrite aux monuments historiques, à 15 min de Poitiers** : déconsacrée, rénovée, 610 m², jardin de 5 000 m². Patrice Besse, réf. 856306 | 950 000 € (honoraires à la charge du vendeur) | [patrice-besse.com](https://www.patrice-besse.com/annonces/edifice-religieux-a-vendre-a-15-min-de-Poitiers--pb856306) | 06/12/2026 | Toujours en vente, même prix qu'au 03/12/2026. 19 photos. |
-| B | **Prieuré du XVIIe siècle avec chapelle, Baugé-en-Anjou (Maine-et-Loire)** : 570 m², 4,5 ha, piscine. Barnes, réf. APM-86618807 | 995 000 € honoraires inclus (950 000 € net vendeur) | [barnes-international.com](https://www.barnes-international.com/fr/vente/france/bauge-en-anjou/ref-APM-86618807.html) | 06/12/2026 | Prix non relu par moi : le site Barnes refuse l'accès direct, relevé fait par une recherche déléguée. Ce n'est pas une église : un prieuré dont la chapelle est un élément parmi d'autres, vendu comme propriété équestre. La phrase « une église, rien que pour lui » ne tiendrait plus telle quelle. |
-
-Aucune autre église ou chapelle dans la fourchette n'a été trouvée. La plus proche dans l'esprit : maison avec l'ancienne église Saint-Christophe à Vachères, 1 350 000 € (Espaces Atypiques, réf. 1099ADHP), hors fourchette.
+| A | **Château fort médiéval classé monument historique, Chalmazel (Loire)**, à 1 h 30 de Lyon : 1 000 m², tours rondes, donjon, chapelle peinte, salle de réception. Patrice Besse, réf. 616727 | 980 000 € (honoraires à la charge du vendeur) | [patrice-besse.com](https://www.patrice-besse.com/annonces/chateaux-a-vendre-a-1-h-30-de-Lyon--pb616727) | 06/12/2026 | Prix relu sur la page. 16 photos ; la principale montre la forteresse entière. Petit parc (3 900 m²). |
+| B | **Château du XIXe siècle, domaine de 30 hectares, près de Valençay (Indre)** : 2 500 m², chapelle consacrée, étang, piscine, 20 chambres. Patrice Besse, réf. 723338 | 1 000 000 € (honoraires à la charge du vendeur) | [patrice-besse.com](https://www.patrice-besse.com/annonces/chateau-a-vendre-Au-sud-de-la-Touraine--pb723338) | 06/12/2026 | Prix relu sur la page. 28 photos ; la principale est une vue aérienne. Le plus crédible pour une réception. |
+| Réserve | **Château d'Hervarre et sa tour médiévale, Artois (Pas-de-Calais)** : 800 m², parc de 3 ha, étang. Patrice Besse, réf. 631531 | 900 000 € | [patrice-besse.com](https://www.patrice-besse.com/annonces/chateaux-a-vendre-En-region-Hauts-de-France-dans-l-Artois--pb631531) | 06/12/2026 | Prix relu. 13 photos. |
+| Réserve | **Château inscrit des XVe-XVIIIe siècles, Haute-Marne** : 1 000 m², orangerie, parc de 4,7 ha. Patrice Besse, réf. 174331 | 990 000 € | [patrice-besse.com](https://www.patrice-besse.com/annonces/chateaux-a-vendre-Dans-le-sud-de-la-Champagne--pb174331) | 06/12/2026 | Prix relu. 23 photos. |
+| Écartés | Église près de Poitiers (950 000 €, toujours en vente) et prieuré de Baugé-en-Anjou (995 000 €) : jugés trop ternes. | | | | |
 
 ## 3. Celui qui m'a prêté sa voiture pendant un an : une voiture d'exception
 
@@ -30,13 +34,16 @@ Les quatre annonces sont sur autoscout24.fr, chez des vendeurs professionnels. A
 | Réserve | **Mercedes-Benz SLS AMG Black Series**, 10/2013, 1 670 km, blanc. Hillen Exclusive Cars, Bleialf (Allemagne) | 1 090 000 € | [autoscout24.fr](https://www.autoscout24.fr/offres/mercedes-benz-sls-black-series-dt-auto-u-frei-neuwertig-essence-blanc-cat_ma47mo19223-011794a5-d981-47ce-8434-015a578aed64) | 06/12/2026 | 33 photos. |
 | Réserve | **Ferrari 458 Speciale, livrée racing**, 10/2015, 1 040 km, blanc et or. Easy Cars Reims | 1 000 000 € | [autoscout24.fr](https://www.autoscout24.fr/offres/ferrari-458-1000km-tva-livree-racing-essence-blanc-cat_ma27mo19245-8d754c1e-1cff-4e95-8657-ccc84ed24e2a) | 06/12/2026 | 49 photos. |
 
-## 4. Celui qui m'a appris à naviguer : un bateau
+## 4. Celui qui m'a appris à naviguer : un yacht
+
+Les annonces sont sur denisonyachtsales.com, qui relaie les courtiers locaux. Aucune page ne mentionne la TVA.
 
 | Option | Bateau | Prix affiché | Lien | Relevé | Remarques |
 |---|---|---|---|---|---|
-| A | **Solaris 72 Deck Saloon**, voilier de 2006, 21,27 m, visible à La Rochelle. Courtier MDYB | 920 000 €, TVA payée | [denisonyachtsales.com](https://www.denisonyachtsales.com/yachts-for-sale/70-solaris) ; aussi [boat24.com](https://www.boat24.com/fr/voiliers/solaris/solaris-72-deck-saloon/detail/757655/) | 06/12/2026 | Prix relu sur la page Denison (« Asking price: €920,000 », mise à jour le 19/11/2026), 62 photos. |
-| B | **Amel 50**, voilier de 2019, 16,50 m, Côte d'Azur. Courtier Diamond Yachts | 920 000 €, TVA UE acquittée | [boat24.com](https://www.boat24.com/fr/voiliers/amel/amel-50/detail/749370/) | 06/12/2026 | Prix non relu par moi : boat24.com refuse l'accès direct. Relevé fait par une recherche déléguée. Les photos devront venir d'une autre page ou de vous. |
-| Réserve | **Amel 55**, ketch de 2018, 17,30 m, Rogoznica (Croatie), vendeur particulier | 1 000 000 €, TVA UE acquittée | [boat24.com](https://www.boat24.com/fr/voiliers/amel/amel-55/detail/703368/) | 06/12/2026 | Même réserve sur boat24.com. Le seul à un million tout rond, mais en Croatie. |
+| A | **Mangusta 80**, yacht open de 25 m, 2006, 2 × 2 200 ch, visible à Antibes | 1 090 000 € (« Asking price: €1,090,000 ») | [denisonyachtsales.com](https://www.denisonyachtsales.com/yachts-for-sale/82-mangusta-III) | 06/12/2026 | Prix relu sur la page. 10 photos. |
+| B | **Riva Aquarama Special « Turquoise »**, 1974, 8,8 m, acajou verni, restauré, visible à Monaco | 950 000 € (« Asking price: €950,000 ») | [denisonyachtsales.com](https://www.denisonyachtsales.com/yachts-for-sale/turquoise-29-riva) | 06/12/2026 | Prix relu sur la page. 19 photos. Le bateau de légende, mais petit. |
+| Réserve | **Riva 56' Rivale**, 2018, 17,4 m, visible à Cannes | 1 000 000 € | [denisonyachtsales.com](https://www.denisonyachtsales.com/yachts-for-sale/rivale-56-57-riva-III) | 06/12/2026 | Prix relu sur la page. 16 photos. |
+| Réserve | **Solaris 72 Deck Saloon**, voilier de 21 m, 2006, La Rochelle | 920 000 €, TVA payée | [denisonyachtsales.com](https://www.denisonyachtsales.com/yachts-for-sale/70-solaris) | 06/12/2026 | Prix relu. Le seul voilier : colle le mieux à « m'a appris à naviguer ». |
 
 ## 5. Celui qui m'a dit que jouer ne servait à rien : une grille EuroMillions
 
