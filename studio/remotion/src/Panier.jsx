@@ -79,8 +79,11 @@ const Etiquette = ({tl, plan, f}) => {
   const etape = tl.etapes.find((e) => e.achat === plan.achat);
   const immediat = (tl.marque.affichage || {}).prix_immediat;
   const prixVisible = immediat || (etape && plan.de + f >= etape.f);
-  const pop = immediat ? spring({frame: f - 3, fps: 30, config: {damping: 11, stiffness: 180}}) : prixVisible ? spring({frame: plan.de + f - etape.f, fps: 30, config: {damping: 11, stiffness: 180}}) : 0;
-  const entree = spring({frame: f, fps: 30, config: {damping: 16}});
+  // l'étiquette n'entre qu'une fois par achat : aux changements de photo suivants elle reste en place
+  const premier = tl.plans.find((p) => p.achat === plan.achat && !p.scene);
+  const fa = plan.de + f - (premier ? premier.de : plan.de);
+  const pop = immediat ? spring({frame: fa - 3, fps: 30, config: {damping: 11, stiffness: 180}}) : prixVisible ? spring({frame: plan.de + f - etape.f, fps: 30, config: {damping: 11, stiffness: 180}}) : 0;
+  const entree = spring({frame: fa, fps: 30, config: {damping: 16}});
   return <div style={{position: 'absolute', left: 0, top: plan.etiquette_haut || 1150, transform: `translateX(${(1 - entree) * -500}px)`, background: c.fond, borderLeft: `14px solid ${c.accent}`,
     padding: '18px 34px 20px 30px', borderRadius: '0 22px 22px 0', maxWidth: 900}}>
     <div style={{fontFamily: 'Inter', fontWeight: 700, fontSize: 44, color: c.texte}}>{a.court}</div>
