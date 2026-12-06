@@ -6,5 +6,53 @@
   "licence": "Mixkit Stock Video Free License",
   "recupere_le": "2026-12-06",
   "traitement": "extrait de 6 s, recadré en vertical"
+ },
+ "clips/monaco/port-hercule-yachts.mp4": {
+  "source": "Pexels, vidéo n° 11957603",
+  "adresse": "https://www.pexels.com/video/drone-footage-of-marina-in-monaco-11957603/",
+  "auteur": "Lazar Krstić",
+  "licence": "Pexels License (https://www.pexels.com/license/)",
+  "recupere_le": "2026-12-06",
+  "traitement": "extrait de 6 s, recadré en vertical"
+ },
+ "clips/mer/yacht-sillage-aerien.mp4": {
+  "source": "Pexels, vidéo n° 15398522",
+  "adresse": "https://www.pexels.com/video/drone-footage-of-a-yacht-sailing-in-the-blue-sea-15398522/",
+  "auteur": "Jessi X",
+  "licence": "Pexels License (https://www.pexels.com/license/)",
+  "recupere_le": "2026-12-06",
+  "traitement": "extrait de 6 s, recadré en vertical"
+ },
+ "clips/corse/bonifacio-falaises.mp4": {
+  "source": "Pexels, vidéo n° 4125433",
+  "adresse": "https://www.pexels.com/video/a-town-on-the-coastline-cliff-4125433/",
+  "auteur": "Jozef Papp",
+  "licence": "Pexels License (https://www.pexels.com/license/)",
+  "recupere_le": "2026-12-06",
+  "traitement": "extrait de 6 s, recadré en vertical"
+ },
+ "clips/corse/bonifacio-depuis-la-mer.mp4": {
+  "source": "Pexels, vidéo n° 4129619",
+  "adresse": "https://www.pexels.com/video/drone-shot-of-town-on-the-coastline-cliff-4129619/",
+  "auteur": "Jozef Papp",
+  "licence": "Pexels License (https://www.pexels.com/license/)",
+  "recupere_le": "2026-12-06",
+  "traitement": "extrait de 6 s, recadré en vertical"
+ },
+ "clips/mariage/table-mariage.mp4": {
+  "source": "Pexels, vidéo n° 28572592",
+  "adresse": "https://www.pexels.com/video/elegant-outdoor-wedding-reception-setup-at-dusk-28572592/",
+  "auteur": "Agung Pandit Wiguna",
+  "licence": "Pexels License (https://www.pexels.com/license/)",
+  "recupere_le": "2026-12-06",
+  "traitement": "extrait de 5 s, recadré en vertical"
+ },
+ "clips/mariage/nef-gothique.mp4": {
+  "source": "Pexels, vidéo n° 29847857",
+  "adresse": "https://www.pexels.com/video/grand-cathedral-interior-with-majestic-chandelier-29847857/",
+  "auteur": "Alyona Nagel",
+  "licence": "Pexels License (https://www.pexels.com/license/)",
+  "recupere_le": "2026-12-06",
+  "traitement": "extrait de 5 s ; non utilisé dans l'épisode 4 (ce n'est pas l'église de Bonifacio)"
  }
 }

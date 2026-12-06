@@ -1,0 +1,489 @@
+{
+ "note": "Chaque plan est accroché à un mot de la voix. mv = [x0,y0,z0,x1,y1,z1]. Toutes les photos en plein écran.",
+ "plans": [
+  {
+   "t": 0.0,
+   "scene": "montant",
+   "media": "clips/monaco/port-hercule-yachts.mp4",
+   "mv": [
+    0.5,
+    0.5,
+    1,
+    0.5,
+    0.5,
+    1.05
+   ],
+   "titre": "Accroche : les yachts devant Monaco, plein écran + « 141 M€ »"
+  },
+  {
+   "t": {
+    "sur": "Je me marie"
+   },
+   "scene": "montant",
+   "media": "emerald-1.jpg",
+   "mv": [
+    0.45,
+    0.5,
+    1,
+    0.6,
+    0.5,
+    1.06
+   ],
+   "titre": "« J'emmène 40 invités en yacht » : un des 4 yachts en mer, 141 M€ reste affiché"
+  },
+  {
+   "t": {
+    "sur": "Départ"
+   },
+   "achat": 0,
+   "media": "scorpion-1.jpg",
+   "type": "produit",
+   "mv": [
+    0.4,
+    0.5,
+    1.08,
+    0.55,
+    0.5,
+    1
+   ],
+   "titre": "Départ de Monaco : yacht au coucher du soleil, étiquette et prix"
+  },
+  {
+   "t": {
+    "sur": "4 yachts"
+   },
+   "achat": 0,
+   "media": "emerald-3.jpg",
+   "type": "produit",
+   "mv": [
+    0.5,
+    0.5,
+    1,
+    0.5,
+    0.5,
+    1.06
+   ],
+   "badge": "1",
+   "titre": "Flash des 4 yachts : Emerald"
+  },
+  {
+   "t": {
+    "sur": "4 yachts",
+    "dec": 0.6
+   },
+   "achat": 0,
+   "media": "mrt-1.jpg",
+   "type": "produit",
+   "mv": [
+    0.45,
+    0.5,
+    1,
+    0.55,
+    0.5,
+    1.04
+   ],
+   "badge": "2",
+   "titre": "Flash : Mr T"
+  },
+  {
+   "t": {
+    "sur": "4 yachts",
+    "dec": 1.2
+   },
+   "achat": 0,
+   "media": "scorpion-3.jpg",
+   "type": "produit",
+   "mv": [
+    0.55,
+    0.5,
+    1,
+    0.45,
+    0.5,
+    1.04
+   ],
+   "badge": "3",
+   "titre": "Flash : Scorpion"
+  },
+  {
+   "t": {
+    "sur": "4 yachts",
+    "dec": 1.8
+   },
+   "achat": 0,
+   "media": "broadwater-1.jpg",
+   "type": "produit",
+   "mv": [
+    0.5,
+    0.5,
+    1,
+    0.6,
+    0.5,
+    1.04
+   ],
+   "badge": "4",
+   "titre": "Flash : Broadwater"
+  },
+  {
+   "t": {
+    "sur": "1,4"
+   },
+   "achat": 0,
+   "media": "emerald-2.jpg",
+   "type": "produit",
+   "mv": [
+    0.5,
+    0.5,
+    1.12,
+    0.5,
+    0.5,
+    1
+   ],
+   "prix_a": {
+    "sur": "1,4"
+   },
+   "titre": "Vue du ciel, compteur + 1 410 000 €"
+  },
+  {
+   "t": {
+    "sur": "Cap sur"
+   },
+   "media": "clips/mer/yacht-sillage-aerien.mp4",
+   "type": "ambiance",
+   "mv": [
+    0.5,
+    0.5,
+    1,
+    0.5,
+    0.5,
+    1.04
+   ],
+   "apercu": {
+    "media": "bague-70.jpg",
+    "de": {
+     "sur": "Cap sur",
+     "dec": 0.3
+    },
+    "a": {
+     "sur": "dans la seule",
+     "dec": -0.05
+    },
+    "texte": "Pour elle…"
+   },
+   "titre": "Cap sur la Corse : la traversée + RELANCE : aperçu flouté de la bague [relance]"
+  },
+  {
+   "t": {
+    "sur": "Je dis oui"
+   },
+   "media": "clips/corse/bonifacio-falaises.mp4",
+   "type": "ambiance",
+   "mv": [
+    0.5,
+    0.5,
+    1,
+    0.5,
+    0.5,
+    1.04
+   ],
+   "apercu": {
+    "media": "bague-70.jpg",
+    "de": {
+     "sur": "Je dis oui"
+    },
+    "a": {
+     "sur": "dans la seule",
+     "dec": -0.05
+    },
+    "texte": "Pour elle…"
+   },
+   "titre": "Bonifacio : les falaises et la ville haute"
+  },
+  {
+   "t": {
+    "sur": "dans la seule"
+   },
+   "achat": 1,
+   "media": "eglise-1.jpg",
+   "type": "produit",
+   "mv": [
+    0.5,
+    0.3,
+    1.1,
+    0.5,
+    0.45,
+    1
+   ],
+   "titre": "L'église Saint-Dominique : le clocher"
+  },
+  {
+   "t": {
+    "sur": "Mon don"
+   },
+   "achat": 1,
+   "media": "eglise-6.jpg",
+   "type": "produit",
+   "mv": [
+    0.5,
+    0.5,
+    1,
+    0.5,
+    0.5,
+    1.08
+   ],
+   "titre": "Le portail gothique"
+  },
+  {
+   "t": {
+    "sur": "100 000"
+   },
+   "achat": 1,
+   "media": "eglise-3.jpg",
+   "type": "produit",
+   "mv": [
+    0.3,
+    0.5,
+    1,
+    0.45,
+    0.5,
+    1.05
+   ],
+   "prix_a": {
+    "sur": "100 000"
+   },
+   "titre": "L'église entière, compteur + 100 000 €"
+  },
+  {
+   "t": {
+    "sur": "Pour elle"
+   },
+   "scene": "duel",
+   "haut": "bague-70.jpg",
+   "bas": "bague2-70.jpg",
+   "gris_a": {
+    "sur": "un diamant",
+    "dec": 0.3
+   },
+   "question": "Toi, laquelle ?",
+   "titre": "DUEL : De Beers ovale 3,6 ct 214 000 € / De Beers rond 3,17 ct 200 500 €, « Toi, laquelle ? »"
+  },
+  {
+   "t": {
+    "sur": "De Beers"
+   },
+   "achat": 2,
+   "media": "bague-70.jpg",
+   "type": "produit",
+   "mv": [
+    0.5,
+    0.5,
+    1,
+    0.5,
+    0.5,
+    1.25
+   ],
+   "titre": "La bague retenue en gros plan, étiquette avec le détail",
+   "etiquette_haut": 1040
+  },
+  {
+   "t": {
+    "sur": "une robe"
+   },
+   "achat": 2,
+   "media": "robe-1.jpg",
+   "type": "produit",
+   "mv": [
+    0.5,
+    0.3,
+    1.15,
+    0.5,
+    0.6,
+    1.05
+   ],
+   "titre": "La robe Monique Lhuillier : travelling vertical",
+   "etiquette_haut": 1040
+  },
+  {
+   "t": {
+    "sur": "221"
+   },
+   "achat": 2,
+   "media": "bague-01.jpg",
+   "type": "produit",
+   "mv": [
+    0.5,
+    0.5,
+    1.3,
+    0.5,
+    0.5,
+    1.1
+   ],
+   "prix_a": {
+    "sur": "221"
+   },
+   "abonnement": [
+    {
+     "sur": "221",
+     "dec": 0.9
+    },
+    {
+     "sur": "221",
+     "dec": 2.7
+    }
+   ],
+   "titre": "La bague, compteur + 221 402,09 € puis « Abonne-toi »",
+   "etiquette_haut": 1040
+  },
+  {
+   "t": {
+    "sur": "Le banquet"
+   },
+   "achat": 3,
+   "media": "banquet-11.jpg",
+   "type": "produit",
+   "mv": [
+    0.35,
+    0.5,
+    1,
+    0.55,
+    0.5,
+    1.05
+   ],
+   "titre": "La paillote de U Capu Biancu"
+  },
+  {
+   "t": {
+    "sur": "cuisine"
+   },
+   "media": "clips/mariage/table-mariage.mp4",
+   "type": "ambiance",
+   "mv": [
+    0.5,
+    0.5,
+    1,
+    0.5,
+    0.5,
+    1.05
+   ],
+   "titre": "La table dressée"
+  },
+  {
+   "t": {
+    "sur": "chants"
+   },
+   "achat": 3,
+   "media": "banquet-6.jpg",
+   "type": "produit",
+   "mv": [
+    0.5,
+    0.6,
+    1.1,
+    0.5,
+    0.45,
+    1
+   ],
+   "titre": "Le ponton face à la mer"
+  },
+  {
+   "t": {
+    "sur": "17"
+   },
+   "achat": 3,
+   "media": "banquet-1.jpg",
+   "type": "produit",
+   "mv": [
+    0.35,
+    0.5,
+    1,
+    0.55,
+    0.5,
+    1.05
+   ],
+   "prix_a": {
+    "sur": "17"
+   },
+   "titre": "Bonifacio de nuit, compteur + 17 400 €"
+  },
+  {
+   "t": {
+    "sur": "Et un hôtel"
+   },
+   "achat": 4,
+   "media": "hotel-1.jpg",
+   "type": "produit",
+   "mv": [
+    0.6,
+    0.6,
+    1.08,
+    0.45,
+    0.6,
+    1
+   ],
+   "titre": "Casadelmar : la piscine"
+  },
+  {
+   "t": {
+    "sur": "rien que"
+   },
+   "achat": 4,
+   "media": "hotel-2.jpg",
+   "type": "produit",
+   "mv": [
+    0.35,
+    0.5,
+    1,
+    0.6,
+    0.5,
+    1.04
+   ],
+   "titre": "La piscine à débordement au soleil couchant"
+  },
+  {
+   "t": {
+    "sur": "67"
+   },
+   "achat": 4,
+   "media": "hotel-4.jpg",
+   "type": "produit",
+   "mv": [
+    0.55,
+    0.5,
+    1,
+    0.45,
+    0.5,
+    1.06
+   ],
+   "prix_a": {
+    "sur": "67"
+   },
+   "titre": "L'hôtel, compteur + 67 320 €"
+  },
+  {
+   "t": {
+    "sur": "Facture"
+   },
+   "scene": "ticket",
+   "titre": "TICKET DE CAISSE ÉCLAIR : 5 lignes, total 1 816 122,09 € + REPÈRE « = 94 mariages moyens »"
+  },
+  {
+   "t": {
+    "sur": "Il reste"
+   },
+   "scene": "fin",
+   "media": "clips/monaco/port-hercule-yachts.mp4",
+   "mv": [
+    0.5,
+    0.5,
+    1.05,
+    0.5,
+    0.5,
+    1
+   ],
+   "titre": "Fin sur les yachts de Monaco (boucle avec l'ouverture) : « Il reste 140 millions. Je les file à qui ? »"
+  }
+ ],
+ "fin": {
+  "sur": "à qui",
+  "fin": true,
+  "dec": 0.35
+ }
+}

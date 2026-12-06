@@ -1,0 +1,1210 @@
+{
+ "fps": 30,
+ "duel": {
+  "achat": 2,
+  "autre": {
+   "nom": "De Beers DB Classic, diamant rond 3,17 ct G/VVS1, platine",
+   "court": "De Beers rond 3,17 ct",
+   "prix": 200500,
+   "mention": null,
+   "image": "bague2-70.jpg",
+   "source": "https://www.debeers.com/en-de/db-classic-round-brilliant-diamond-ring/R102127.html"
+  },
+  "choix": {
+   "court": "De Beers ovale 3,6 ct",
+   "prix": 214000
+  }
+ },
+ "ticket_repere": {
+  "texte": "= 94 mariages moyens",
+  "source": "Mariage moyen en France : 19 293 € · Mariages.net, rapport 2026"
+ },
+ "largeur": 1080,
+ "hauteur": 1920,
+ "duree": 1072,
+ "marque": {
+  "nom_chaine": "North of Studio",
+  "phrase_ouverture": "",
+  "phrase_fin": "Il reste {reste}. Je les file à qui ?",
+  "couleurs": {
+   "fond": "#0B0B0C",
+   "texte": "#FFFFFF",
+   "accent": "#D4AF37",
+   "depense": "#E5484D"
+  },
+  "police_titres": "Anton",
+  "police_texte": "Inter",
+  "logo": null,
+  "affichage": {
+   "sources": false,
+   "mention_illustration": true,
+   "numero_panier": false,
+   "prix_immediat": true
+  }
+ },
+ "numero": 4,
+ "budget": 141899445,
+ "achats": [
+  {
+   "nom": "4 yachts une semaine au départ de Monaco : Mr T, Scorpion, Emerald, Broadwater (Boatbookings), location 960 000 € + APA 258 000 € + TVA 192 000 €",
+   "prix": 1410000,
+   "court": "4 yachts, 1 semaine",
+   "detail": [
+    "Location, frais et TVA"
+   ]
+  },
+  {
+   "nom": "Don à la paroisse de Bonifacio (église Saint-Dominique)",
+   "prix": 100000,
+   "court": "Don à la paroisse"
+  },
+  {
+   "nom": "De Beers DB Classic ovale 3,6 ct F/VVS1 (214 000 €) + robe Monique Lhuillier Floral Silk-Gazar Gown (7 995 USD = 7 402,09 € au cours BCE du 4 déc. 2026)",
+   "prix": 221402.09,
+   "court": "La bague et la robe",
+   "detail": [
+    "Solitaire De Beers 3,6 ct : 214 000 €",
+    "Robe Monique Lhuillier : 7 402,09 €"
+   ]
+  },
+  {
+   "nom": "Banquet U Capu Biancu, 40 × 395 € (Mariages.net) + chants polyphoniques Cantu Nustrale 1 600 €",
+   "prix": 17400,
+   "court": "Banquet et chants corses",
+   "detail": [
+    "40 invités × 395 € + polyphonies 1 600 €"
+   ]
+  },
+  {
+   "nom": "Casadelmar, Porto-Vecchio, 34 chambres × 3 nuits × 660 € (tarif « à partir de », Havas Voyages 2027)",
+   "prix": 67320,
+   "court": "Hôtel 5 étoiles, 3 nuits",
+   "detail": [
+    "34 chambres × 3 nuits, à partir de 660 €"
+   ]
+  }
+ ],
+ "nb": 5,
+ "etapes": [
+  {
+   "achat": 0,
+   "f": 269,
+   "avant": 0,
+   "apres": 1410000,
+   "prix": 1410000
+  },
+  {
+   "achat": 1,
+   "f": 475,
+   "avant": 1410000,
+   "apres": 1510000,
+   "prix": 100000
+  },
+  {
+   "achat": 2,
+   "f": 601,
+   "avant": 1510000,
+   "apres": 1731402.09,
+   "prix": 221402.09
+  },
+  {
+   "achat": 3,
+   "f": 744,
+   "avant": 1731402.09,
+   "apres": 1748802.09,
+   "prix": 17400
+  },
+  {
+   "achat": 4,
+   "f": 879,
+   "avant": 1748802.09,
+   "apres": 1816122.09,
+   "prix": 67320
+  }
+ ],
+ "reste": 140083322.91,
+ "reste_parle": "140 millions",
+ "accroche": {
+  "texte": "141 M€",
+  "surtitre": "EUROMILLIONS · 10 NOVEMBRE 2026",
+  "detail": "141 899 445 €"
+ },
+ "fin_texte": [
+  "Il reste",
+  "140 millions.",
+  "Je les file à qui ?"
+ ],
+ "compteur": {
+  "sens": "monte",
+  "libelle": "FACTURE DU MARIAGE",
+  "depart": 0,
+  "entree": 66
+ },
+ "provisoire": false,
+ "fin_question_f": 1034,
+ "voix": "ep/004/sortie/voix.wav",
+ "plans": [
+  {
+   "t": 0.0,
+   "scene": "montant",
+   "media": "clips/monaco/port-hercule-yachts.mp4",
+   "mv": [
+    0.5,
+    0.5,
+    1,
+    0.5,
+    0.5,
+    1.05
+   ],
+   "titre": "Accroche : les yachts devant Monaco, plein écran + « 141 M€ »",
+   "de": 0,
+   "a": 66
+  },
+  {
+   "t": 2.211,
+   "scene": "montant",
+   "media": "ep/004/sortie/medias/emerald-1.jpg",
+   "mv": [
+    0.45,
+    0.5,
+    1,
+    0.6,
+    0.5,
+    1.06
+   ],
+   "titre": "« J'emmène 40 invités en yacht » : un des 4 yachts en mer, 141 M€ reste affiché",
+   "de": 66,
+   "a": 150
+  },
+  {
+   "t": 5.0,
+   "achat": 0,
+   "media": "ep/004/sortie/medias/scorpion-1.jpg",
+   "type": "produit",
+   "mv": [
+    0.4,
+    0.5,
+    1.08,
+    0.55,
+    0.5,
+    1
+   ],
+   "titre": "Départ de Monaco : yacht au coucher du soleil, étiquette et prix",
+   "de": 150,
+   "a": 184
+  },
+  {
+   "t": 6.14,
+   "achat": 0,
+   "media": "ep/004/sortie/medias/emerald-3.jpg",
+   "type": "produit",
+   "mv": [
+    0.5,
+    0.5,
+    1,
+    0.5,
+    0.5,
+    1.06
+   ],
+   "badge": "1",
+   "titre": "Flash des 4 yachts : Emerald",
+   "de": 184,
+   "a": 202
+  },
+  {
+   "t": 6.74,
+   "achat": 0,
+   "media": "ep/004/sortie/medias/mrt-1.jpg",
+   "type": "produit",
+   "mv": [
+    0.45,
+    0.5,
+    1,
+    0.55,
+    0.5,
+    1.04
+   ],
+   "badge": "2",
+   "titre": "Flash : Mr T",
+   "de": 202,
+   "a": 220
+  },
+  {
+   "t": 7.34,
+   "achat": 0,
+   "media": "ep/004/sortie/medias/scorpion-3.jpg",
+   "type": "produit",
+   "mv": [
+    0.55,
+    0.5,
+    1,
+    0.45,
+    0.5,
+    1.04
+   ],
+   "badge": "3",
+   "titre": "Flash : Scorpion",
+   "de": 220,
+   "a": 238
+  },
+  {
+   "t": 7.94,
+   "achat": 0,
+   "media": "ep/004/sortie/medias/broadwater-1.jpg",
+   "type": "produit",
+   "mv": [
+    0.5,
+    0.5,
+    1,
+    0.6,
+    0.5,
+    1.04
+   ],
+   "badge": "4",
+   "titre": "Flash : Broadwater",
+   "de": 238,
+   "a": 269
+  },
+  {
+   "t": 8.965,
+   "achat": 0,
+   "media": "ep/004/sortie/medias/emerald-2.jpg",
+   "type": "produit",
+   "mv": [
+    0.5,
+    0.5,
+    1.12,
+    0.5,
+    0.5,
+    1
+   ],
+   "prix_a": 8.965,
+   "titre": "Vue du ciel, compteur + 1 410 000 €",
+   "de": 269,
+   "a": 308,
+   "prix_a_f": 269
+  },
+  {
+   "t": 10.274,
+   "media": "clips/mer/yacht-sillage-aerien.mp4",
+   "type": "ambiance",
+   "mv": [
+    0.5,
+    0.5,
+    1,
+    0.5,
+    0.5,
+    1.04
+   ],
+   "apercu": {
+    "media": "ep/004/sortie/medias/bague-70.jpg",
+    "de": 317,
+    "a": 375,
+    "texte": "Pour elle…"
+   },
+   "titre": "Cap sur la Corse : la traversée + RELANCE : aperçu flouté de la bague [relance]",
+   "de": 308,
+   "a": 342
+  },
+  {
+   "t": 11.384,
+   "media": "clips/corse/bonifacio-falaises.mp4",
+   "type": "ambiance",
+   "mv": [
+    0.5,
+    0.5,
+    1,
+    0.5,
+    0.5,
+    1.04
+   ],
+   "apercu": {
+    "media": "ep/004/sortie/medias/bague-70.jpg",
+    "de": 342,
+    "a": 375,
+    "texte": "Pour elle…"
+   },
+   "titre": "Bonifacio : les falaises et la ville haute",
+   "de": 342,
+   "a": 376
+  },
+  {
+   "t": 12.544,
+   "achat": 1,
+   "media": "ep/004/sortie/medias/eglise-1.jpg",
+   "type": "produit",
+   "mv": [
+    0.5,
+    0.3,
+    1.1,
+    0.5,
+    0.45,
+    1
+   ],
+   "titre": "L'église Saint-Dominique : le clocher",
+   "de": 376,
+   "a": 436
+  },
+  {
+   "t": 14.532,
+   "achat": 1,
+   "media": "ep/004/sortie/medias/eglise-6.jpg",
+   "type": "produit",
+   "mv": [
+    0.5,
+    0.5,
+    1,
+    0.5,
+    0.5,
+    1.08
+   ],
+   "titre": "Le portail gothique",
+   "de": 436,
+   "a": 475
+  },
+  {
+   "t": 15.823,
+   "achat": 1,
+   "media": "ep/004/sortie/medias/eglise-3.jpg",
+   "type": "produit",
+   "mv": [
+    0.3,
+    0.5,
+    1,
+    0.45,
+    0.5,
+    1.05
+   ],
+   "prix_a": 15.823,
+   "titre": "L'église entière, compteur + 100 000 €",
+   "de": 475,
+   "a": 495,
+   "prix_a_f": 475
+  },
+  {
+   "t": 16.49,
+   "scene": "duel",
+   "haut": "ep/004/sortie/medias/bague-70.jpg",
+   "bas": "ep/004/sortie/medias/bague2-70.jpg",
+   "gris_a": 17.65,
+   "question": "Toi, laquelle ?",
+   "titre": "DUEL : De Beers ovale 3,6 ct 214 000 € / De Beers rond 3,17 ct 200 500 €, « Toi, laquelle ? »",
+   "de": 495,
+   "a": 534,
+   "gris_a_f": 530
+  },
+  {
+   "t": 17.81,
+   "achat": 2,
+   "media": "ep/004/sortie/medias/bague-70.jpg",
+   "type": "produit",
+   "mv": [
+    0.5,
+    0.5,
+    1,
+    0.5,
+    0.5,
+    1.25
+   ],
+   "titre": "La bague retenue en gros plan, étiquette avec le détail",
+   "etiquette_haut": 1040,
+   "de": 534,
+   "a": 555
+  },
+  {
+   "t": 18.49,
+   "achat": 2,
+   "media": "ep/004/sortie/medias/robe-1.jpg",
+   "type": "produit",
+   "mv": [
+    0.5,
+    0.3,
+    1.15,
+    0.5,
+    0.6,
+    1.05
+   ],
+   "titre": "La robe Monique Lhuillier : travelling vertical",
+   "etiquette_haut": 1040,
+   "de": 555,
+   "a": 601
+  },
+  {
+   "t": 20.038,
+   "achat": 2,
+   "media": "ep/004/sortie/medias/bague-01.jpg",
+   "type": "produit",
+   "mv": [
+    0.5,
+    0.5,
+    1.3,
+    0.5,
+    0.5,
+    1.1
+   ],
+   "prix_a": 20.038,
+   "abonnement": [
+    628,
+    682
+   ],
+   "titre": "La bague, compteur + 221 402,09 € puis « Abonne-toi »",
+   "etiquette_haut": 1040,
+   "de": 601,
+   "a": 633,
+   "prix_a_f": 601
+  },
+  {
+   "t": 21.104,
+   "achat": 3,
+   "media": "ep/004/sortie/medias/banquet-11.jpg",
+   "type": "produit",
+   "mv": [
+    0.35,
+    0.5,
+    1,
+    0.55,
+    0.5,
+    1.05
+   ],
+   "titre": "La paillote de U Capu Biancu",
+   "de": 633,
+   "a": 661
+  },
+  {
+   "t": 22.027,
+   "media": "clips/mariage/table-mariage.mp4",
+   "type": "ambiance",
+   "mv": [
+    0.5,
+    0.5,
+    1,
+    0.5,
+    0.5,
+    1.05
+   ],
+   "titre": "La table dressée",
+   "de": 661,
+   "a": 687
+  },
+  {
+   "t": 22.907,
+   "achat": 3,
+   "media": "ep/004/sortie/medias/banquet-6.jpg",
+   "type": "produit",
+   "mv": [
+    0.5,
+    0.6,
+    1.1,
+    0.5,
+    0.45,
+    1
+   ],
+   "titre": "Le ponton face à la mer",
+   "de": 687,
+   "a": 744
+  },
+  {
+   "t": 24.803,
+   "achat": 3,
+   "media": "ep/004/sortie/medias/banquet-1.jpg",
+   "type": "produit",
+   "mv": [
+    0.35,
+    0.5,
+    1,
+    0.55,
+    0.5,
+    1.05
+   ],
+   "prix_a": 24.803,
+   "titre": "Bonifacio de nuit, compteur + 17 400 €",
+   "de": 744,
+   "a": 782,
+   "prix_a_f": 744
+  },
+  {
+   "t": 26.063,
+   "achat": 4,
+   "media": "ep/004/sortie/medias/hotel-1.jpg",
+   "type": "produit",
+   "mv": [
+    0.6,
+    0.6,
+    1.08,
+    0.45,
+    0.6,
+    1
+   ],
+   "titre": "Casadelmar : la piscine",
+   "de": 782,
+   "a": 827
+  },
+  {
+   "t": 27.553,
+   "achat": 4,
+   "media": "ep/004/sortie/medias/hotel-2.jpg",
+   "type": "produit",
+   "mv": [
+    0.35,
+    0.5,
+    1,
+    0.6,
+    0.5,
+    1.04
+   ],
+   "titre": "La piscine à débordement au soleil couchant",
+   "de": 827,
+   "a": 879
+  },
+  {
+   "t": 29.308,
+   "achat": 4,
+   "media": "ep/004/sortie/medias/hotel-4.jpg",
+   "type": "produit",
+   "mv": [
+    0.55,
+    0.5,
+    1,
+    0.45,
+    0.5,
+    1.06
+   ],
+   "prix_a": 29.308,
+   "titre": "L'hôtel, compteur + 67 320 €",
+   "de": 879,
+   "a": 913,
+   "prix_a_f": 879
+  },
+  {
+   "t": 30.441,
+   "scene": "ticket",
+   "titre": "TICKET DE CAISSE ÉCLAIR : 5 lignes, total 1 816 122,09 € + REPÈRE « = 94 mariages moyens »",
+   "de": 913,
+   "a": 983
+  },
+  {
+   "t": 32.766,
+   "scene": "fin",
+   "media": "clips/monaco/port-hercule-yachts.mp4",
+   "mv": [
+    0.5,
+    0.5,
+    1.05,
+    0.5,
+    0.5,
+    1
+   ],
+   "titre": "Fin sur les yachts de Monaco (boucle avec l'ouverture) : « Il reste 140 millions. Je les file à qui ? »",
+   "de": 983,
+   "a": 1072
+  }
+ ],
+ "sous_titres": [
+  {
+   "de": 0,
+   "a": 65,
+   "mots": [
+    {
+     "m": "141",
+     "de": 0
+    },
+    {
+     "m": "millions",
+     "de": 28
+    },
+    {
+     "m": "sur",
+     "de": 37
+    },
+    {
+     "m": "mon",
+     "de": 44
+    },
+    {
+     "m": "compte.",
+     "de": 50
+    }
+   ]
+  },
+  {
+   "de": 66,
+   "a": 89,
+   "mots": [
+    {
+     "m": "Je",
+     "de": 66
+    },
+    {
+     "m": "me",
+     "de": 67
+    },
+    {
+     "m": "marie,",
+     "de": 74
+    }
+   ]
+  },
+  {
+   "de": 89,
+   "a": 135,
+   "mots": [
+    {
+     "m": "et",
+     "de": 89
+    },
+    {
+     "m": "j'emmène",
+     "de": 95
+    },
+    {
+     "m": "40",
+     "de": 107
+    },
+    {
+     "m": "invités",
+     "de": 120
+    },
+    {
+     "m": "en",
+     "de": 129
+    }
+   ]
+  },
+  {
+   "de": 135,
+   "a": 149,
+   "mots": [
+    {
+     "m": "yacht.",
+     "de": 135
+    }
+   ]
+  },
+  {
+   "de": 150,
+   "a": 183,
+   "mots": [
+    {
+     "m": "Départ",
+     "de": 150
+    },
+    {
+     "m": "de",
+     "de": 158
+    },
+    {
+     "m": "Monaco.",
+     "de": 164
+    }
+   ]
+  },
+  {
+   "de": 184,
+   "a": 234,
+   "mots": [
+    {
+     "m": "4",
+     "de": 184
+    },
+    {
+     "m": "yachts,",
+     "de": 187
+    },
+    {
+     "m": "une",
+     "de": 206
+    },
+    {
+     "m": "semaine,",
+     "de": 213
+    }
+   ]
+  },
+  {
+   "de": 235,
+   "a": 268,
+   "mots": [
+    {
+     "m": "toute",
+     "de": 235
+    },
+    {
+     "m": "la",
+     "de": 238
+    },
+    {
+     "m": "famille",
+     "de": 245
+    },
+    {
+     "m": "à",
+     "de": 251
+    },
+    {
+     "m": "bord.",
+     "de": 256
+    }
+   ]
+  },
+  {
+   "de": 269,
+   "a": 307,
+   "mots": [
+    {
+     "m": "1,4",
+     "de": 269
+    },
+    {
+     "m": "million.",
+     "de": 291
+    }
+   ]
+  },
+  {
+   "de": 308,
+   "a": 341,
+   "mots": [
+    {
+     "m": "Cap",
+     "de": 308
+    },
+    {
+     "m": "sur",
+     "de": 310
+    },
+    {
+     "m": "la",
+     "de": 316
+    },
+    {
+     "m": "Corse.",
+     "de": 322
+    }
+   ]
+  },
+  {
+   "de": 342,
+   "a": 376,
+   "mots": [
+    {
+     "m": "Je",
+     "de": 342
+    },
+    {
+     "m": "dis",
+     "de": 342
+    },
+    {
+     "m": "oui",
+     "de": 346
+    },
+    {
+     "m": "à",
+     "de": 352
+    },
+    {
+     "m": "Bonifacio,",
+     "de": 358
+    }
+   ]
+  },
+  {
+   "de": 376,
+   "a": 417,
+   "mots": [
+    {
+     "m": "dans",
+     "de": 376
+    },
+    {
+     "m": "la",
+     "de": 385
+    },
+    {
+     "m": "seule",
+     "de": 393
+    },
+    {
+     "m": "église",
+     "de": 397
+    },
+    {
+     "m": "gothique",
+     "de": 406
+    }
+   ]
+  },
+  {
+   "de": 417,
+   "a": 435,
+   "mots": [
+    {
+     "m": "de",
+     "de": 417
+    },
+    {
+     "m": "l'île.",
+     "de": 421
+    }
+   ]
+  },
+  {
+   "de": 436,
+   "a": 474,
+   "mots": [
+    {
+     "m": "Mon",
+     "de": 436
+    },
+    {
+     "m": "don",
+     "de": 441
+    },
+    {
+     "m": "à",
+     "de": 444
+    },
+    {
+     "m": "la",
+     "de": 449
+    },
+    {
+     "m": "paroisse :",
+     "de": 454
+    }
+   ]
+  },
+  {
+   "de": 475,
+   "a": 495,
+   "mots": [
+    {
+     "m": "100",
+     "de": 475
+    },
+    {
+     "m": "000",
+     "de": 480
+    },
+    {
+     "m": "euros.",
+     "de": 485
+    }
+   ]
+  },
+  {
+   "de": 495,
+   "a": 541,
+   "mots": [
+    {
+     "m": "Pour",
+     "de": 495
+    },
+    {
+     "m": "elle :",
+     "de": 501
+    },
+    {
+     "m": "un",
+     "de": 520
+    },
+    {
+     "m": "diamant",
+     "de": 526
+    },
+    {
+     "m": "De",
+     "de": 534
+    }
+   ]
+  },
+  {
+   "de": 541,
+   "a": 578,
+   "mots": [
+    {
+     "m": "Beers",
+     "de": 541
+    },
+    {
+     "m": "et",
+     "de": 549
+    },
+    {
+     "m": "une",
+     "de": 555
+    },
+    {
+     "m": "robe",
+     "de": 561
+    },
+    {
+     "m": "Monique",
+     "de": 565
+    }
+   ]
+  },
+  {
+   "de": 578,
+   "a": 600,
+   "mots": [
+    {
+     "m": "Lhuillier.",
+     "de": 578
+    }
+   ]
+  },
+  {
+   "de": 601,
+   "a": 633,
+   "mots": [
+    {
+     "m": "221",
+     "de": 601
+    },
+    {
+     "m": "000",
+     "de": 616
+    },
+    {
+     "m": "euros.",
+     "de": 622
+    }
+   ]
+  },
+  {
+   "de": 633,
+   "a": 687,
+   "mots": [
+    {
+     "m": "Le",
+     "de": 633
+    },
+    {
+     "m": "banquet :",
+     "de": 639
+    },
+    {
+     "m": "cuisine",
+     "de": 661
+    },
+    {
+     "m": "corse,",
+     "de": 666
+    }
+   ]
+  },
+  {
+   "de": 687,
+   "a": 724,
+   "mots": [
+    {
+     "m": "chants",
+     "de": 687
+    },
+    {
+     "m": "et",
+     "de": 694
+    },
+    {
+     "m": "danse",
+     "de": 703
+    },
+    {
+     "m": "face",
+     "de": 712
+    },
+    {
+     "m": "à",
+     "de": 720
+    }
+   ]
+  },
+  {
+   "de": 724,
+   "a": 743,
+   "mots": [
+    {
+     "m": "la",
+     "de": 724
+    },
+    {
+     "m": "mer.",
+     "de": 727
+    }
+   ]
+  },
+  {
+   "de": 744,
+   "a": 782,
+   "mots": [
+    {
+     "m": "17",
+     "de": 744
+    },
+    {
+     "m": "400",
+     "de": 754
+    },
+    {
+     "m": "euros.",
+     "de": 772
+    }
+   ]
+  },
+  {
+   "de": 782,
+   "a": 827,
+   "mots": [
+    {
+     "m": "Et",
+     "de": 782
+    },
+    {
+     "m": "un",
+     "de": 789
+    },
+    {
+     "m": "hôtel",
+     "de": 795
+    },
+    {
+     "m": "5",
+     "de": 802
+    },
+    {
+     "m": "étoiles",
+     "de": 809
+    }
+   ]
+  },
+  {
+   "de": 827,
+   "a": 856,
+   "mots": [
+    {
+     "m": "rien",
+     "de": 827
+    },
+    {
+     "m": "que",
+     "de": 830
+    },
+    {
+     "m": "pour",
+     "de": 838
+    },
+    {
+     "m": "nous,",
+     "de": 842
+    }
+   ]
+  },
+  {
+   "de": 857,
+   "a": 878,
+   "mots": [
+    {
+     "m": "3",
+     "de": 857
+    },
+    {
+     "m": "nuits.",
+     "de": 860
+    }
+   ]
+  },
+  {
+   "de": 879,
+   "a": 912,
+   "mots": [
+    {
+     "m": "67",
+     "de": 879
+    },
+    {
+     "m": "000",
+     "de": 890
+    },
+    {
+     "m": "euros.",
+     "de": 897
+    }
+   ]
+  },
+  {
+   "de": 913,
+   "a": 982,
+   "mots": [
+    {
+     "m": "Facture",
+     "de": 913
+    },
+    {
+     "m": "du",
+     "de": 920
+    },
+    {
+     "m": "mariage :",
+     "de": 925
+    },
+    {
+     "m": "1,8",
+     "de": 946
+    },
+    {
+     "m": "million.",
+     "de": 968
+    }
+   ]
+  },
+  {
+   "de": 983,
+   "a": 1033,
+   "mots": [
+    {
+     "m": "Il",
+     "de": 983
+    },
+    {
+     "m": "reste",
+     "de": 988
+    },
+    {
+     "m": "140",
+     "de": 999
+    },
+    {
+     "m": "millions.",
+     "de": 1016
+    }
+   ]
+  },
+  {
+   "de": 1034,
+   "a": 1065,
+   "mots": [
+    {
+     "m": "Je",
+     "de": 1034
+    },
+    {
+     "m": "les",
+     "de": 1038
+    },
+    {
+     "m": "file",
+     "de": 1043
+    },
+    {
+     "m": "à",
+     "de": 1046
+    },
+    {
+     "m": "qui ?",
+     "de": 1053
+    }
+   ]
+  }
+ ]
+}
