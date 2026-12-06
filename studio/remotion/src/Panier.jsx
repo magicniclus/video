@@ -214,7 +214,7 @@ const Ticket = ({tl, f}) => {
   const total = tl.achats.reduce((t, a) => t + a.prix, 0);
   const ligne = {display: 'flex', justifyContent: 'space-between', gap: 24, fontFamily: 'Inter', fontWeight: 600, fontSize: 36, color: '#111', padding: '11px 0', fontVariantNumeric: 'tabular-nums'};
   return <AbsoluteFill style={{background: `radial-gradient(circle at 50% 45%, #3a2f10 0%, ${c.fond} 70%)`}}>
-    <div style={{position: 'absolute', left: 110, right: 110, top: 520, background: '#f6f1e4', padding: '34px 44px 40px', borderRadius: 10, transform: `translateY(${(1 - s) * 260}px) rotate(-1.5deg)`, boxShadow: '0 30px 80px #000c'}}>
+    <div style={{position: 'absolute', left: 110, right: 110, top: tl.ticket_repere ? 400 : 520, background: '#f6f1e4', padding: '34px 44px 40px', borderRadius: 10, transform: `translateY(${(1 - s) * 260}px) rotate(-1.5deg)`, boxShadow: '0 30px 80px #000c'}}>
       <div style={{textAlign: 'center', fontFamily: 'Anton', fontSize: 58, color: '#111', letterSpacing: 2}}>FACTURE</div>
       <div style={{textAlign: 'center', fontFamily: 'Inter', fontWeight: 600, fontSize: 24, color: '#555', letterSpacing: 4, marginBottom: 16}}>{(tl.marque.nom_chaine || '').toUpperCase()}</div>
       <div style={{borderTop: '3px dashed #999'}} />
@@ -222,6 +222,10 @@ const Ticket = ({tl, f}) => {
       <div style={{borderTop: '3px dashed #999', margin: '6px 0 10px'}} />
       <div style={{...ligne, fontFamily: 'Anton', fontSize: 62, fontWeight: 400}}><span>TOTAL</span><span style={{color: c.depense, whiteSpace: 'nowrap'}}>{eur(total)}</span></div>
     </div>
+    {tl.ticket_repere && <div style={{position: 'absolute', left: 0, right: 0, top: 1210, display: 'flex', flexDirection: 'column', alignItems: 'center', transform: `scale(${s})`}}>
+      <div style={{fontFamily: 'Anton', fontSize: 96, color: c.fond, background: c.accent, padding: '6px 38px 12px', borderRadius: 22, transform: 'rotate(2deg)', boxShadow: '0 12px 36px #000a'}}>{tl.ticket_repere.texte}</div>
+      <div style={{marginTop: 20, fontFamily: 'Inter', fontWeight: 600, fontSize: 26, color: '#fff', opacity: 0.85}}>{tl.ticket_repere.source}</div>
+    </div>}
   </AbsoluteFill>;
 };
 
@@ -264,7 +268,7 @@ export const Panier = ({tl}) => {
     })}
     {habillage && <Compteur tl={tl} frame={frame} etape={planCourant.achat !== undefined ? planCourant.achat + 1 : tl.etapes.filter((e) => frame >= e.f).length} />}
     {abo && <Abonnement tl={tl} frame={frame} de={abo.abonnement[0]} a={abo.abonnement[1]} />}
-    {planCourant.scene !== 'fin' && <SousTitres tl={tl} frame={frame} />}
+    {planCourant.scene !== 'fin' && planCourant.scene !== 'ticket' && <SousTitres tl={tl} frame={frame} />}
     <Audio src={staticFile(tl.voix)} />
   </AbsoluteFill>;
 };

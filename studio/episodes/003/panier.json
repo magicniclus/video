@@ -1,0 +1,128 @@
+{
+ "numero": 3,
+ "titre": "141 millions : 4 amis reçoivent 1 million, le 5e un ticket à 2,50 €",
+ "personne": null,
+ "budget": 141899445,
+ "devise": "EUR",
+ "contexte": "Cadre fictif. Base réelle : EuroMillions du 10 novembre 2026, gain de 141 899 445 €. Prix et sources : sourcing.md (relevé du 6 décembre 2026).",
+ "compteur": {
+  "sens": "monte",
+  "libelle": "OFFERT",
+  "depart": 0
+ },
+ "affichage": {
+  "sources": false,
+  "mention_illustration": false,
+  "numero_panier": false,
+  "prix_immediat": true
+ },
+ "accroche_ecran": {
+  "texte": "141 M€",
+  "surtitre": "EUROMILLIONS · 10 NOVEMBRE 2026",
+  "detail": "141 899 445 €"
+ },
+ "fin_question": {
+  "sur": "Je les"
+ },
+ "repere_total": {
+  "cle": "smic_annuel_net",
+  "modele": "= {n} ans de Smic",
+  "source": "Smic net annuel : 18 023,34 € · service-public.fr, déc. 2026"
+ },
+ "duel": {
+  "achat": 2,
+  "autre": {
+   "nom": "Lexus LFA n° 94 sur 500, 2013, 6 200 km, Auto Nora (Bitburg)",
+   "court": "Lexus LFA",
+   "prix": 1059000,
+   "mention": null,
+   "image": "lfa-1.jpg",
+   "source": "https://www.autoscout24.fr/offres/lexus-lfa-no-94-essence-rouge-cat_ma43mo20192-c92a03d4-3df6-48dd-a99a-3f7a5ef43133"
+  }
+ },
+ "achats": [
+  {
+   "nom": "Île privée Middle Calf Island, West Cork, Irlande, 26 ha (Vladi Private Islands)",
+   "court": "Île privée, Irlande",
+   "prix": 1100000,
+   "categorie": "lieu",
+   "mots_cles": [
+    "île",
+    "hébergé"
+   ],
+   "images": [
+    "ile-1.jpg",
+    "ile-5.jpg",
+    "ile-9.jpg"
+   ],
+   "source": "https://www.vladi-private-islands.de/en/islands-for-sale/for-sale/europe-atlantic/ireland/middle-calf-island",
+   "sponsorise": false
+  },
+  {
+   "nom": "Château fort médiéval classé MH, Chalmazel (Loire), Patrice Besse réf. 616727",
+   "court": "Château fort, Loire",
+   "prix": 980000,
+   "categorie": "maison",
+   "mots_cles": [
+    "château",
+    "marie"
+   ],
+   "images": [
+    "chateau-1.jpg",
+    "chateau-8.jpg",
+    "chateau-2.jpg",
+    "chateau-5.jpg"
+   ],
+   "source": "https://www.patrice-besse.com/annonces/chateaux-a-vendre-a-1-h-30-de-Lyon--pb616727",
+   "sponsorise": false
+  },
+  {
+   "nom": "Ferrari 812 GTS « Atelier 1 of 1 », 2023, 5 789 km, Ariane Swiss Motors (Puteaux)",
+   "court": "Ferrari 812 GTS",
+   "prix": 1000000,
+   "categorie": "voiture",
+   "mots_cles": [
+    "Ferrari",
+    "voiture"
+   ],
+   "images": [
+    "ferrari-1.jpg",
+    "ferrari-3.jpg",
+    "ferrari-4.jpg"
+   ],
+   "source": "https://www.autoscout24.fr/offres/ferrari-812-gts-v12-atelier-1-of-1-essence-bleu-cat_ma27mo74660-29d43a26-24ba-43e3-b9c4-eb50dcc92262",
+   "sponsorise": false
+  },
+  {
+   "nom": "Mangusta 80, yacht open de 25 m, 2006, visible à Antibes (Denison / Christel Pocachard Yachting)",
+   "court": "Yacht Mangusta 80",
+   "prix": 1090000,
+   "categorie": "bateau",
+   "mots_cles": [
+    "yacht",
+    "naviguer"
+   ],
+   "images": [
+    "yacht-1.jpg",
+    "yacht-3.jpg",
+    "yacht-2.jpg"
+   ],
+   "source": "https://www.denisonyachtsales.com/yachts-for-sale/82-mangusta-III",
+   "sponsorise": false
+  },
+  {
+   "nom": "Grille simple EuroMillions – My Million (FDJ)",
+   "court": "Grille EuroMillions",
+   "prix": 2.5,
+   "categorie": "jeu",
+   "mots_cles": [
+    "grille"
+   ],
+   "images": [
+    "grille-1.jpg"
+   ],
+   "source": "https://www.fdj.fr/jeux-de-tirage/euromillions-my-million/comment-jouer",
+   "sponsorise": false
+  }
+ ]
+}

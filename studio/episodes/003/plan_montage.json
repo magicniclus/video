@@ -1,0 +1,448 @@
+{
+ "note": "Chaque plan est accroché à un mot de la voix. mv = [x0,y0,z0,x1,y1,z1]. Toutes les photos en plein écran.",
+ "plans": [
+  {
+   "t": 0.0,
+   "scene": "montant",
+   "media": "chateau-1.jpg",
+   "mv": [
+    0.3,
+    0.5,
+    1.0,
+    0.45,
+    0.5,
+    1.08
+   ],
+   "titre": "Accroche : le château fort plein écran + « 141 M€ »"
+  },
+  {
+   "t": {
+    "sur": "Tu donnes"
+   },
+   "scene": "montant",
+   "media": "yacht-1.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1.0,
+    0.5,
+    0.5,
+    1.1
+   ],
+   "titre": "« Tu donnes combien à tes amis ? » : le yacht, 141 M€ reste affiché"
+  },
+  {
+   "t": {
+    "sur": "Moi"
+   },
+   "media": "ile-1.jpg",
+   "type": "rappel",
+   "mv": [
+    0.5,
+    0.5,
+    1.0,
+    0.5,
+    0.5,
+    1.06
+   ],
+   "badge": "1",
+   "titre": "Flash des 4 cadeaux : l'île"
+  },
+  {
+   "t": {
+    "sur": "Moi",
+    "dec": 0.575
+   },
+   "media": "chateau-2.jpg",
+   "type": "rappel",
+   "mv": [
+    0.6,
+    0.5,
+    1.0,
+    0.6,
+    0.5,
+    1.06
+   ],
+   "badge": "2",
+   "titre": "Flash : le château"
+  },
+  {
+   "t": {
+    "sur": "Moi",
+    "dec": 1.15
+   },
+   "media": "ferrari-1.jpg",
+   "type": "rappel",
+   "mv": [
+    0.35,
+    0.6,
+    1.0,
+    0.4,
+    0.6,
+    1.06
+   ],
+   "badge": "3",
+   "titre": "Flash : la Ferrari"
+  },
+  {
+   "t": {
+    "sur": "Moi",
+    "dec": 1.725
+   },
+   "media": "yacht-3.jpg",
+   "type": "rappel",
+   "mv": [
+    0.5,
+    0.6,
+    1.0,
+    0.5,
+    0.6,
+    1.06
+   ],
+   "badge": "4",
+   "titre": "Flash : le yacht"
+  },
+  {
+   "t": {
+    "sur": "Et 2,50"
+   },
+   "media": "grille-1.jpg",
+   "type": "rappel",
+   "flou": 30,
+   "texte": "?",
+   "mv": [
+    0.5,
+    0.5,
+    1.2,
+    0.5,
+    0.5,
+    1.3
+   ],
+   "titre": "« Et 2,50 € au cinquième » : la grille floutée + « ? »"
+  },
+  {
+   "t": {
+    "sur": "Celui qui m'a hébergé"
+   },
+   "achat": 0,
+   "media": "ile-1.jpg",
+   "type": "produit",
+   "mv": [
+    0.5,
+    0.5,
+    1.1,
+    0.5,
+    0.5,
+    1.0
+   ],
+   "titre": "L'île vue du ciel : dézoom, étiquette et prix"
+  },
+  {
+   "t": {
+    "sur": "une île"
+   },
+   "achat": 0,
+   "media": "ile-5.jpg",
+   "type": "produit",
+   "mv": [
+    0.35,
+    0.5,
+    1.0,
+    0.6,
+    0.5,
+    1.0
+   ],
+   "titre": "L'île entière : travelling"
+  },
+  {
+   "t": {
+    "sur": "1,1"
+   },
+   "achat": 0,
+   "media": "ile-9.jpg",
+   "type": "produit",
+   "mv": [
+    0.5,
+    0.5,
+    1.0,
+    0.55,
+    0.5,
+    1.08
+   ],
+   "prix_a": {
+    "sur": "1,1"
+   },
+   "apercu": {
+    "media": "grille-1.jpg",
+    "de": {
+     "sur": "1,1",
+     "dec": 0.35
+    },
+    "a": {
+     "sur": "Celui qui se",
+     "dec": -0.05
+    },
+    "texte": "Le 5e : 2,50 €…"
+   },
+   "titre": "Compteur + 1 100 000 € + RELANCE : aperçu flouté de la grille"
+  },
+  {
+   "t": {
+    "sur": "Celui qui se"
+   },
+   "achat": 1,
+   "media": "chateau-1.jpg",
+   "type": "produit",
+   "mv": [
+    0.55,
+    0.5,
+    1.08,
+    0.35,
+    0.5,
+    1.0
+   ],
+   "titre": "Le château fort : travelling"
+  },
+  {
+   "t": {
+    "sur": "un château"
+   },
+   "achat": 1,
+   "media": "chateau-2.jpg",
+   "type": "produit",
+   "mv": [
+    0.4,
+    0.5,
+    1.0,
+    0.6,
+    0.5,
+    1.05
+   ],
+   "titre": "Autre angle : tours et remparts"
+  },
+  {
+   "t": {
+    "sur": "rien"
+   },
+   "achat": 1,
+   "media": "chateau-8.jpg",
+   "type": "produit",
+   "mv": [
+    0.3,
+    0.5,
+    1.0,
+    0.6,
+    0.5,
+    1.0
+   ],
+   "titre": "La salle de réception : travelling"
+  },
+  {
+   "t": {
+    "sur": "980"
+   },
+   "achat": 1,
+   "media": "chateau-5.jpg",
+   "type": "produit",
+   "mv": [
+    0.5,
+    0.55,
+    1.0,
+    0.5,
+    0.5,
+    1.12
+   ],
+   "prix_a": {
+    "sur": "980"
+   },
+   "titre": "La porte du château, compteur + 980 000 €"
+  },
+  {
+   "t": {
+    "sur": "Celui qui m'a prêté"
+   },
+   "scene": "duel",
+   "haut": "ferrari-1.jpg",
+   "bas": "lfa-1.jpg",
+   "gris_a": {
+    "sur": "une Ferrari"
+   },
+   "question": "Toi, laquelle ?",
+   "titre": "DUEL : Ferrari 812 GTS 1 000 000 € / Lexus LFA 1 059 000 €, « Toi, laquelle ? », la LFA se grise"
+  },
+  {
+   "t": {
+    "sur": "Ferrari"
+   },
+   "achat": 2,
+   "media": "ferrari-3.jpg",
+   "type": "produit",
+   "mv": [
+    0.3,
+    0.6,
+    1.0,
+    0.65,
+    0.6,
+    1.0
+   ],
+   "titre": "La Ferrari de profil : travelling"
+  },
+  {
+   "t": {
+    "sur": "Un million",
+    "occ": 2
+   },
+   "achat": 2,
+   "media": "ferrari-4.jpg",
+   "type": "produit",
+   "mv": [
+    0.45,
+    0.5,
+    1.0,
+    0.55,
+    0.5,
+    1.08
+   ],
+   "prix_a": {
+    "sur": "Un million",
+    "occ": 2
+   },
+   "titre": "Les sièges orange, compteur + 1 000 000 €"
+  },
+  {
+   "t": {
+    "sur": "Celui qui m'a appris"
+   },
+   "achat": 3,
+   "media": "yacht-1.jpg",
+   "type": "produit",
+   "mv": [
+    0.5,
+    0.5,
+    1.1,
+    0.5,
+    0.5,
+    1.0
+   ],
+   "abonnement": [
+    {
+     "sur": "Celui qui m'a appris",
+     "dec": 0.15
+    },
+    {
+     "sur": "Celui qui m'a appris",
+     "dec": 1.75
+    }
+   ],
+   "titre": "Le yacht au coucher du soleil + « Abonne-toi »"
+  },
+  {
+   "t": {
+    "sur": "un yacht"
+   },
+   "achat": 3,
+   "media": "yacht-3.jpg",
+   "type": "produit",
+   "mv": [
+    0.3,
+    0.6,
+    1.0,
+    0.6,
+    0.6,
+    1.0
+   ],
+   "titre": "Le pont avant : travelling"
+  },
+  {
+   "t": {
+    "sur": "1,1",
+    "occ": 2
+   },
+   "achat": 3,
+   "media": "yacht-2.jpg",
+   "type": "produit",
+   "mv": [
+    0.6,
+    0.55,
+    1.0,
+    0.45,
+    0.55,
+    1.06
+   ],
+   "prix_a": {
+    "sur": "1,1",
+    "occ": 2
+   },
+   "titre": "Le yacht à quai, compteur + 1 090 000 €"
+  },
+  {
+   "t": {
+    "sur": "Et celui"
+   },
+   "media": "grille-1.jpg",
+   "type": "rappel",
+   "flou": 30,
+   "texte": "?",
+   "mv": [
+    0.5,
+    0.5,
+    1.3,
+    0.5,
+    0.5,
+    1.15
+   ],
+   "titre": "« Celui qui m'a dit que jouer ne servait à rien » : grille floutée"
+  },
+  {
+   "t": {
+    "sur": "une grille"
+   },
+   "achat": 4,
+   "media": "grille-1.jpg",
+   "type": "produit",
+   "mv": [
+    0.3,
+    0.5,
+    1.1,
+    0.45,
+    0.5,
+    1.0
+   ],
+   "titre": "RÉVÉLATION : la grille, 2,50 €"
+  },
+  {
+   "t": {
+    "sur": "2,50",
+    "occ": 2
+   },
+   "scene": "ticket",
+   "achat": 4,
+   "prix_a": {
+    "sur": "2,50",
+    "occ": 2
+   },
+   "titre": "TICKET DE CAISSE ÉCLAIR : 5 lignes, la dernière à 2,50 €, total 4 170 002,50 € + REPÈRE « = 231 ans de Smic »"
+  },
+  {
+   "t": {
+    "sur": "Il reste"
+   },
+   "scene": "fin",
+   "media": "chateau-1.jpg",
+   "mv": [
+    0.45,
+    0.5,
+    1.08,
+    0.3,
+    0.5,
+    1.0
+   ],
+   "titre": "Fin sur le château (boucle avec l'ouverture) : « Il reste 137 millions. Je les file à qui ? »"
+  }
+ ],
+ "fin": {
+  "sur": "à qui",
+  "fin": true,
+  "dec": 0.35
+ }
+}

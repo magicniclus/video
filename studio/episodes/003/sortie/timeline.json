@@ -1,0 +1,1108 @@
+{
+ "fps": 30,
+ "duel": {
+  "achat": 2,
+  "autre": {
+   "nom": "Lexus LFA n° 94 sur 500, 2013, 6 200 km, Auto Nora (Bitburg)",
+   "court": "Lexus LFA",
+   "prix": 1059000,
+   "mention": null,
+   "image": "lfa-1.jpg",
+   "source": "https://www.autoscout24.fr/offres/lexus-lfa-no-94-essence-rouge-cat_ma43mo20192-c92a03d4-3df6-48dd-a99a-3f7a5ef43133"
+  }
+ },
+ "ticket_repere": {
+  "texte": "= 231 ans de Smic",
+  "source": "Smic net annuel : 18 023,34 € · service-public.fr, déc. 2026"
+ },
+ "largeur": 1080,
+ "hauteur": 1920,
+ "duree": 977,
+ "marque": {
+  "nom_chaine": "North of Studio",
+  "phrase_ouverture": "",
+  "phrase_fin": "Il reste {reste}. Je les file à qui ?",
+  "couleurs": {
+   "fond": "#0B0B0C",
+   "texte": "#FFFFFF",
+   "accent": "#D4AF37",
+   "depense": "#E5484D"
+  },
+  "police_titres": "Anton",
+  "police_texte": "Inter",
+  "logo": null,
+  "affichage": {
+   "sources": false,
+   "mention_illustration": false,
+   "numero_panier": false,
+   "prix_immediat": true
+  }
+ },
+ "numero": 3,
+ "budget": 141899445,
+ "achats": [
+  {
+   "nom": "Île privée Middle Calf Island, West Cork, Irlande, 26 ha (Vladi Private Islands)",
+   "prix": 1100000,
+   "court": "Île privée, Irlande"
+  },
+  {
+   "nom": "Château fort médiéval classé MH, Chalmazel (Loire), Patrice Besse réf. 616727",
+   "prix": 980000,
+   "court": "Château fort, Loire"
+  },
+  {
+   "nom": "Ferrari 812 GTS « Atelier 1 of 1 », 2023, 5 789 km, Ariane Swiss Motors (Puteaux)",
+   "prix": 1000000,
+   "court": "Ferrari 812 GTS"
+  },
+  {
+   "nom": "Mangusta 80, yacht open de 25 m, 2006, visible à Antibes (Denison / Christel Pocachard Yachting)",
+   "prix": 1090000,
+   "court": "Yacht Mangusta 80"
+  },
+  {
+   "nom": "Grille simple EuroMillions – My Million (FDJ)",
+   "prix": 2.5,
+   "court": "Grille EuroMillions"
+  }
+ ],
+ "nb": 5,
+ "etapes": [
+  {
+   "achat": 0,
+   "f": 301,
+   "avant": 0,
+   "apres": 1100000,
+   "prix": 1100000
+  },
+  {
+   "achat": 1,
+   "f": 454,
+   "avant": 1100000,
+   "apres": 2080000,
+   "prix": 980000
+  },
+  {
+   "achat": 2,
+   "f": 602,
+   "avant": 2080000,
+   "apres": 3080000,
+   "prix": 1000000
+  },
+  {
+   "achat": 3,
+   "f": 717,
+   "avant": 3080000,
+   "apres": 4170000,
+   "prix": 1090000
+  },
+  {
+   "achat": 4,
+   "f": 858,
+   "avant": 4170000,
+   "apres": 4170002.5,
+   "prix": 2.5
+  }
+ ],
+ "reste": 137729442.5,
+ "reste_parle": "137 millions",
+ "accroche": {
+  "texte": "141 M€",
+  "surtitre": "EUROMILLIONS · 10 NOVEMBRE 2026",
+  "detail": "141 899 445 €"
+ },
+ "fin_texte": [
+  "Il reste",
+  "137 millions.",
+  "Je les file à qui ?"
+ ],
+ "compteur": {
+  "sens": "monte",
+  "libelle": "OFFERT",
+  "depart": 0,
+  "entree": 59
+ },
+ "provisoire": false,
+ "fin_question_f": 941,
+ "voix": "ep/003/sortie/voix.wav",
+ "plans": [
+  {
+   "t": 0.0,
+   "scene": "montant",
+   "media": "ep/003/sortie/medias/chateau-1.jpg",
+   "mv": [
+    0.3,
+    0.5,
+    1.0,
+    0.45,
+    0.5,
+    1.08
+   ],
+   "titre": "Accroche : le château fort plein écran + « 141 M€ »",
+   "de": 0,
+   "a": 59
+  },
+  {
+   "t": 1.96,
+   "scene": "montant",
+   "media": "ep/003/sortie/medias/yacht-1.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1.0,
+    0.5,
+    0.5,
+    1.1
+   ],
+   "titre": "« Tu donnes combien à tes amis ? » : le yacht, 141 M€ reste affiché",
+   "de": 59,
+   "a": 98
+  },
+  {
+   "t": 3.264,
+   "media": "ep/003/sortie/medias/ile-1.jpg",
+   "type": "rappel",
+   "mv": [
+    0.5,
+    0.5,
+    1.0,
+    0.5,
+    0.5,
+    1.06
+   ],
+   "badge": "1",
+   "titre": "Flash des 4 cadeaux : l'île",
+   "de": 98,
+   "a": 115
+  },
+  {
+   "t": 3.839,
+   "media": "ep/003/sortie/medias/chateau-2.jpg",
+   "type": "rappel",
+   "mv": [
+    0.6,
+    0.5,
+    1.0,
+    0.6,
+    0.5,
+    1.06
+   ],
+   "badge": "2",
+   "titre": "Flash : le château",
+   "de": 115,
+   "a": 132
+  },
+  {
+   "t": 4.414,
+   "media": "ep/003/sortie/medias/ferrari-1.jpg",
+   "type": "rappel",
+   "mv": [
+    0.35,
+    0.6,
+    1.0,
+    0.4,
+    0.6,
+    1.06
+   ],
+   "badge": "3",
+   "titre": "Flash : la Ferrari",
+   "de": 132,
+   "a": 150
+  },
+  {
+   "t": 4.989,
+   "media": "ep/003/sortie/medias/yacht-3.jpg",
+   "type": "rappel",
+   "mv": [
+    0.5,
+    0.6,
+    1.0,
+    0.5,
+    0.6,
+    1.06
+   ],
+   "badge": "4",
+   "titre": "Flash : le yacht",
+   "de": 150,
+   "a": 167
+  },
+  {
+   "t": 5.576,
+   "media": "ep/003/sortie/medias/grille-1.jpg",
+   "type": "rappel",
+   "flou": 30,
+   "texte": "?",
+   "mv": [
+    0.5,
+    0.5,
+    1.2,
+    0.5,
+    0.5,
+    1.3
+   ],
+   "titre": "« Et 2,50 € au cinquième » : la grille floutée + « ? »",
+   "de": 167,
+   "a": 217
+  },
+  {
+   "t": 7.228,
+   "achat": 0,
+   "media": "ep/003/sortie/medias/ile-1.jpg",
+   "type": "produit",
+   "mv": [
+    0.5,
+    0.5,
+    1.1,
+    0.5,
+    0.5,
+    1.0
+   ],
+   "titre": "L'île vue du ciel : dézoom, étiquette et prix",
+   "de": 217,
+   "a": 261
+  },
+  {
+   "t": 8.694,
+   "achat": 0,
+   "media": "ep/003/sortie/medias/ile-5.jpg",
+   "type": "produit",
+   "mv": [
+    0.35,
+    0.5,
+    1.0,
+    0.6,
+    0.5,
+    1.0
+   ],
+   "titre": "L'île entière : travelling",
+   "de": 261,
+   "a": 301
+  },
+  {
+   "t": 10.035,
+   "achat": 0,
+   "media": "ep/003/sortie/medias/ile-9.jpg",
+   "type": "produit",
+   "mv": [
+    0.5,
+    0.5,
+    1.0,
+    0.55,
+    0.5,
+    1.08
+   ],
+   "prix_a": 10.035,
+   "apercu": {
+    "media": "ep/003/sortie/medias/grille-1.jpg",
+    "de": 312,
+    "a": 341,
+    "texte": "Le 5e : 2,50 €…"
+   },
+   "titre": "Compteur + 1 100 000 € + RELANCE : aperçu flouté de la grille",
+   "de": 301,
+   "a": 342,
+   "prix_a_f": 301
+  },
+  {
+   "t": 11.403,
+   "achat": 1,
+   "media": "ep/003/sortie/medias/chateau-1.jpg",
+   "type": "produit",
+   "mv": [
+    0.55,
+    0.5,
+    1.08,
+    0.35,
+    0.5,
+    1.0
+   ],
+   "titre": "Le château fort : travelling",
+   "de": 342,
+   "a": 384
+  },
+  {
+   "t": 12.791,
+   "achat": 1,
+   "media": "ep/003/sortie/medias/chateau-2.jpg",
+   "type": "produit",
+   "mv": [
+    0.4,
+    0.5,
+    1.0,
+    0.6,
+    0.5,
+    1.05
+   ],
+   "titre": "Autre angle : tours et remparts",
+   "de": 384,
+   "a": 417
+  },
+  {
+   "t": 13.911,
+   "achat": 1,
+   "media": "ep/003/sortie/medias/chateau-8.jpg",
+   "type": "produit",
+   "mv": [
+    0.3,
+    0.5,
+    1.0,
+    0.6,
+    0.5,
+    1.0
+   ],
+   "titre": "La salle de réception : travelling",
+   "de": 417,
+   "a": 454
+  },
+  {
+   "t": 15.117,
+   "achat": 1,
+   "media": "ep/003/sortie/medias/chateau-5.jpg",
+   "type": "produit",
+   "mv": [
+    0.5,
+    0.55,
+    1.0,
+    0.5,
+    0.5,
+    1.12
+   ],
+   "prix_a": 15.117,
+   "titre": "La porte du château, compteur + 980 000 €",
+   "de": 454,
+   "a": 488,
+   "prix_a_f": 454
+  },
+  {
+   "t": 16.283,
+   "scene": "duel",
+   "haut": "ep/003/sortie/medias/ferrari-1.jpg",
+   "bas": "ep/003/sortie/medias/lfa-1.jpg",
+   "gris_a": 17.822,
+   "question": "Toi, laquelle ?",
+   "titre": "DUEL : Ferrari 812 GTS 1 000 000 € / Lexus LFA 1 059 000 €, « Toi, laquelle ? », la LFA se grise",
+   "de": 488,
+   "a": 541,
+   "gris_a_f": 535
+  },
+  {
+   "t": 18.042,
+   "achat": 2,
+   "media": "ep/003/sortie/medias/ferrari-3.jpg",
+   "type": "produit",
+   "mv": [
+    0.3,
+    0.6,
+    1.0,
+    0.65,
+    0.6,
+    1.0
+   ],
+   "titre": "La Ferrari de profil : travelling",
+   "de": 541,
+   "a": 602
+  },
+  {
+   "t": 20.071,
+   "achat": 2,
+   "media": "ep/003/sortie/medias/ferrari-4.jpg",
+   "type": "produit",
+   "mv": [
+    0.45,
+    0.5,
+    1.0,
+    0.55,
+    0.5,
+    1.08
+   ],
+   "prix_a": 20.071,
+   "titre": "Les sièges orange, compteur + 1 000 000 €",
+   "de": 602,
+   "a": 625,
+   "prix_a_f": 602
+  },
+  {
+   "t": 20.817,
+   "achat": 3,
+   "media": "ep/003/sortie/medias/yacht-1.jpg",
+   "type": "produit",
+   "mv": [
+    0.5,
+    0.5,
+    1.1,
+    0.5,
+    0.5,
+    1.0
+   ],
+   "abonnement": [
+    629,
+    677
+   ],
+   "titre": "Le yacht au coucher du soleil + « Abonne-toi »",
+   "de": 625,
+   "a": 669
+  },
+  {
+   "t": 22.286,
+   "achat": 3,
+   "media": "ep/003/sortie/medias/yacht-3.jpg",
+   "type": "produit",
+   "mv": [
+    0.3,
+    0.6,
+    1.0,
+    0.6,
+    0.6,
+    1.0
+   ],
+   "titre": "Le pont avant : travelling",
+   "de": 669,
+   "a": 717
+  },
+  {
+   "t": 23.905,
+   "achat": 3,
+   "media": "ep/003/sortie/medias/yacht-2.jpg",
+   "type": "produit",
+   "mv": [
+    0.6,
+    0.55,
+    1.0,
+    0.45,
+    0.55,
+    1.06
+   ],
+   "prix_a": 23.905,
+   "titre": "Le yacht à quai, compteur + 1 090 000 €",
+   "de": 717,
+   "a": 756,
+   "prix_a_f": 717
+  },
+  {
+   "t": 25.192,
+   "media": "ep/003/sortie/medias/grille-1.jpg",
+   "type": "rappel",
+   "flou": 30,
+   "texte": "?",
+   "mv": [
+    0.5,
+    0.5,
+    1.3,
+    0.5,
+    0.5,
+    1.15
+   ],
+   "titre": "« Celui qui m'a dit que jouer ne servait à rien » : grille floutée",
+   "de": 756,
+   "a": 826
+  },
+  {
+   "t": 27.532,
+   "achat": 4,
+   "media": "ep/003/sortie/medias/grille-1.jpg",
+   "type": "produit",
+   "mv": [
+    0.3,
+    0.5,
+    1.1,
+    0.45,
+    0.5,
+    1.0
+   ],
+   "titre": "RÉVÉLATION : la grille, 2,50 €",
+   "de": 826,
+   "a": 858
+  },
+  {
+   "t": 28.601,
+   "scene": "ticket",
+   "achat": 4,
+   "prix_a": 28.601,
+   "titre": "TICKET DE CAISSE ÉCLAIR : 5 lignes, la dernière à 2,50 €, total 4 170 002,50 € + REPÈRE « = 231 ans de Smic »",
+   "de": 858,
+   "a": 886,
+   "prix_a_f": 858
+  },
+  {
+   "t": 29.539,
+   "scene": "fin",
+   "media": "ep/003/sortie/medias/chateau-1.jpg",
+   "mv": [
+    0.45,
+    0.5,
+    1.08,
+    0.3,
+    0.5,
+    1.0
+   ],
+   "titre": "Fin sur le château (boucle avec l'ouverture) : « Il reste 137 millions. Je les file à qui ? »",
+   "de": 886,
+   "a": 977
+  }
+ ],
+ "sous_titres": [
+  {
+   "de": 0,
+   "a": 58,
+   "mots": [
+    {
+     "m": "Tu",
+     "de": 0
+    },
+    {
+     "m": "gagnes",
+     "de": 7
+    },
+    {
+     "m": "141",
+     "de": 19
+    },
+    {
+     "m": "millions.",
+     "de": 43
+    }
+   ]
+  },
+  {
+   "de": 59,
+   "a": 85,
+   "mots": [
+    {
+     "m": "Tu",
+     "de": 59
+    },
+    {
+     "m": "donnes",
+     "de": 61
+    },
+    {
+     "m": "combien",
+     "de": 67
+    },
+    {
+     "m": "à",
+     "de": 77
+    },
+    {
+     "m": "tes",
+     "de": 80
+    }
+   ]
+  },
+  {
+   "de": 85,
+   "a": 98,
+   "mots": [
+    {
+     "m": "amis ?",
+     "de": 85
+    }
+   ]
+  },
+  {
+   "de": 98,
+   "a": 143,
+   "mots": [
+    {
+     "m": "Moi :",
+     "de": 98
+    },
+    {
+     "m": "un",
+     "de": 111
+    },
+    {
+     "m": "million",
+     "de": 114
+    },
+    {
+     "m": "à",
+     "de": 126
+    },
+    {
+     "m": "quatre",
+     "de": 134
+    }
+   ]
+  },
+  {
+   "de": 143,
+   "a": 166,
+   "mots": [
+    {
+     "m": "d'entre",
+     "de": 143
+    },
+    {
+     "m": "eux.",
+     "de": 153
+    }
+   ]
+  },
+  {
+   "de": 167,
+   "a": 216,
+   "mots": [
+    {
+     "m": "Et",
+     "de": 167
+    },
+    {
+     "m": "2,50",
+     "de": 169
+    },
+    {
+     "m": "euros",
+     "de": 190
+    },
+    {
+     "m": "au",
+     "de": 190
+    },
+    {
+     "m": "cinquième.",
+     "de": 195
+    }
+   ]
+  },
+  {
+   "de": 217,
+   "a": 249,
+   "mots": [
+    {
+     "m": "Celui",
+     "de": 217
+    },
+    {
+     "m": "qui",
+     "de": 222
+    },
+    {
+     "m": "m'a",
+     "de": 226
+    },
+    {
+     "m": "hébergé",
+     "de": 231
+    },
+    {
+     "m": "six",
+     "de": 242
+    }
+   ]
+  },
+  {
+   "de": 249,
+   "a": 284,
+   "mots": [
+    {
+     "m": "mois :",
+     "de": 249
+    },
+    {
+     "m": "une",
+     "de": 261
+    },
+    {
+     "m": "île",
+     "de": 264
+    },
+    {
+     "m": "privée",
+     "de": 270
+    },
+    {
+     "m": "en",
+     "de": 279
+    }
+   ]
+  },
+  {
+   "de": 284,
+   "a": 301,
+   "mots": [
+    {
+     "m": "Irlande.",
+     "de": 284
+    }
+   ]
+  },
+  {
+   "de": 301,
+   "a": 341,
+   "mots": [
+    {
+     "m": "1,1",
+     "de": 301
+    },
+    {
+     "m": "million.",
+     "de": 326
+    }
+   ]
+  },
+  {
+   "de": 342,
+   "a": 371,
+   "mots": [
+    {
+     "m": "Celui",
+     "de": 342
+    },
+    {
+     "m": "qui",
+     "de": 348
+    },
+    {
+     "m": "se",
+     "de": 353
+    },
+    {
+     "m": "marie",
+     "de": 357
+    },
+    {
+     "m": "cet",
+     "de": 365
+    }
+   ]
+  },
+  {
+   "de": 371,
+   "a": 416,
+   "mots": [
+    {
+     "m": "été :",
+     "de": 371
+    },
+    {
+     "m": "un",
+     "de": 384
+    },
+    {
+     "m": "château",
+     "de": 389
+    },
+    {
+     "m": "fort,",
+     "de": 401
+    }
+   ]
+  },
+  {
+   "de": 417,
+   "a": 453,
+   "mots": [
+    {
+     "m": "rien",
+     "de": 417
+    },
+    {
+     "m": "que",
+     "de": 422
+    },
+    {
+     "m": "pour",
+     "de": 426
+    },
+    {
+     "m": "lui.",
+     "de": 431
+    }
+   ]
+  },
+  {
+   "de": 454,
+   "a": 488,
+   "mots": [
+    {
+     "m": "980",
+     "de": 454
+    },
+    {
+     "m": "000",
+     "de": 468
+    },
+    {
+     "m": "euros.",
+     "de": 481
+    }
+   ]
+  },
+  {
+   "de": 488,
+   "a": 514,
+   "mots": [
+    {
+     "m": "Celui",
+     "de": 488
+    },
+    {
+     "m": "qui",
+     "de": 494
+    },
+    {
+     "m": "m'a",
+     "de": 497
+    },
+    {
+     "m": "prêté",
+     "de": 503
+    },
+    {
+     "m": "sa",
+     "de": 509
+    }
+   ]
+  },
+  {
+   "de": 514,
+   "a": 601,
+   "mots": [
+    {
+     "m": "voiture :",
+     "de": 514
+    },
+    {
+     "m": "une",
+     "de": 535
+    },
+    {
+     "m": "Ferrari",
+     "de": 541
+    },
+    {
+     "m": "812",
+     "de": 554
+    },
+    {
+     "m": "GTS.",
+     "de": 576
+    }
+   ]
+  },
+  {
+   "de": 602,
+   "a": 624,
+   "mots": [
+    {
+     "m": "Un",
+     "de": 602
+    },
+    {
+     "m": "million.",
+     "de": 609
+    }
+   ]
+  },
+  {
+   "de": 625,
+   "a": 653,
+   "mots": [
+    {
+     "m": "Celui",
+     "de": 625
+    },
+    {
+     "m": "qui",
+     "de": 632
+    },
+    {
+     "m": "m'a",
+     "de": 635
+    },
+    {
+     "m": "appris",
+     "de": 640
+    },
+    {
+     "m": "à",
+     "de": 647
+    }
+   ]
+  },
+  {
+   "de": 653,
+   "a": 702,
+   "mots": [
+    {
+     "m": "naviguer :",
+     "de": 653
+    },
+    {
+     "m": "un",
+     "de": 669
+    },
+    {
+     "m": "yacht",
+     "de": 675
+    },
+    {
+     "m": "de",
+     "de": 681
+    },
+    {
+     "m": "25",
+     "de": 691
+    }
+   ]
+  },
+  {
+   "de": 702,
+   "a": 717,
+   "mots": [
+    {
+     "m": "mètres.",
+     "de": 702
+    }
+   ]
+  },
+  {
+   "de": 717,
+   "a": 755,
+   "mots": [
+    {
+     "m": "1,1",
+     "de": 717
+    },
+    {
+     "m": "million.",
+     "de": 742
+    }
+   ]
+  },
+  {
+   "de": 756,
+   "a": 788,
+   "mots": [
+    {
+     "m": "Et",
+     "de": 756
+    },
+    {
+     "m": "celui",
+     "de": 766
+    },
+    {
+     "m": "qui",
+     "de": 773
+    },
+    {
+     "m": "m'a",
+     "de": 776
+    },
+    {
+     "m": "dit",
+     "de": 782
+    }
+   ]
+  },
+  {
+   "de": 788,
+   "a": 821,
+   "mots": [
+    {
+     "m": "que",
+     "de": 788
+    },
+    {
+     "m": "jouer",
+     "de": 794
+    },
+    {
+     "m": "ne",
+     "de": 801
+    },
+    {
+     "m": "servait",
+     "de": 809
+    },
+    {
+     "m": "à",
+     "de": 817
+    }
+   ]
+  },
+  {
+   "de": 821,
+   "a": 857,
+   "mots": [
+    {
+     "m": "rien :",
+     "de": 821
+    },
+    {
+     "m": "une",
+     "de": 826
+    },
+    {
+     "m": "grille.",
+     "de": 838
+    }
+   ]
+  },
+  {
+   "de": 858,
+   "a": 886,
+   "mots": [
+    {
+     "m": "2,50",
+     "de": 858
+    },
+    {
+     "m": "euros.",
+     "de": 883
+    }
+   ]
+  },
+  {
+   "de": 886,
+   "a": 940,
+   "mots": [
+    {
+     "m": "Il",
+     "de": 886
+    },
+    {
+     "m": "reste",
+     "de": 892
+    },
+    {
+     "m": "137",
+     "de": 903
+    },
+    {
+     "m": "millions.",
+     "de": 926
+    }
+   ]
+  },
+  {
+   "de": 941,
+   "a": 971,
+   "mots": [
+    {
+     "m": "Je",
+     "de": 941
+    },
+    {
+     "m": "les",
+     "de": 945
+    },
+    {
+     "m": "file",
+     "de": 949
+    },
+    {
+     "m": "à",
+     "de": 953
+    },
+    {
+     "m": "qui ?",
+     "de": 959
+    }
+   ]
+  }
+ ]
+}
