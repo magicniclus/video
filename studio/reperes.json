@@ -6,5 +6,21 @@
   "source": "service-public.fr, fiche F2300, vérifiée le 1er décembre 2026",
   "adresse": "https://www.service-public.fr/particuliers/vosdroits/F2300",
   "lu_le": "2026-12-06"
+ },
+ "budget_moyen_mariage_france": {
+  "valeur": 19293,
+  "unite": "€",
+  "libelle": "Coût moyen d'un mariage en France en 2025 (hors bague et lune de miel)",
+  "source": "Mariages.net, Rapport sur le Secteur Nuptial 2026, 1 304 couples, actualisé le 11 mars 2026",
+  "adresse": "https://www.mariages.net/articles/organiser-mariage-france-faits-curiosites-rapport-secteur-nuptial--c11444",
+  "lu_le": "2026-12-06"
+ },
+ "eur_usd_bce": {
+  "valeur": 1.0801,
+  "unite": "USD pour 1 EUR",
+  "libelle": "Cours de référence BCE du 4 décembre 2026",
+  "source": "Banque centrale européenne",
+  "adresse": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+  "lu_le": "2026-12-06"
  }
 }

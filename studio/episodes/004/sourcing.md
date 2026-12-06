@@ -85,3 +85,15 @@ Aucun prix de privatisation publié, aucun tarif daté de juin 2027 lisible (mot
 
 ## Sites qui ont refusé l'accès (non contournés)
 Ocean Independence, Net-a-Porter, Harrods, 1stDibs, Bridebook (accès direct), Leading Hotels, Voyages Leclerc, office de tourisme de Porto-Vecchio, Expedia, moteur de réservation Synxis des deux hôtels (délai dépassé).
+
+## Choix retenus (6 décembre 2026, faits par Claude à la demande de Nicolas)
+
+| Ligne | Choix | Prix exact |
+|---|---|---|
+| Quatre yachts, une semaine | Option B : Mr T, Scorpion, Emerald, Broadwater ; location 960 000 € + APA 258 000 € + TVA 192 000 € | 1 410 000 € |
+| Don à la paroisse | Saint-Dominique, « la seule église gothique de Corse » ; montant du don choisi par Claude, à confirmer | 100 000 € |
+| La bague et la robe | De Beers DB Classic ovale 3,6 ct 214 000 € + robe Monique Lhuillier 7 995 USD ÷ 1,0801 (BCE, 4 déc. 2026) = 7 402,09 € ; duel : De Beers rond 3,17 ct 200 500 € | 221 402,09 € |
+| Banquet et chants corses | U Capu Biancu 40 × 395 € = 15 800 € + Cantu Nustrale 1 200 € + 400 € (déplacement non compris) | 17 400 € |
+| Hôtel 5 étoiles, 3 nuits | Casadelmar 34 × 3 × 660 € (prix « à partir de », plancher) | 67 320 € |
+
+Total : **1 816 122,09 €**. Reste : **140 083 322,91 €**. Repère : 94 fois le budget moyen d'un mariage (19 293 €).
