@@ -1,0 +1,138 @@
+{
+ "numero": 4,
+ "titre": "141 millions : j'emmène 40 invités en yacht de Monaco à la Corse pour mon mariage",
+ "personne": null,
+ "budget": 141899445,
+ "devise": "EUR",
+ "contexte": "Cadre fictif. Base réelle : EuroMillions du 10 novembre 2026, gain de 141 899 445 €. Prix et sources : sourcing.md (relevé du 6 décembre 2026).",
+ "compteur": {
+  "sens": "monte",
+  "libelle": "FACTURE DU MARIAGE",
+  "depart": 0
+ },
+ "affichage": {
+  "sources": false,
+  "mention_illustration": true,
+  "numero_panier": false,
+  "prix_immediat": true
+ },
+ "accroche_ecran": {
+  "texte": "141 M€",
+  "surtitre": "EUROMILLIONS · 10 NOVEMBRE 2026",
+  "detail": "141 899 445 €"
+ },
+ "fin_question": {
+  "sur": "Je les"
+ },
+ "repere_total": {
+  "cle": "budget_moyen_mariage_france",
+  "modele": "= {n} mariages moyens",
+  "source": "Mariage moyen en France : 19 293 € · Mariages.net, rapport 2026"
+ },
+ "duel": {
+  "achat": 2,
+  "autre": {
+   "nom": "De Beers DB Classic, diamant rond 3,17 ct G/VVS1, platine",
+   "court": "De Beers rond 3,17 ct",
+   "prix": 200500,
+   "mention": null,
+   "image": "bague2-70.jpg",
+   "source": "https://www.debeers.com/en-de/db-classic-round-brilliant-diamond-ring/R102127.html"
+  }
+ },
+ "achats": [
+  {
+   "nom": "4 yachts une semaine au départ de Monaco : Mr T, Scorpion, Emerald, Broadwater (Boatbookings), location 960 000 € + APA 258 000 € + TVA 192 000 €",
+   "court": "4 yachts, 1 semaine",
+   "detail": [
+    "Location, frais et TVA"
+   ],
+   "prix": 1410000,
+   "categorie": "bateau",
+   "mots_cles": [
+    "yachts"
+   ],
+   "images": [
+    "emerald-1.jpg",
+    "scorpion-1.jpg",
+    "mrt-1.jpg",
+    "broadwater-1.jpg"
+   ],
+   "source": "https://www.boatbookings.com/",
+   "sponsorise": false
+  },
+  {
+   "nom": "Don à la paroisse de Bonifacio (église Saint-Dominique)",
+   "court": "Don à la paroisse",
+   "prix": 100000,
+   "categorie": "don",
+   "mots_cles": [
+    "don"
+   ],
+   "images": [
+    "eglise-1.jpg",
+    "eglise-6.jpg"
+   ],
+   "source": "https://www.bonifacio-mairie.fr/portfolio-items/eglise-saint-dominique/",
+   "sponsorise": false
+  },
+  {
+   "nom": "De Beers DB Classic ovale 3,6 ct F/VVS1 (214 000 €) + robe Monique Lhuillier Floral Silk-Gazar Gown (7 995 USD = 7 402,09 € au cours BCE du 4 déc. 2026)",
+   "court": "La bague et la robe",
+   "detail": [
+    "Solitaire De Beers 3,6 ct : 214 000 €",
+    "Robe Monique Lhuillier : 7 402,09 €"
+   ],
+   "prix": 221402.09,
+   "categorie": "bijou",
+   "mots_cles": [
+    "diamant",
+    "robe"
+   ],
+   "images": [
+    "bague-70.jpg",
+    "bague-01.jpg",
+    "robe-1.jpg"
+   ],
+   "source": "https://www.debeers.com/en-de/db-classic-oval-shaped-diamond-ring/R102134.html",
+   "sponsorise": false
+  },
+  {
+   "nom": "Banquet U Capu Biancu, 40 × 395 € (Mariages.net) + chants polyphoniques Cantu Nustrale 1 600 €",
+   "court": "Banquet et chants corses",
+   "detail": [
+    "40 invités × 395 € + polyphonies 1 600 €"
+   ],
+   "prix": 17400,
+   "categorie": "repas",
+   "mots_cles": [
+    "banquet"
+   ],
+   "images": [
+    "banquet-11.jpg",
+    "banquet-6.jpg"
+   ],
+   "source": "https://www.mariages.net/restaurant-mariage/u-capu-biancu--e12491",
+   "sponsorise": false
+  },
+  {
+   "nom": "Casadelmar, Porto-Vecchio, 34 chambres × 3 nuits × 660 € (tarif « à partir de », Havas Voyages 2027)",
+   "court": "Hôtel 5 étoiles, 3 nuits",
+   "detail": [
+    "34 chambres × 3 nuits, à partir de 660 €"
+   ],
+   "prix": 67320,
+   "categorie": "hotel",
+   "mots_cles": [
+    "hôtel"
+   ],
+   "images": [
+    "hotel-1.jpg",
+    "hotel-2.jpg",
+    "hotel-4.jpg"
+   ],
+   "source": "https://www.casadelmar.fr/fr/hotel",
+   "sponsorise": false
+  }
+ ]
+}

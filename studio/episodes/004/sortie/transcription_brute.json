@@ -1,0 +1,1156 @@
+{
+ "mots_reconnus": [
+  {
+   "mot": "141",
+   "debut": 0.0,
+   "fin": 0.92
+  },
+  {
+   "mot": "millions",
+   "debut": 0.92,
+   "fin": 1.24
+  },
+  {
+   "mot": "sur",
+   "debut": 1.24,
+   "fin": 1.48
+  },
+  {
+   "mot": "mon",
+   "debut": 1.48,
+   "fin": 1.68
+  },
+  {
+   "mot": "compte.",
+   "debut": 1.68,
+   "fin": 2.037
+  },
+  {
+   "mot": "Je",
+   "debut": 2.211,
+   "fin": 2.231
+  },
+  {
+   "mot": "me",
+   "debut": 2.231,
+   "fin": 2.451
+  },
+  {
+   "mot": "marie",
+   "debut": 2.451,
+   "fin": 2.951
+  },
+  {
+   "mot": "et",
+   "debut": 2.951,
+   "fin": 3.171
+  },
+  {
+   "mot": "j",
+   "debut": 3.171,
+   "fin": 3.311
+  },
+  {
+   "mot": "'emmène",
+   "debut": 3.311,
+   "fin": 3.571
+  },
+  {
+   "mot": "40",
+   "debut": 3.571,
+   "fin": 3.991
+  },
+  {
+   "mot": "invités",
+   "debut": 3.991,
+   "fin": 4.291
+  },
+  {
+   "mot": "en",
+   "debut": 4.291,
+   "fin": 4.511
+  },
+  {
+   "mot": "yacht.",
+   "debut": 4.511,
+   "fin": 4.691
+  },
+  {
+   "mot": "Départ",
+   "debut": 5.0,
+   "fin": 5.28
+  },
+  {
+   "mot": "de",
+   "debut": 5.28,
+   "fin": 5.48
+  },
+  {
+   "mot": "Monaco.",
+   "debut": 5.48,
+   "fin": 5.878
+  },
+  {
+   "mot": "4",
+   "debut": 6.14,
+   "fin": 6.24
+  },
+  {
+   "mot": "yachts,",
+   "debut": 6.24,
+   "fin": 6.86
+  },
+  {
+   "mot": "une",
+   "debut": 6.88,
+   "fin": 7.1
+  },
+  {
+   "mot": "semaine,",
+   "debut": 7.1,
+   "fin": 7.48
+  },
+  {
+   "mot": "toute",
+   "debut": 7.84,
+   "fin": 7.94
+  },
+  {
+   "mot": "la",
+   "debut": 7.94,
+   "fin": 8.16
+  },
+  {
+   "mot": "famille",
+   "debut": 8.16,
+   "fin": 8.36
+  },
+  {
+   "mot": "à",
+   "debut": 8.36,
+   "fin": 8.54
+  },
+  {
+   "mot": "bord.",
+   "debut": 8.54,
+   "fin": 8.74
+  },
+  {
+   "mot": "1",
+   "debut": 8.965,
+   "fin": 9.085
+  },
+  {
+   "mot": ",4",
+   "debut": 9.085,
+   "fin": 9.685
+  },
+  {
+   "mot": "millions.",
+   "debut": 9.685,
+   "fin": 10.046
+  },
+  {
+   "mot": "Cap",
+   "debut": 10.274,
+   "fin": 10.334
+  },
+  {
+   "mot": "sur",
+   "debut": 10.334,
+   "fin": 10.534
+  },
+  {
+   "mot": "la",
+   "debut": 10.534,
+   "fin": 10.734
+  },
+  {
+   "mot": "Corse.",
+   "debut": 10.734,
+   "fin": 11.094
+  },
+  {
+   "mot": "Je",
+   "debut": 11.384,
+   "fin": 11.384
+  },
+  {
+   "mot": "dis",
+   "debut": 11.384,
+   "fin": 11.544
+  },
+  {
+   "mot": "oui",
+   "debut": 11.544,
+   "fin": 11.724
+  },
+  {
+   "mot": "à",
+   "debut": 11.724,
+   "fin": 11.924
+  },
+  {
+   "mot": "Bonifacio",
+   "debut": 11.924,
+   "fin": 12.544
+  },
+  {
+   "mot": "dans",
+   "debut": 12.544,
+   "fin": 12.824
+  },
+  {
+   "mot": "la",
+   "debut": 12.824,
+   "fin": 13.084
+  },
+  {
+   "mot": "seule",
+   "debut": 13.084,
+   "fin": 13.224
+  },
+  {
+   "mot": "église",
+   "debut": 13.224,
+   "fin": 13.524
+  },
+  {
+   "mot": "gothique",
+   "debut": 13.524,
+   "fin": 13.884
+  },
+  {
+   "mot": "de",
+   "debut": 13.884,
+   "fin": 14.044
+  },
+  {
+   "mot": "l",
+   "debut": 14.044,
+   "fin": 14.104
+  },
+  {
+   "mot": "'île.",
+   "debut": 14.104,
+   "fin": 14.372
+  },
+  {
+   "mot": "Mon",
+   "debut": 14.532,
+   "fin": 14.692
+  },
+  {
+   "mot": "don",
+   "debut": 14.692,
+   "fin": 14.812
+  },
+  {
+   "mot": "à",
+   "debut": 14.812,
+   "fin": 14.952
+  },
+  {
+   "mot": "la",
+   "debut": 14.952,
+   "fin": 15.132
+  },
+  {
+   "mot": "paroisse,",
+   "debut": 15.132,
+   "fin": 15.683
+  },
+  {
+   "mot": "100",
+   "debut": 15.823,
+   "fin": 16.003
+  },
+  {
+   "mot": "000",
+   "debut": 16.003,
+   "fin": 16.163
+  },
+  {
+   "mot": "euros.",
+   "debut": 16.163,
+   "fin": 16.409
+  },
+  {
+   "mot": "Pour",
+   "debut": 16.49,
+   "fin": 16.71
+  },
+  {
+   "mot": "elle,",
+   "debut": 16.71,
+   "fin": 17.01
+  },
+  {
+   "mot": "un",
+   "debut": 17.35,
+   "fin": 17.53
+  },
+  {
+   "mot": "diamant",
+   "debut": 17.53,
+   "fin": 17.81
+  },
+  {
+   "mot": "de",
+   "debut": 17.81,
+   "fin": 18.03
+  },
+  {
+   "mot": "birs",
+   "debut": 18.03,
+   "fin": 18.29
+  },
+  {
+   "mot": "et",
+   "debut": 18.29,
+   "fin": 18.49
+  },
+  {
+   "mot": "une",
+   "debut": 18.49,
+   "fin": 18.71
+  },
+  {
+   "mot": "robe",
+   "debut": 18.71,
+   "fin": 18.83
+  },
+  {
+   "mot": "monique",
+   "debut": 18.83,
+   "fin": 19.25
+  },
+  {
+   "mot": "l",
+   "debut": 19.25,
+   "fin": 19.37
+  },
+  {
+   "mot": "'huilier.",
+   "debut": 19.37,
+   "fin": 19.651
+  },
+  {
+   "mot": "221",
+   "debut": 20.038,
+   "fin": 20.518
+  },
+  {
+   "mot": "000",
+   "debut": 20.518,
+   "fin": 20.718
+  },
+  {
+   "mot": "euros.",
+   "debut": 20.718,
+   "fin": 20.981
+  },
+  {
+   "mot": "Le",
+   "debut": 21.104,
+   "fin": 21.304
+  },
+  {
+   "mot": "banquet,",
+   "debut": 21.304,
+   "fin": 21.664
+  },
+  {
+   "mot": "cuisine",
+   "debut": 22.027,
+   "fin": 22.187
+  },
+  {
+   "mot": "Corse,",
+   "debut": 22.187,
+   "fin": 22.847
+  },
+  {
+   "mot": "chant",
+   "debut": 22.907,
+   "fin": 23.127
+  },
+  {
+   "mot": "et",
+   "debut": 23.127,
+   "fin": 23.427
+  },
+  {
+   "mot": "danse",
+   "debut": 23.427,
+   "fin": 23.747
+  },
+  {
+   "mot": "face",
+   "debut": 23.747,
+   "fin": 24.007
+  },
+  {
+   "mot": "à",
+   "debut": 24.007,
+   "fin": 24.127
+  },
+  {
+   "mot": "la",
+   "debut": 24.127,
+   "fin": 24.247
+  },
+  {
+   "mot": "mer.",
+   "debut": 24.247,
+   "fin": 24.487
+  },
+  {
+   "mot": "17",
+   "debut": 24.803,
+   "fin": 25.143
+  },
+  {
+   "mot": "400",
+   "debut": 25.143,
+   "fin": 25.723
+  },
+  {
+   "mot": "euros.",
+   "debut": 25.723,
+   "fin": 26.063
+  },
+  {
+   "mot": "Et",
+   "debut": 26.063,
+   "fin": 26.313
+  },
+  {
+   "mot": "un",
+   "debut": 26.313,
+   "fin": 26.493
+  },
+  {
+   "mot": "hôtel",
+   "debut": 26.493,
+   "fin": 26.733
+  },
+  {
+   "mot": "5",
+   "debut": 26.733,
+   "fin": 26.973
+  },
+  {
+   "mot": "étoiles,",
+   "debut": 26.973,
+   "fin": 27.433
+  },
+  {
+   "mot": "rien",
+   "debut": 27.553,
+   "fin": 27.673
+  },
+  {
+   "mot": "que",
+   "debut": 27.673,
+   "fin": 27.933
+  },
+  {
+   "mot": "pour",
+   "debut": 27.933,
+   "fin": 28.073
+  },
+  {
+   "mot": "nous,",
+   "debut": 28.073,
+   "fin": 28.293
+  },
+  {
+   "mot": "3",
+   "debut": 28.553,
+   "fin": 28.673
+  },
+  {
+   "mot": "nuits.",
+   "debut": 28.673,
+   "fin": 29.028
+  },
+  {
+   "mot": "67",
+   "debut": 29.308,
+   "fin": 29.668
+  },
+  {
+   "mot": "000",
+   "debut": 29.668,
+   "fin": 29.908
+  },
+  {
+   "mot": "euros.",
+   "debut": 29.908,
+   "fin": 30.189
+  },
+  {
+   "mot": "Facture",
+   "debut": 30.441,
+   "fin": 30.681
+  },
+  {
+   "mot": "du",
+   "debut": 30.681,
+   "fin": 30.841
+  },
+  {
+   "mot": "mariage",
+   "debut": 30.841,
+   "fin": 31.361
+  },
+  {
+   "mot": "?",
+   "debut": 31.361,
+   "fin": 31.536
+  },
+  {
+   "mot": "1",
+   "debut": 31.536,
+   "fin": 31.716
+  },
+  {
+   "mot": ",8",
+   "debut": 31.716,
+   "fin": 32.276
+  },
+  {
+   "mot": "millions.",
+   "debut": 32.276,
+   "fin": 32.576
+  },
+  {
+   "mot": "Il",
+   "debut": 32.766,
+   "fin": 32.926
+  },
+  {
+   "mot": "reste",
+   "debut": 32.926,
+   "fin": 33.286
+  },
+  {
+   "mot": "140",
+   "debut": 33.286,
+   "fin": 33.866
+  },
+  {
+   "mot": "millions.",
+   "debut": 33.866,
+   "fin": 34.246
+  },
+  {
+   "mot": "Je",
+   "debut": 34.472,
+   "fin": 34.592
+  },
+  {
+   "mot": "les",
+   "debut": 34.592,
+   "fin": 34.752
+  },
+  {
+   "mot": "file",
+   "debut": 34.752,
+   "fin": 34.852
+  },
+  {
+   "mot": "à",
+   "debut": 34.852,
+   "fin": 35.092
+  },
+  {
+   "mot": "qui",
+   "debut": 35.092,
+   "fin": 35.172
+  },
+  {
+   "mot": "?",
+   "debut": 35.172,
+   "fin": 35.372
+  }
+ ],
+ "mots": [
+  {
+   "mot": "141",
+   "debut": 0.0,
+   "fin": 0.92
+  },
+  {
+   "mot": "millions",
+   "debut": 0.92,
+   "fin": 1.24
+  },
+  {
+   "mot": "sur",
+   "debut": 1.24,
+   "fin": 1.48
+  },
+  {
+   "mot": "mon",
+   "debut": 1.48,
+   "fin": 1.68
+  },
+  {
+   "mot": "compte.",
+   "debut": 1.68,
+   "fin": 2.037
+  },
+  {
+   "mot": "Je",
+   "debut": 2.211,
+   "fin": 2.231
+  },
+  {
+   "mot": "me",
+   "debut": 2.231,
+   "fin": 2.451
+  },
+  {
+   "mot": "marie",
+   "debut": 2.451,
+   "fin": 2.951
+  },
+  {
+   "mot": "et",
+   "debut": 2.951,
+   "fin": 3.171
+  },
+  {
+   "mot": "j",
+   "debut": 3.171,
+   "fin": 3.311
+  },
+  {
+   "mot": "'emmène",
+   "debut": 3.311,
+   "fin": 3.571
+  },
+  {
+   "mot": "40",
+   "debut": 3.571,
+   "fin": 3.991
+  },
+  {
+   "mot": "invités",
+   "debut": 3.991,
+   "fin": 4.291
+  },
+  {
+   "mot": "en",
+   "debut": 4.291,
+   "fin": 4.511
+  },
+  {
+   "mot": "yacht.",
+   "debut": 4.511,
+   "fin": 4.691
+  },
+  {
+   "mot": "Départ",
+   "debut": 5.0,
+   "fin": 5.28
+  },
+  {
+   "mot": "de",
+   "debut": 5.28,
+   "fin": 5.48
+  },
+  {
+   "mot": "Monaco.",
+   "debut": 5.48,
+   "fin": 5.878
+  },
+  {
+   "mot": "4",
+   "debut": 6.14,
+   "fin": 6.24
+  },
+  {
+   "mot": "yachts,",
+   "debut": 6.24,
+   "fin": 6.86
+  },
+  {
+   "mot": "une",
+   "debut": 6.88,
+   "fin": 7.1
+  },
+  {
+   "mot": "semaine,",
+   "debut": 7.1,
+   "fin": 7.48
+  },
+  {
+   "mot": "toute",
+   "debut": 7.84,
+   "fin": 7.94
+  },
+  {
+   "mot": "la",
+   "debut": 7.94,
+   "fin": 8.16
+  },
+  {
+   "mot": "famille",
+   "debut": 8.16,
+   "fin": 8.36
+  },
+  {
+   "mot": "à",
+   "debut": 8.36,
+   "fin": 8.54
+  },
+  {
+   "mot": "bord.",
+   "debut": 8.54,
+   "fin": 8.74
+  },
+  {
+   "mot": "1",
+   "debut": 8.965,
+   "fin": 9.085
+  },
+  {
+   "mot": ",4",
+   "debut": 9.085,
+   "fin": 9.685
+  },
+  {
+   "mot": "millions.",
+   "debut": 9.685,
+   "fin": 10.046
+  },
+  {
+   "mot": "Cap",
+   "debut": 10.274,
+   "fin": 10.334
+  },
+  {
+   "mot": "sur",
+   "debut": 10.334,
+   "fin": 10.534
+  },
+  {
+   "mot": "la",
+   "debut": 10.534,
+   "fin": 10.734
+  },
+  {
+   "mot": "Corse.",
+   "debut": 10.734,
+   "fin": 11.094
+  },
+  {
+   "mot": "Je",
+   "debut": 11.384,
+   "fin": 11.384
+  },
+  {
+   "mot": "dis",
+   "debut": 11.384,
+   "fin": 11.544
+  },
+  {
+   "mot": "oui",
+   "debut": 11.544,
+   "fin": 11.724
+  },
+  {
+   "mot": "à",
+   "debut": 11.724,
+   "fin": 11.924
+  },
+  {
+   "mot": "Bonifacio",
+   "debut": 11.924,
+   "fin": 12.544
+  },
+  {
+   "mot": "dans",
+   "debut": 12.544,
+   "fin": 12.824
+  },
+  {
+   "mot": "la",
+   "debut": 12.824,
+   "fin": 13.084
+  },
+  {
+   "mot": "seule",
+   "debut": 13.084,
+   "fin": 13.224
+  },
+  {
+   "mot": "église",
+   "debut": 13.224,
+   "fin": 13.524
+  },
+  {
+   "mot": "gothique",
+   "debut": 13.524,
+   "fin": 13.884
+  },
+  {
+   "mot": "de",
+   "debut": 13.884,
+   "fin": 14.044
+  },
+  {
+   "mot": "l",
+   "debut": 14.044,
+   "fin": 14.104
+  },
+  {
+   "mot": "'île.",
+   "debut": 14.104,
+   "fin": 14.372
+  },
+  {
+   "mot": "Mon",
+   "debut": 14.532,
+   "fin": 14.692
+  },
+  {
+   "mot": "don",
+   "debut": 14.692,
+   "fin": 14.812
+  },
+  {
+   "mot": "à",
+   "debut": 14.812,
+   "fin": 14.952
+  },
+  {
+   "mot": "la",
+   "debut": 14.952,
+   "fin": 15.132
+  },
+  {
+   "mot": "paroisse,",
+   "debut": 15.132,
+   "fin": 15.683
+  },
+  {
+   "mot": "100",
+   "debut": 15.823,
+   "fin": 16.003
+  },
+  {
+   "mot": "000",
+   "debut": 16.003,
+   "fin": 16.163
+  },
+  {
+   "mot": "euros.",
+   "debut": 16.163,
+   "fin": 16.409
+  },
+  {
+   "mot": "Pour",
+   "debut": 16.49,
+   "fin": 16.71
+  },
+  {
+   "mot": "elle,",
+   "debut": 16.71,
+   "fin": 17.01
+  },
+  {
+   "mot": "un",
+   "debut": 17.35,
+   "fin": 17.53
+  },
+  {
+   "mot": "diamant",
+   "debut": 17.53,
+   "fin": 17.81
+  },
+  {
+   "mot": "de",
+   "debut": 17.81,
+   "fin": 18.03
+  },
+  {
+   "mot": "birs",
+   "debut": 18.03,
+   "fin": 18.29
+  },
+  {
+   "mot": "et",
+   "debut": 18.29,
+   "fin": 18.49
+  },
+  {
+   "mot": "une",
+   "debut": 18.49,
+   "fin": 18.71
+  },
+  {
+   "mot": "robe",
+   "debut": 18.71,
+   "fin": 18.83
+  },
+  {
+   "mot": "monique",
+   "debut": 18.83,
+   "fin": 19.25
+  },
+  {
+   "mot": "l",
+   "debut": 19.25,
+   "fin": 19.37
+  },
+  {
+   "mot": "'huilier.",
+   "debut": 19.37,
+   "fin": 19.651
+  },
+  {
+   "mot": "221",
+   "debut": 20.038,
+   "fin": 20.518
+  },
+  {
+   "mot": "000",
+   "debut": 20.518,
+   "fin": 20.718
+  },
+  {
+   "mot": "euros.",
+   "debut": 20.718,
+   "fin": 20.981
+  },
+  {
+   "mot": "Le",
+   "debut": 21.104,
+   "fin": 21.304
+  },
+  {
+   "mot": "banquet,",
+   "debut": 21.304,
+   "fin": 21.664
+  },
+  {
+   "mot": "cuisine",
+   "debut": 22.027,
+   "fin": 22.187
+  },
+  {
+   "mot": "Corse,",
+   "debut": 22.187,
+   "fin": 22.847
+  },
+  {
+   "mot": "chant",
+   "debut": 22.907,
+   "fin": 23.127
+  },
+  {
+   "mot": "et",
+   "debut": 23.127,
+   "fin": 23.427
+  },
+  {
+   "mot": "danse",
+   "debut": 23.427,
+   "fin": 23.747
+  },
+  {
+   "mot": "face",
+   "debut": 23.747,
+   "fin": 24.007
+  },
+  {
+   "mot": "à",
+   "debut": 24.007,
+   "fin": 24.127
+  },
+  {
+   "mot": "la",
+   "debut": 24.127,
+   "fin": 24.247
+  },
+  {
+   "mot": "mer.",
+   "debut": 24.247,
+   "fin": 24.487
+  },
+  {
+   "mot": "17",
+   "debut": 24.803,
+   "fin": 25.143
+  },
+  {
+   "mot": "400",
+   "debut": 25.143,
+   "fin": 25.723
+  },
+  {
+   "mot": "euros.",
+   "debut": 25.723,
+   "fin": 26.063
+  },
+  {
+   "mot": "Et",
+   "debut": 26.063,
+   "fin": 26.313
+  },
+  {
+   "mot": "un",
+   "debut": 26.313,
+   "fin": 26.493
+  },
+  {
+   "mot": "hôtel",
+   "debut": 26.493,
+   "fin": 26.733
+  },
+  {
+   "mot": "5",
+   "debut": 26.733,
+   "fin": 26.973
+  },
+  {
+   "mot": "étoiles,",
+   "debut": 26.973,
+   "fin": 27.433
+  },
+  {
+   "mot": "rien",
+   "debut": 27.553,
+   "fin": 27.673
+  },
+  {
+   "mot": "que",
+   "debut": 27.673,
+   "fin": 27.933
+  },
+  {
+   "mot": "pour",
+   "debut": 27.933,
+   "fin": 28.073
+  },
+  {
+   "mot": "nous,",
+   "debut": 28.073,
+   "fin": 28.293
+  },
+  {
+   "mot": "3",
+   "debut": 28.553,
+   "fin": 28.673
+  },
+  {
+   "mot": "nuits.",
+   "debut": 28.673,
+   "fin": 29.028
+  },
+  {
+   "mot": "67",
+   "debut": 29.308,
+   "fin": 29.668
+  },
+  {
+   "mot": "000",
+   "debut": 29.668,
+   "fin": 29.908
+  },
+  {
+   "mot": "euros.",
+   "debut": 29.908,
+   "fin": 30.189
+  },
+  {
+   "mot": "Facture",
+   "debut": 30.441,
+   "fin": 30.681
+  },
+  {
+   "mot": "du",
+   "debut": 30.681,
+   "fin": 30.841
+  },
+  {
+   "mot": "mariage",
+   "debut": 30.841,
+   "fin": 31.361
+  },
+  {
+   "mot": "?",
+   "debut": 31.361,
+   "fin": 31.536
+  },
+  {
+   "mot": "1",
+   "debut": 31.536,
+   "fin": 31.716
+  },
+  {
+   "mot": ",8",
+   "debut": 31.716,
+   "fin": 32.276
+  },
+  {
+   "mot": "millions.",
+   "debut": 32.276,
+   "fin": 32.576
+  },
+  {
+   "mot": "Il",
+   "debut": 32.766,
+   "fin": 32.926
+  },
+  {
+   "mot": "reste",
+   "debut": 32.926,
+   "fin": 33.286
+  },
+  {
+   "mot": "140",
+   "debut": 33.286,
+   "fin": 33.866
+  },
+  {
+   "mot": "millions.",
+   "debut": 33.866,
+   "fin": 34.246
+  },
+  {
+   "mot": "Je",
+   "debut": 34.472,
+   "fin": 34.592
+  },
+  {
+   "mot": "les",
+   "debut": 34.592,
+   "fin": 34.752
+  },
+  {
+   "mot": "file",
+   "debut": 34.752,
+   "fin": 34.852
+  },
+  {
+   "mot": "à",
+   "debut": 34.852,
+   "fin": 35.092
+  },
+  {
+   "mot": "qui",
+   "debut": 35.092,
+   "fin": 35.172
+  },
+  {
+   "mot": "?",
+   "debut": 35.172,
+   "fin": 35.372
+  }
+ ]
+}

@@ -7,7 +7,7 @@ P = json.load(open(f"{ep}/panier.json")); M = json.load(open(f"{ep}/plan_montage
 TR = json.load(open(f"{ep}/sortie/transcription_brute.json")); T = TR["mots"]
 if not os.path.exists(f"{ep}/sortie/transcription_brute.json"): sys.exit("pas de transcription")
 brand = json.load(open(os.path.join(os.path.dirname(ep.rstrip("/")), "..", "brand.json")))
-achats = [dict(nom=a["nom"], prix=a["prix"], **({"court": a["court"]} if "court" in a else {})) for a in P["achats"]]
+achats = [dict(nom=a["nom"], prix=a["prix"], **{k: a[k] for k in ("court", "detail") if k in a}) for a in P["achats"]]
 if P.get("objet_mystere", {}).get("nom"): achats.append(dict(nom=P["objet_mystere"]["nom"], prix=P["objet_mystere"]["prix"]))
 NOMS = ["Appartement, Tour Odéon", "Chalet Courchevel 1850", "Yacht Princess 30M", "Cirrus Vision Jet G2+", "Ferrari 12Cilindri", "Richard Mille RM 65-01", "Grille EuroMillions"]
 for a, n in zip(achats, NOMS): a.setdefault("court", n)
