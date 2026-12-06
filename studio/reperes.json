@@ -1,0 +1,10 @@
+{
+ "smic_annuel_net": {
+  "valeur": 18023.34,
+  "unite": "€ par an",
+  "libelle": "Smic annuel net, temps plein (brut : 22 768,20 €)",
+  "source": "service-public.fr, fiche F2300, vérifiée le 1er décembre 2026",
+  "adresse": "https://www.service-public.fr/particuliers/vosdroits/F2300",
+  "lu_le": "2026-12-06"
+ }
+}
