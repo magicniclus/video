@@ -42,7 +42,7 @@ const Media = ({plan, f, n}) => {
     </AbsoluteFill>;
   }
   return <AbsoluteFill style={{overflow: 'hidden'}}>
-    <Img src={src} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: pos, transform: `scale(${z})`, transformOrigin: pos}} />
+    <Img src={src} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: pos, transform: `scale(${z})`, transformOrigin: pos, filter: plan.flou ? `blur(${plan.flou}px)` : 'none'}} />
   </AbsoluteFill>;
 };
 
@@ -287,7 +287,7 @@ const Plan = ({tl, plan, n}) => {
     <Voile />
     {plan.type === 'produit' && plan.achat !== undefined && <Etiquette tl={tl} plan={plan} f={f} />}
     {aff.mention_illustration && plan.type === 'ambiance' && <div style={{position: 'absolute', left: 48, top: 1462, fontFamily: 'Inter', fontWeight: 700, fontSize: 26, color: c.fond, background: '#ffffffcc', padding: '4px 14px', borderRadius: 8}}>Image d'illustration</div>}
-    {plan.texte && <div style={{position: 'absolute', left: 0, right: 0, top: 640, textAlign: 'center', fontFamily: 'Anton', fontSize: 120, color: c.texte, textShadow: '0 6px 24px #000'}}>{plan.texte}</div>}
+    {plan.texte && <div style={{position: 'absolute', left: 0, right: 0, top: plan.texte.length < 3 ? 560 : 640, textAlign: 'center', fontFamily: 'Anton', fontSize: plan.texte.length < 3 ? 420 : 120, lineHeight: 1, color: c.texte, textShadow: '0 6px 24px #000'}}>{plan.texte}</div>}
     {plan.badge && <Badge tl={tl} texte={plan.badge} f={plan.badge_a_f ? plan.de + f - plan.badge_a_f : f - 6} haut={plan.badge_haut || (plan.prix_a_f ? 584 : 484)} />}
     {aff.sources && plan.credit && <Petit style={{right: 48, top: 1466}}>Source : {plan.credit}</Petit>}
     {plan.repere && plan.de + f >= plan.repere_a_f && (() => { const r = spring({frame: plan.de + f - plan.repere_a_f, fps: 30, config: {damping: 11, stiffness: 170}}); return <div style={{position: 'absolute', left: 0, right: 0, top: 640, display: 'flex', flexDirection: 'column', alignItems: 'center', transform: `scale(${r})`}}>

@@ -4,32 +4,26 @@
   {
    "t": 0.0,
    "scene": "montant",
-   "media": "escalier-1.jpg",
-   "mv": [
-    0.5,
-    0.55,
-    1.0,
-    0.5,
-    0.45,
-    1.1
-   ],
-   "titre": "Accroche : l'escalier plein écran + « 141 M€ »"
+   "media": "clips/paris/tour-eiffel-ciel-bleu.mp4",
+   "titre": "Accroche : la tour Eiffel (vidéo) plein écran + « 141 M€ »"
   },
   {
    "t": {
     "sur": "morceau"
    },
-   "scene": "montant",
-   "media": "escalier-2.jpg",
+   "media": "escalier-1.jpg",
+   "type": "rappel",
+   "flou": 34,
+   "texte": "?",
    "mv": [
     0.5,
-    0.4,
-    1.0,
     0.5,
-    0.36,
-    1.12
+    1.15,
+    0.5,
+    0.5,
+    1.25
    ],
-   "titre": "La plaque « tour Eiffel 1889 », 141 M€ reste affiché"
+   "titre": "« Un morceau de la tour Eiffel » : l'escalier flouté + « ? »"
   },
   {
    "t": {
@@ -345,16 +339,8 @@
     "sur": "Il reste"
    },
    "scene": "fin",
-   "media": "escalier-1.jpg",
-   "mv": [
-    0.5,
-    0.5,
-    1.06,
-    0.5,
-    0.55,
-    1.0
-   ],
-   "titre": "Fin sur l'escalier (boucle avec l'ouverture) : « Il reste 135 millions. Je les file à qui ? »"
+   "media": "clips/paris/tour-eiffel-ciel-bleu.mp4",
+   "titre": "Fin sur la tour Eiffel (boucle avec l'ouverture) : « Il reste 135 millions. Je les file à qui ? »"
   }
  ],
  "fin": {
