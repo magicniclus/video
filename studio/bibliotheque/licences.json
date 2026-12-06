@@ -54,5 +54,55 @@
   "licence": "Pexels License (https://www.pexels.com/license/)",
   "recupere_le": "2026-12-06",
   "traitement": "extrait de 5 s ; non utilisé dans l'épisode 4 (ce n'est pas l'église de Bonifacio)"
+ },
+ "episodes/004/images/miniatures/mariee-dentelle.jpg": {
+  "source": "Pexels, photo n° 2122358",
+  "adresse": "https://www.pexels.com/photo/woman-standing-near-body-of-water-2122358/",
+  "auteur": "Kyle Roxas",
+  "licence": "Pexels License ; Pexels ne garantit pas l'autorisation du modèle",
+  "recupere_le": "2026-12-06"
+ },
+ "episodes/004/images/miniatures/mariee-rochers.jpg": {
+  "source": "Pexels, photo n° 334983",
+  "adresse": "https://www.pexels.com/photo/woman-standing-beside-stones-334983/",
+  "auteur": "Rene Terp",
+  "licence": "Pexels License ; Pexels ne garantit pas l'autorisation du modèle",
+  "recupere_le": "2026-12-06"
+ },
+ "episodes/004/images/miniatures/main-bague.jpg": {
+  "source": "Unsplash, photo rq5EfZLoG6c",
+  "adresse": "https://unsplash.com/photos/rq5EfZLoG6c",
+  "auteur": "Peter Muniz",
+  "licence": "Unsplash License ; ne couvre pas les personnes reconnaissables (main seule ici)",
+  "recupere_le": "2026-12-06"
+ },
+ "episodes/004/images/miniatures/main-epaule.jpg": {
+  "source": "Unsplash, photo UWd7Pt4TuXk",
+  "adresse": "https://unsplash.com/photos/UWd7Pt4TuXk",
+  "auteur": "Jakob Owens",
+  "licence": "Unsplash License",
+  "recupere_le": "2026-12-06",
+  "traitement": "non utilisée"
+ },
+ "episodes/004/images/eglise-1.jpg": {
+  "source": "Wikimedia Commons",
+  "adresse": "https://commons.wikimedia.org/wiki/File:Corsica_Bonifacio_eglise_St_Dominique.jpg",
+  "auteur": "Isiwal",
+  "licence": "CC BY-SA 3.0 (crédit obligatoire, mis dans la description)",
+  "recupere_le": "2026-12-06"
+ },
+ "episodes/004/images/eglise-3.jpg": {
+  "source": "Wikimedia Commons",
+  "adresse": "https://commons.wikimedia.org/wiki/File:Bonifacio,_san_domenico_02.jpg",
+  "auteur": "Sailko",
+  "licence": "CC BY 3.0 (crédit obligatoire, mis dans la description)",
+  "recupere_le": "2026-12-06"
+ },
+ "episodes/004/images/eglise-6.jpg": {
+  "source": "Wikimedia Commons",
+  "adresse": "https://commons.wikimedia.org/wiki/File:Église_Saint-Dominique_de_Bonifacio_(1).JPG",
+  "auteur": "Eveha",
+  "licence": "CC BY-SA 3.0 (crédit obligatoire, mis dans la description)",
+  "recupere_le": "2026-12-06"
  }
 }
