@@ -21,6 +21,14 @@
   "libelle": "Cours de référence BCE du 4 décembre 2026",
   "source": "Banque centrale européenne",
   "adresse": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
-  "lu_le": "2026-12-06"
+  "lu_le": "2026-12-07"
+ },
+ "prix_m2_appartements_anciens_paris": {
+  "valeur": 9580,
+  "unite": "€ par m²",
+  "libelle": "Prix au m² des appartements anciens à Paris, 3e trimestre 2026 (−1,3 % sur un an)",
+  "source": "Notaires du Grand Paris, conjoncture immobilière en Île-de-France au 3e trimestre 2026, publiée le 26/11/2026",
+  "adresse": "https://paris.notaires.fr/fr/presse/communication-immobiliere-mensuelle/conjoncture-immobiliere-en-ile-de-france-au-3e-trimestre-2026",
+  "lu_le": "2026-12-07"
  }
 }
