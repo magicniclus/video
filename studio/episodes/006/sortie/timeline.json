@@ -15,14 +15,14 @@
     "sqft": 7074,
     "agence": "Extell Marketing Group",
     "image": "ep/006/sortie/medias/tour-5.jpg",
-    "cadre": "62% 50%",
+    "cadre": "72% 50%",
     "source": "https://www.compass.com/homedetails/217-W-57th-St-Unit-110-Manhattan-NY-10019/19CO11_pid/",
     "prix_eur": 44347745.58,
     "m2": 657.1961049600001
    },
    {
     "nom": "5 East 63rd Street, maison entière",
-    "court": "Hôtel particulier, 5 East 63rd St",
+    "court": "Hôtel particulier, 7 étages",
     "mini": "La maison",
     "fort": "12 cheminées",
     "prix_usd": 52000000,
@@ -104,7 +104,7 @@
  },
  "fin_texte": [
   "Il reste",
-  "467 549,30 €.",
+  "467 549,30 €",
   "Je les file à qui ?"
  ],
  "compteur": {
@@ -136,7 +136,7 @@
   },
   {
    "t": 1.718,
-   "media": "clips/newyork/skyline.mp4",
+   "media": "clips/newyork/skyline-helico-heure-doree.mp4",
    "mv": [
     0.5,
     0.5,
@@ -228,7 +228,7 @@
   },
   {
    "t": 6.457,
-   "media": "clips/newyork/central-park.mp4",
+   "media": "clips/newyork/central-park-drone.mp4",
    "mv": [
     0.5,
     0.5,
@@ -360,7 +360,7 @@
   },
   {
    "t": 18.557,
-   "media": "clips/newyork/flatiron.mp4",
+   "media": "ep/006/sortie/medias/flatiron-rue.jpg",
    "mv": [
     0.5,
     0.5,
@@ -447,7 +447,7 @@
   },
   {
    "t": 26.484,
-   "media": "clips/newyork/flatiron.mp4",
+   "media": "ep/006/sortie/medias/flatiron-rue2.jpg",
    "mv": [
     0.5,
     0.5,
@@ -473,7 +473,7 @@
   {
    "t": 27.464,
    "scene": "fin",
-   "media": "clips/newyork/skyline.mp4",
+   "media": "clips/newyork/skyline-helico-heure-doree.mp4",
    "mv": [
     0.5,
     0.5,

@@ -108,7 +108,7 @@ aff = {**brand.get("affichage", {}), **P.get("affichage", {})}
 if aff: brand["affichage"] = aff
 accroche = P["accroche_ecran"] if "accroche_ecran" in P else dict(date="10 novembre 2026", jeu="EuroMillions", montant=P["budget"])
 reste_budget = round(P["budget"] - total, 2)  # ce qui reste du budget, quel que soit le sens du compteur
-fin_texte = P.get("fin_ecran") or ["Il reste", parle(reste_budget) + ".", "Je les file à qui ?"]
+fin_texte = P.get("fin_ecran") or ["Il reste", parle(reste_budget) + ("" if reste_budget < 1_000_000 else "."), "Je les file à qui ?"]
 entree = next((d["a"] for d in out_plans if d.get("scene") in ("accroche", "montant")), 170) if "compteur" in P else 170
 tr = None
 if "repere_total" in P:  # repère d'échelle sur le total : valeur officielle de reperes.json, arrondi vers le bas

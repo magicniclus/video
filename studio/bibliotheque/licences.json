@@ -104,5 +104,33 @@
   "auteur": "Eveha",
   "licence": "CC BY-SA 3.0 (crédit obligatoire, mis dans la description)",
   "recupere_le": "2026-12-06"
+ },
+ "clips/newyork/skyline-helico-heure-doree.mp4": {
+  "source": "Pexels",
+  "adresse": "https://www.pexels.com/video/new-york-sunset-golden-hour-helicopter-19901966/",
+  "auteur": "Aidar Gabdrakhman",
+  "licence": "Licence Pexels",
+  "recupere_le": "2026-12-07"
+ },
+ "clips/newyork/central-park-drone.mp4": {
+  "source": "Pixabay",
+  "adresse": "https://pixabay.com/videos/center-park-nyc-new-york-manhattan-272513/",
+  "auteur": "TungArt7",
+  "licence": "Pixabay Content License",
+  "recupere_le": "2026-12-07"
+ },
+ "episodes/006/images/flatiron-rue.jpg": {
+  "source": "Pexels",
+  "adresse": "https://www.pexels.com/photo/the-flatiron-building-in-new-york-4451514/",
+  "auteur": "Vlada Karpovich",
+  "licence": "Licence Pexels",
+  "recupere_le": "2026-12-07"
+ },
+ "episodes/006/images/flatiron-rue2.jpg": {
+  "source": "Pexels",
+  "adresse": "https://www.pexels.com/photo/flatiron-building-new-york-1461369/",
+  "auteur": "vladalex94",
+  "licence": "Licence Pexels",
+  "recupere_le": "2026-12-07"
  }
 }
