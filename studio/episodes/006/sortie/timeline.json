@@ -1,0 +1,1046 @@
+{
+ "fps": 30,
+ "comparatif": {
+  "taux_cle": "eur_usd_bce",
+  "taux_mention": "1 € = 1,0801 $ · cours BCE du 4 déc. 2026",
+  "budget_usd": 54005000,
+  "choix": 2,
+  "biens": [
+   {
+    "nom": "Central Park Tower, 217 West 57th Street, unité 110 (étage entier)",
+    "court": "Central Park Tower, 110e étage",
+    "mini": "La tour",
+    "fort": "face à Central Park",
+    "prix_usd": 47900000,
+    "sqft": 7074,
+    "agence": "Extell Marketing Group",
+    "image": "ep/006/sortie/medias/tour-5.jpg",
+    "cadre": "62% 50%",
+    "source": "https://www.compass.com/homedetails/217-W-57th-St-Unit-110-Manhattan-NY-10019/19CO11_pid/",
+    "prix_eur": 44347745.58,
+    "m2": 657.1961049600001
+   },
+   {
+    "nom": "5 East 63rd Street, maison entière",
+    "court": "Hôtel particulier, 5 East 63rd St",
+    "mini": "La maison",
+    "fort": "12 cheminées",
+    "prix_usd": 52000000,
+    "sqft": 16138,
+    "agence": "SERHANT.",
+    "image": "ep/006/sortie/medias/maison-hall.jpg",
+    "cadre": "50% 50%",
+    "source": "https://serhant.com/properties/5-e-63rd-street-new-york-city-ny-us-10065-rls20099562",
+    "prix_eur": 48143690.4,
+    "m2": 1499.26925952
+   },
+   {
+    "nom": "Flatiron Building, 175 Fifth Avenue, unité 20 (étage entier)",
+    "court": "Flatiron Building, étage entier",
+    "mini": "Le Flatiron",
+    "fort": "terrasse à la pointe",
+    "prix_usd": 53500000,
+    "sqft": 7377,
+    "agence": "Corcoran",
+    "image": "ep/006/sortie/medias/flatiron-1.jpg",
+    "cadre": "40% 50%",
+    "source": "https://www.compass.com/homedetails/175-5th-Ave-Unit-20-Manhattan-NY-10010/2IILCH_pid/",
+    "prix_eur": 49532450.7,
+    "m2": 685.3457260800001
+   }
+  ]
+ },
+ "duel": null,
+ "ticket_repere": null,
+ "largeur": 1080,
+ "hauteur": 1920,
+ "duree": 983,
+ "marque": {
+  "nom_chaine": "North of Studio",
+  "phrase_ouverture": "",
+  "phrase_fin": "Il reste {reste}. Je les file à qui ?",
+  "couleurs": {
+   "fond": "#0B0B0C",
+   "texte": "#FFFFFF",
+   "accent": "#D4AF37",
+   "depense": "#E5484D"
+  },
+  "police_titres": "Anton",
+  "police_texte": "Inter",
+  "logo": null,
+  "affichage": {
+   "sources": true,
+   "mention_illustration": true,
+   "numero_panier": false,
+   "prix_immediat": true
+  }
+ },
+ "numero": 6,
+ "budget": 50000000,
+ "achats": [
+  {
+   "nom": "Flatiron Building, 175 Fifth Avenue, unité 20 (étage entier)",
+   "court": "Flatiron Building, étage entier",
+   "prix": 49532450.7
+  }
+ ],
+ "nb": 1,
+ "etapes": [
+  {
+   "achat": 0,
+   "f": 772,
+   "avant": 50000000,
+   "apres": 467549.3,
+   "prix": 49532450.7
+  }
+ ],
+ "reste": 467549.3,
+ "reste_parle": "467 549,30 €",
+ "accroche": {
+  "texte": "50 M€",
+  "surtitre": "GAIN RÉEL · LOTO ALLEMAND · 15 AOÛT 2026",
+  "detail": "= 54 005 000 $",
+  "detail2": "1 € = 1,0801 $ · cours BCE du 4 déc. 2026"
+ },
+ "fin_texte": [
+  "Il reste",
+  "467 549,30 €.",
+  "Je les file à qui ?"
+ ],
+ "compteur": {
+  "sens": "descend",
+  "libelle": "RESTE",
+  "depart": 50000000,
+  "entree": 52
+ },
+ "provisoire": false,
+ "fin_question_f": 891,
+ "voix": "ep/006/sortie/voix.wav",
+ "plans": [
+  {
+   "t": 0.0,
+   "media": "ep/006/sortie/medias/tour-3.jpg",
+   "mv": [
+    0.45,
+    0.5,
+    1,
+    0.55,
+    0.5,
+    1.06
+   ],
+   "titre": "Accroche : vue du 110e étage au crépuscule + « 50 M€ » et le budget en dollars",
+   "scene": "montant",
+   "credit": "Extell Marketing Group",
+   "de": 0,
+   "a": 52
+  },
+  {
+   "t": 1.718,
+   "media": "clips/newyork/skyline.mp4",
+   "mv": [
+    0.5,
+    0.5,
+    1,
+    0.5,
+    0.5,
+    1.05
+   ],
+   "titre": "« Voilà ce que ça achète à New York » : Manhattan vue du ciel, montant affiché",
+   "scene": "montant",
+   "illustration": true,
+   "de": 52,
+   "a": 96
+  },
+  {
+   "t": 3.189,
+   "media": "ep/006/sortie/medias/tour-5.jpg",
+   "mv": [
+    0.62,
+    0.5,
+    1.05,
+    0.62,
+    0.5,
+    1
+   ],
+   "titre": "Flash des trois biens : 1",
+   "type": "rappel",
+   "bien": 0,
+   "texte": "1",
+   "credit": "Extell Marketing Group",
+   "de": 96,
+   "a": 113
+  },
+  {
+   "t": 3.759,
+   "media": "ep/006/sortie/medias/maison-hall.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1.05,
+    0.5,
+    0.5,
+    1
+   ],
+   "titre": "Flash : 2",
+   "type": "rappel",
+   "bien": 1,
+   "texte": "2",
+   "credit": "SERHANT.",
+   "de": 113,
+   "a": 130
+  },
+  {
+   "t": 4.329,
+   "media": "ep/006/sortie/medias/flatiron-1.jpg",
+   "mv": [
+    0.4,
+    0.5,
+    1.05,
+    0.4,
+    0.5,
+    1
+   ],
+   "titre": "Flash : 3",
+   "type": "rappel",
+   "bien": 2,
+   "texte": "3",
+   "credit": "Corcoran",
+   "de": 130,
+   "a": 147
+  },
+  {
+   "t": 4.911,
+   "media": "ep/006/sortie/medias/tour-2.jpg",
+   "mv": [
+    0.6,
+    0.5,
+    1,
+    0.75,
+    0.5,
+    1.06
+   ],
+   "titre": "1/3 : salon du 110e étage, étiquette (dollars, euros, surface)",
+   "type": "produit",
+   "bien": 0,
+   "credit": "Extell Marketing Group",
+   "de": 147,
+   "a": 194
+  },
+  {
+   "t": 6.457,
+   "media": "clips/newyork/central-park.mp4",
+   "mv": [
+    0.5,
+    0.5,
+    1,
+    0.5,
+    0.5,
+    1.05
+   ],
+   "titre": "« La plus haute tour résidentielle du monde » : Central Park vu d'en haut",
+   "type": "produit",
+   "bien": 0,
+   "illustration": true,
+   "de": 194,
+   "a": 257
+  },
+  {
+   "t": 8.557,
+   "media": "ep/006/sortie/medias/tour-5.jpg",
+   "mv": [
+    0.55,
+    0.5,
+    1.08,
+    0.7,
+    0.5,
+    1
+   ],
+   "titre": "« Face à Central Park » : la vue depuis l'appartement",
+   "type": "produit",
+   "bien": 0,
+   "credit": "Extell Marketing Group",
+   "de": 257,
+   "a": 306
+  },
+  {
+   "t": 10.209,
+   "media": "ep/006/sortie/medias/tour-1.jpg",
+   "mv": [
+    0.3,
+    0.5,
+    1,
+    0.45,
+    0.5,
+    1.05
+   ],
+   "titre": "Prix : 47 900 000 $",
+   "type": "produit",
+   "bien": 0,
+   "credit": "Extell Marketing Group",
+   "de": 306,
+   "a": 357
+  },
+  {
+   "t": 11.9,
+   "media": "ep/006/sortie/medias/maison-hall.jpg",
+   "mv": [
+    0.5,
+    0.6,
+    1,
+    0.5,
+    0.4,
+    1.06
+   ],
+   "titre": "2/3 : le hall de l'hôtel particulier ; aperçu flouté du 3e bien (relance)",
+   "type": "produit",
+   "bien": 1,
+   "credit": "SERHANT.",
+   "apercu": {
+    "media": "ep/006/sortie/medias/flatiron-1.jpg",
+    "de": 384,
+    "a": 467,
+    "texte": "Le 3e ?"
+   },
+   "de": 357,
+   "a": 441
+  },
+  {
+   "t": 14.701,
+   "media": "ep/006/sortie/medias/maison-cheminee.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1.08,
+    0.6,
+    0.5,
+    1
+   ],
+   "titre": "« 12 cheminées »",
+   "type": "produit",
+   "bien": 1,
+   "credit": "SERHANT.",
+   "de": 441,
+   "a": 475
+  },
+  {
+   "t": 15.838,
+   "media": "ep/006/sortie/medias/maison-galerie.jpg",
+   "mv": [
+    0.7,
+    0.5,
+    1,
+    0.6,
+    0.5,
+    1.05
+   ],
+   "titre": "Prix : 52 000 000 $",
+   "type": "produit",
+   "bien": 1,
+   "credit": "SERHANT.",
+   "de": 475,
+   "a": 512
+  },
+  {
+   "t": 17.061,
+   "media": "ep/006/sortie/medias/flatiron-1.jpg",
+   "mv": [
+    0.3,
+    0.5,
+    1,
+    0.45,
+    0.5,
+    1.06
+   ],
+   "titre": "3/3 : l'étage du Flatiron",
+   "type": "produit",
+   "bien": 2,
+   "credit": "Corcoran",
+   "de": 512,
+   "a": 557
+  },
+  {
+   "t": 18.557,
+   "media": "clips/newyork/flatiron.mp4",
+   "mv": [
+    0.5,
+    0.5,
+    1,
+    0.5,
+    0.5,
+    1.05
+   ],
+   "titre": "Le Flatiron vu de la rue",
+   "type": "produit",
+   "bien": 2,
+   "illustration": true,
+   "de": 557,
+   "a": 580
+  },
+  {
+   "t": 19.317,
+   "media": "ep/006/sortie/medias/flatiron-3.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1.06,
+    0.5,
+    0.5,
+    1
+   ],
+   "titre": "Intérieur",
+   "type": "produit",
+   "bien": 2,
+   "credit": "Corcoran",
+   "de": 580,
+   "a": 637
+  },
+  {
+   "t": 21.225,
+   "media": "ep/006/sortie/medias/flatiron-2.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1,
+    0.5,
+    0.5,
+    1.05
+   ],
+   "titre": "Prix : 53 500 000 $",
+   "type": "produit",
+   "bien": 2,
+   "credit": "Corcoran",
+   "de": 637,
+   "a": 695
+  },
+  {
+   "t": 23.154,
+   "scene": "trio",
+   "question": "Toi, lequel ?",
+   "gris_a": 24.812,
+   "plein_a": 25.562,
+   "titre": "« Toi, lequel ? » : les 3 biens côte à côte avec leur prix ; puis les deux écartés se grisent",
+   "de": 695,
+   "a": 769,
+   "gris_a_f": 744,
+   "plein_a_f": 767
+  },
+  {
+   "t": 25.648,
+   "media": "ep/006/sortie/medias/flatiron-1.jpg",
+   "mv": [
+    0.4,
+    0.5,
+    1.03,
+    0.5,
+    0.5,
+    1.08
+   ],
+   "titre": "Le Flatiron plein écran : le compteur descend une seule fois",
+   "type": "produit",
+   "bien": 2,
+   "achat": 0,
+   "credit": "Corcoran",
+   "prix_a": 25.748,
+   "de": 769,
+   "a": 795,
+   "prix_a_f": 772
+  },
+  {
+   "t": 26.484,
+   "media": "clips/newyork/flatiron.mp4",
+   "mv": [
+    0.5,
+    0.5,
+    1,
+    0.5,
+    0.5,
+    1.05
+   ],
+   "titre": "Repère : prix au m² comparé à Paris",
+   "type": "produit",
+   "bien": 2,
+   "achat": 0,
+   "illustration": true,
+   "repere": {
+    "texte": "7,5 × le m² à Paris",
+    "source": "Paris : 9 580 €/m² · Notaires du Grand Paris, 3e trim. 2026"
+   },
+   "repere_a": 26.584,
+   "de": 795,
+   "a": 824,
+   "repere_a_f": 798
+  },
+  {
+   "t": 27.464,
+   "scene": "fin",
+   "media": "clips/newyork/skyline.mp4",
+   "mv": [
+    0.5,
+    0.5,
+    1.05,
+    0.5,
+    0.5,
+    1
+   ],
+   "titre": "Fin : le reste exact et la question ; pastille « Abonne-toi » sur la dernière phrase",
+   "abonnement": [
+    916,
+    982
+   ],
+   "de": 824,
+   "a": 983
+  }
+ ],
+ "sous_titres": [
+  {
+   "de": 0,
+   "a": 51,
+   "mots": [
+    {
+     "m": "50",
+     "de": 0
+    },
+    {
+     "m": "millions",
+     "de": 14
+    },
+    {
+     "m": "sur",
+     "de": 23
+    },
+    {
+     "m": "mon",
+     "de": 29
+    },
+    {
+     "m": "compte.",
+     "de": 34
+    }
+   ]
+  },
+  {
+   "de": 52,
+   "a": 74,
+   "mots": [
+    {
+     "m": "Voilà",
+     "de": 52
+    },
+    {
+     "m": "ce",
+     "de": 56
+    },
+    {
+     "m": "que",
+     "de": 60
+    },
+    {
+     "m": "ça",
+     "de": 63
+    },
+    {
+     "m": "achète",
+     "de": 68
+    }
+   ]
+  },
+  {
+   "de": 74,
+   "a": 95,
+   "mots": [
+    {
+     "m": "à",
+     "de": 74
+    },
+    {
+     "m": "New",
+     "de": 79
+    },
+    {
+     "m": "York.",
+     "de": 83
+    }
+   ]
+  },
+  {
+   "de": 96,
+   "a": 135,
+   "mots": [
+    {
+     "m": "Trois",
+     "de": 96
+    },
+    {
+     "m": "biens,",
+     "de": 102
+    },
+    {
+     "m": "j'en",
+     "de": 117
+    },
+    {
+     "m": "prends",
+     "de": 124
+    },
+    {
+     "m": "un",
+     "de": 127
+    }
+   ]
+  },
+  {
+   "de": 135,
+   "a": 146,
+   "mots": [
+    {
+     "m": "seul.",
+     "de": 135
+    }
+   ]
+  },
+  {
+   "de": 147,
+   "a": 194,
+   "mots": [
+    {
+     "m": "Un :",
+     "de": 147
+    },
+    {
+     "m": "tout",
+     "de": 157
+    },
+    {
+     "m": "le",
+     "de": 163
+    },
+    {
+     "m": "110e",
+     "de": 170
+    },
+    {
+     "m": "étage",
+     "de": 185
+    }
+   ]
+  },
+  {
+   "de": 194,
+   "a": 226,
+   "mots": [
+    {
+     "m": "de",
+     "de": 194
+    },
+    {
+     "m": "la",
+     "de": 200
+    },
+    {
+     "m": "plus",
+     "de": 204
+    },
+    {
+     "m": "haute",
+     "de": 212
+    },
+    {
+     "m": "tour",
+     "de": 218
+    }
+   ]
+  },
+  {
+   "de": 226,
+   "a": 257,
+   "mots": [
+    {
+     "m": "résidentielle",
+     "de": 226
+    },
+    {
+     "m": "du",
+     "de": 243
+    },
+    {
+     "m": "monde,",
+     "de": 248
+    }
+   ]
+  },
+  {
+   "de": 257,
+   "a": 305,
+   "mots": [
+    {
+     "m": "face",
+     "de": 257
+    },
+    {
+     "m": "à",
+     "de": 267
+    },
+    {
+     "m": "Central",
+     "de": 273
+    },
+    {
+     "m": "Park.",
+     "de": 281
+    }
+   ]
+  },
+  {
+   "de": 306,
+   "a": 357,
+   "mots": [
+    {
+     "m": "47,9",
+     "de": 306
+    },
+    {
+     "m": "millions",
+     "de": 331
+    },
+    {
+     "m": "de",
+     "de": 340
+    },
+    {
+     "m": "dollars.",
+     "de": 345
+    }
+   ]
+  },
+  {
+   "de": 357,
+   "a": 410,
+   "mots": [
+    {
+     "m": "Deux :",
+     "de": 357
+    },
+    {
+     "m": "un",
+     "de": 373
+    },
+    {
+     "m": "hôtel",
+     "de": 378
+    },
+    {
+     "m": "particulier",
+     "de": 385
+    },
+    {
+     "m": "de",
+     "de": 401
+    }
+   ]
+  },
+  {
+   "de": 410,
+   "a": 474,
+   "mots": [
+    {
+     "m": "7",
+     "de": 410
+    },
+    {
+     "m": "étages,",
+     "de": 417
+    },
+    {
+     "m": "avec",
+     "de": 431
+    },
+    {
+     "m": "12",
+     "de": 441
+    },
+    {
+     "m": "cheminées.",
+     "de": 450
+    }
+   ]
+  },
+  {
+   "de": 475,
+   "a": 512,
+   "mots": [
+    {
+     "m": "52",
+     "de": 475
+    },
+    {
+     "m": "millions",
+     "de": 484
+    },
+    {
+     "m": "de",
+     "de": 495
+    },
+    {
+     "m": "dollars.",
+     "de": 500
+    }
+   ]
+  },
+  {
+   "de": 512,
+   "a": 563,
+   "mots": [
+    {
+     "m": "Trois :",
+     "de": 512
+    },
+    {
+     "m": "un",
+     "de": 528
+    },
+    {
+     "m": "étage",
+     "de": 533
+    },
+    {
+     "m": "entier",
+     "de": 545
+    },
+    {
+     "m": "du",
+     "de": 557
+    }
+   ]
+  },
+  {
+   "de": 563,
+   "a": 611,
+   "mots": [
+    {
+     "m": "Flatiron,",
+     "de": 563
+    },
+    {
+     "m": "avec",
+     "de": 580
+    },
+    {
+     "m": "la",
+     "de": 591
+    },
+    {
+     "m": "terrasse",
+     "de": 599
+    },
+    {
+     "m": "à",
+     "de": 608
+    }
+   ]
+  },
+  {
+   "de": 611,
+   "a": 636,
+   "mots": [
+    {
+     "m": "la",
+     "de": 611
+    },
+    {
+     "m": "pointe.",
+     "de": 616
+    }
+   ]
+  },
+  {
+   "de": 637,
+   "a": 694,
+   "mots": [
+    {
+     "m": "53,5",
+     "de": 637
+    },
+    {
+     "m": "millions",
+     "de": 669
+    },
+    {
+     "m": "de",
+     "de": 676
+    },
+    {
+     "m": "dollars.",
+     "de": 682
+    }
+   ]
+  },
+  {
+   "de": 695,
+   "a": 719,
+   "mots": [
+    {
+     "m": "Toi,",
+     "de": 695
+    },
+    {
+     "m": "lequel ?",
+     "de": 708
+    }
+   ]
+  },
+  {
+   "de": 719,
+   "a": 768,
+   "mots": [
+    {
+     "m": "Moi,",
+     "de": 719
+    },
+    {
+     "m": "je",
+     "de": 737
+    },
+    {
+     "m": "prends",
+     "de": 739
+    },
+    {
+     "m": "le",
+     "de": 743
+    },
+    {
+     "m": "Flatiron.",
+     "de": 749
+    }
+   ]
+  },
+  {
+   "de": 769,
+   "a": 810,
+   "mots": [
+    {
+     "m": "Un",
+     "de": 769
+    },
+    {
+     "m": "monument,",
+     "de": 778
+    },
+    {
+     "m": "pas",
+     "de": 795
+    },
+    {
+     "m": "un",
+     "de": 799
+    },
+    {
+     "m": "simple",
+     "de": 805
+    }
+   ]
+  },
+  {
+   "de": 810,
+   "a": 824,
+   "mots": [
+    {
+     "m": "appartement.",
+     "de": 810
+    }
+   ]
+  },
+  {
+   "de": 824,
+   "a": 890,
+   "mots": [
+    {
+     "m": "Il",
+     "de": 824
+    },
+    {
+     "m": "reste",
+     "de": 833
+    },
+    {
+     "m": "467",
+     "de": 842
+    },
+    {
+     "m": "000",
+     "de": 872
+    },
+    {
+     "m": "euros.",
+     "de": 875
+    }
+   ]
+  },
+  {
+   "de": 891,
+   "a": 916,
+   "mots": [
+    {
+     "m": "Je",
+     "de": 891
+    },
+    {
+     "m": "les",
+     "de": 892
+    },
+    {
+     "m": "file",
+     "de": 897
+    },
+    {
+     "m": "à",
+     "de": 902
+    },
+    {
+     "m": "qui ?",
+     "de": 906
+    }
+   ]
+  },
+  {
+   "de": 916,
+   "a": 943,
+   "mots": [
+    {
+     "m": "Pour",
+     "de": 916
+    },
+    {
+     "m": "plus",
+     "de": 920
+    },
+    {
+     "m": "de",
+     "de": 926
+    },
+    {
+     "m": "millions",
+     "de": 931
+    },
+    {
+     "m": "à",
+     "de": 937
+    }
+   ]
+  },
+  {
+   "de": 943,
+   "a": 977,
+   "mots": [
+    {
+     "m": "dépenser,",
+     "de": 943
+    },
+    {
+     "m": "abonne-toi.",
+     "de": 964
+    }
+   ]
+  }
+ ]
+}

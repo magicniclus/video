@@ -1,0 +1,73 @@
+{
+ "numero": 6,
+ "titre": "50 millions d'euros : les 3 biens les plus fous que ça achète à New York, j'en prends un seul",
+ "personne": null,
+ "budget": 50000000,
+ "devise": "EUR",
+ "contexte": "Cadre fictif. Base réelle : LOTTO 6aus49 (Allemagne), tirage du 15 août 2026, 50 000 000,00 €, un gagnant en Thuringe (lotto.de). Biens et sources : sourcing.md (lectures du 7 décembre 2026).",
+ "compteur": {
+  "sens": "descend",
+  "libelle": "RESTE",
+  "depart": 50000000
+ },
+ "affichage": {
+  "sources": true,
+  "mention_illustration": true,
+  "numero_panier": false,
+  "prix_immediat": true
+ },
+ "accroche_ecran": {
+  "texte": "50 M€",
+  "surtitre": "GAIN RÉEL · LOTO ALLEMAND · 15 AOÛT 2026",
+  "detail": "= 54 005 000 $",
+  "detail2": "1 € = 1,0801 $ · cours BCE du 4 déc. 2026"
+ },
+ "fin_question": {
+  "sur": "Je les"
+ },
+ "comparatif": {
+  "taux_cle": "eur_usd_bce",
+  "taux_mention": "1 € = 1,0801 $ · cours BCE du 4 déc. 2026",
+  "budget_usd": 54005000,
+  "choix": 2,
+  "biens": [
+   {
+    "nom": "Central Park Tower, 217 West 57th Street, unité 110 (étage entier)",
+    "court": "Central Park Tower, 110e étage",
+    "mini": "La tour",
+    "fort": "face à Central Park",
+    "prix_usd": 47900000,
+    "sqft": 7074,
+    "agence": "Extell Marketing Group",
+    "image": "tour-5.jpg",
+    "cadre": "72% 50%",
+    "source": "https://www.compass.com/homedetails/217-W-57th-St-Unit-110-Manhattan-NY-10019/19CO11_pid/"
+   },
+   {
+    "nom": "5 East 63rd Street, maison entière",
+    "court": "Hôtel particulier, 7 étages",
+    "mini": "La maison",
+    "fort": "12 cheminées",
+    "prix_usd": 52000000,
+    "sqft": 16138,
+    "agence": "SERHANT.",
+    "image": "maison-hall.jpg",
+    "cadre": "50% 50%",
+    "source": "https://serhant.com/properties/5-e-63rd-street-new-york-city-ny-us-10065-rls20099562"
+   },
+   {
+    "nom": "Flatiron Building, 175 Fifth Avenue, unité 20 (étage entier)",
+    "court": "Flatiron Building, étage entier",
+    "mini": "Le Flatiron",
+    "fort": "terrasse à la pointe",
+    "prix_usd": 53500000,
+    "sqft": 7377,
+    "agence": "Corcoran",
+    "image": "flatiron-1.jpg",
+    "cadre": "40% 50%",
+    "source": "https://www.compass.com/homedetails/175-5th-Ave-Unit-20-Manhattan-NY-10010/2IILCH_pid/"
+   }
+  ]
+ },
+ "achats": []
+}

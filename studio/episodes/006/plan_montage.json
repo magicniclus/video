@@ -1,0 +1,410 @@
+{
+ "note": "Format comparatif. Chaque plan est accroché à un mot de la voix.",
+ "fin": {
+  "sur": "abonne-toi",
+  "fin": true,
+  "dec": 0.35
+ },
+ "plans": [
+  {
+   "t": 0.0,
+   "media": "tour-3.jpg",
+   "mv": [
+    0.45,
+    0.5,
+    1,
+    0.55,
+    0.5,
+    1.06
+   ],
+   "titre": "Accroche : vue du 110e étage au crépuscule + « 50 M€ » et le budget en dollars",
+   "scene": "montant",
+   "credit": "Extell Marketing Group"
+  },
+  {
+   "t": {
+    "sur": "Voilà"
+   },
+   "media": "clips/newyork/skyline.mp4",
+   "mv": [
+    0.5,
+    0.5,
+    1,
+    0.5,
+    0.5,
+    1.05
+   ],
+   "titre": "« Voilà ce que ça achète à New York » : Manhattan vue du ciel, montant affiché",
+   "scene": "montant",
+   "illustration": true
+  },
+  {
+   "t": {
+    "sur": "Trois biens"
+   },
+   "media": "tour-5.jpg",
+   "mv": [
+    0.62,
+    0.5,
+    1.05,
+    0.62,
+    0.5,
+    1
+   ],
+   "titre": "Flash des trois biens : 1",
+   "type": "rappel",
+   "bien": 0,
+   "texte": "1",
+   "credit": "Extell Marketing Group"
+  },
+  {
+   "t": {
+    "sur": "Trois biens",
+    "dec": 0.57
+   },
+   "media": "maison-hall.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1.05,
+    0.5,
+    0.5,
+    1
+   ],
+   "titre": "Flash : 2",
+   "type": "rappel",
+   "bien": 1,
+   "texte": "2",
+   "credit": "SERHANT."
+  },
+  {
+   "t": {
+    "sur": "Trois biens",
+    "dec": 1.14
+   },
+   "media": "flatiron-1.jpg",
+   "mv": [
+    0.4,
+    0.5,
+    1.05,
+    0.4,
+    0.5,
+    1
+   ],
+   "titre": "Flash : 3",
+   "type": "rappel",
+   "bien": 2,
+   "texte": "3",
+   "credit": "Corcoran"
+  },
+  {
+   "t": {
+    "sur": "Un tout"
+   },
+   "media": "tour-2.jpg",
+   "mv": [
+    0.6,
+    0.5,
+    1,
+    0.75,
+    0.5,
+    1.06
+   ],
+   "titre": "1/3 : salon du 110e étage, étiquette (dollars, euros, surface)",
+   "type": "produit",
+   "bien": 0,
+   "credit": "Extell Marketing Group"
+  },
+  {
+   "t": {
+    "sur": "de la plus"
+   },
+   "media": "clips/newyork/central-park.mp4",
+   "mv": [
+    0.5,
+    0.5,
+    1,
+    0.5,
+    0.5,
+    1.05
+   ],
+   "titre": "« La plus haute tour résidentielle du monde » : Central Park vu d'en haut",
+   "type": "produit",
+   "bien": 0,
+   "illustration": true
+  },
+  {
+   "t": {
+    "sur": "face à"
+   },
+   "media": "tour-5.jpg",
+   "mv": [
+    0.55,
+    0.5,
+    1.08,
+    0.7,
+    0.5,
+    1
+   ],
+   "titre": "« Face à Central Park » : la vue depuis l'appartement",
+   "type": "produit",
+   "bien": 0,
+   "credit": "Extell Marketing Group"
+  },
+  {
+   "t": {
+    "sur": "47,9"
+   },
+   "media": "tour-1.jpg",
+   "mv": [
+    0.3,
+    0.5,
+    1,
+    0.45,
+    0.5,
+    1.05
+   ],
+   "titre": "Prix : 47 900 000 $",
+   "type": "produit",
+   "bien": 0,
+   "credit": "Extell Marketing Group"
+  },
+  {
+   "t": {
+    "sur": "Deux"
+   },
+   "media": "maison-hall.jpg",
+   "mv": [
+    0.5,
+    0.6,
+    1,
+    0.5,
+    0.4,
+    1.06
+   ],
+   "titre": "2/3 : le hall de l'hôtel particulier ; aperçu flouté du 3e bien (relance)",
+   "type": "produit",
+   "bien": 1,
+   "credit": "SERHANT.",
+   "apercu": {
+    "media": "flatiron-1.jpg",
+    "de": {
+     "sur": "hôtel",
+     "dec": 0.2
+    },
+    "a": {
+     "sur": "12 cheminées",
+     "fin": true,
+     "dec": 0.1
+    },
+    "texte": "Le 3e ?"
+   }
+  },
+  {
+   "t": {
+    "sur": "12 cheminées"
+   },
+   "media": "maison-cheminee.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1.08,
+    0.6,
+    0.5,
+    1
+   ],
+   "titre": "« 12 cheminées »",
+   "type": "produit",
+   "bien": 1,
+   "credit": "SERHANT."
+  },
+  {
+   "t": {
+    "sur": "52"
+   },
+   "media": "maison-galerie.jpg",
+   "mv": [
+    0.7,
+    0.5,
+    1,
+    0.6,
+    0.5,
+    1.05
+   ],
+   "titre": "Prix : 52 000 000 $",
+   "type": "produit",
+   "bien": 1,
+   "credit": "SERHANT."
+  },
+  {
+   "t": {
+    "sur": "Trois",
+    "occ": 2
+   },
+   "media": "flatiron-1.jpg",
+   "mv": [
+    0.3,
+    0.5,
+    1,
+    0.45,
+    0.5,
+    1.06
+   ],
+   "titre": "3/3 : l'étage du Flatiron",
+   "type": "produit",
+   "bien": 2,
+   "credit": "Corcoran"
+  },
+  {
+   "t": {
+    "sur": "du Flatiron"
+   },
+   "media": "clips/newyork/flatiron.mp4",
+   "mv": [
+    0.5,
+    0.5,
+    1,
+    0.5,
+    0.5,
+    1.05
+   ],
+   "titre": "Le Flatiron vu de la rue",
+   "type": "produit",
+   "bien": 2,
+   "illustration": true
+  },
+  {
+   "t": {
+    "sur": "avec la terrasse"
+   },
+   "media": "flatiron-3.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1.06,
+    0.5,
+    0.5,
+    1
+   ],
+   "titre": "Intérieur",
+   "type": "produit",
+   "bien": 2,
+   "credit": "Corcoran"
+  },
+  {
+   "t": {
+    "sur": "53,5"
+   },
+   "media": "flatiron-2.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1,
+    0.5,
+    0.5,
+    1.05
+   ],
+   "titre": "Prix : 53 500 000 $",
+   "type": "produit",
+   "bien": 2,
+   "credit": "Corcoran"
+  },
+  {
+   "t": {
+    "sur": "Toi"
+   },
+   "scene": "trio",
+   "question": "Toi, lequel ?",
+   "gris_a": {
+    "sur": "Flatiron",
+    "occ": 2,
+    "dec": -0.15
+   },
+   "plein_a": {
+    "sur": "Flatiron",
+    "occ": 2,
+    "fin": true,
+    "dec": 0.1
+   },
+   "titre": "« Toi, lequel ? » : les 3 biens côte à côte avec leur prix ; puis les deux écartés se grisent"
+  },
+  {
+   "t": {
+    "sur": "Un monument"
+   },
+   "media": "flatiron-1.jpg",
+   "mv": [
+    0.4,
+    0.5,
+    1.03,
+    0.5,
+    0.5,
+    1.08
+   ],
+   "titre": "Le Flatiron plein écran : le compteur descend une seule fois",
+   "type": "produit",
+   "bien": 2,
+   "achat": 0,
+   "credit": "Corcoran",
+   "prix_a": {
+    "sur": "Un monument",
+    "dec": 0.1
+   }
+  },
+  {
+   "t": {
+    "sur": "pas un simple"
+   },
+   "media": "clips/newyork/flatiron.mp4",
+   "mv": [
+    0.5,
+    0.5,
+    1,
+    0.5,
+    0.5,
+    1.05
+   ],
+   "titre": "Repère : prix au m² comparé à Paris",
+   "type": "produit",
+   "bien": 2,
+   "achat": 0,
+   "illustration": true,
+   "repere": {
+    "cle": "prix_m2_appartements_anciens_paris",
+    "modele": "{n} × le m² à Paris",
+    "au_m2": true,
+    "source": "Paris : 9 580 €/m² · Notaires du Grand Paris, 3e trim. 2026"
+   },
+   "repere_a": {
+    "sur": "pas un simple",
+    "dec": 0.1
+   }
+  },
+  {
+   "t": {
+    "sur": "Il reste"
+   },
+   "scene": "fin",
+   "media": "clips/newyork/skyline.mp4",
+   "mv": [
+    0.5,
+    0.5,
+    1.05,
+    0.5,
+    0.5,
+    1
+   ],
+   "titre": "Fin : le reste exact et la question ; pastille « Abonne-toi » sur la dernière phrase",
+   "abonnement": [
+    {
+     "sur": "Pour plus"
+    },
+    {
+     "sur": "abonne-toi",
+     "fin": true,
+     "dec": 0.3
+    }
+   ]
+  }
+ ]
+}

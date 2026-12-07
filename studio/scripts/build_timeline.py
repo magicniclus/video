@@ -8,6 +8,15 @@ TR = json.load(open(f"{ep}/sortie/transcription_brute.json")); T = TR["mots"]
 if not os.path.exists(f"{ep}/sortie/transcription_brute.json"): sys.exit("pas de transcription")
 brand = json.load(open(os.path.join(os.path.dirname(ep.rstrip("/")), "..", "brand.json")))
 achats = [dict(nom=a["nom"], prix=a["prix"], **{k: a[k] for k in ("court", "detail") if k in a}) for a in P["achats"]]
+CMP = P.get("comparatif")
+if CMP:  # format comparatif : prix en dollars convertis par script au cours BCE, un seul achat (le bien choisi)
+    TX = json.load(open(os.path.join(os.path.dirname(ep), "..", "reperes.json")))[CMP["taux_cle"]]["valeur"]
+    for b in CMP["biens"]:
+        b["prix_eur"] = round(b["prix_usd"] / TX, 2); b["m2"] = b["sqft"] * 0.09290304
+        b["image"] = f"ep/{os.path.basename(ep)}/sortie/medias/{b['image']}"
+    ch = CMP["biens"][CMP["choix"]]
+    achats = [dict(nom=ch["nom"], court=ch["court"], prix=ch["prix_eur"])]
+    assert abs(P["budget"] * TX - CMP["budget_usd"]) < 0.005 and all(b["prix_usd"] <= CMP["budget_usd"] for b in CMP["biens"]), "budget en dollars incohérent"
 if P.get("objet_mystere", {}).get("nom"): achats.append(dict(nom=P["objet_mystere"]["nom"], prix=P["objet_mystere"]["prix"]))
 NOMS = ["Appartement, Tour Odéon", "Chalet Courchevel 1850", "Yacht Princess 30M", "Cirrus Vision Jet G2+", "Ferrari 12Cilindri", "Richard Mille RM 65-01", "Grille EuroMillions"]
 for a, n in zip(achats, NOMS): a.setdefault("court", n)
@@ -72,7 +81,10 @@ for i, pl in enumerate(plans):
     if "apercu" in d: d["apercu"] = dict(d["apercu"], de=fr(d["apercu"]["de"]), a=fr(d["apercu"]["a"]), media=f"ep/{os.path.basename(ep)}/sortie/medias/{d['apercu']['media']}")
     if "repere" in d:  # repère d'échelle : valeur officielle de reperes.json, calcul arrondi vers le bas
         R = json.load(open(os.path.join(os.path.dirname(ep), "..", "reperes.json")))[d["repere"]["cle"]]
-        d["repere"] = dict(texte=d["repere"]["modele"].format(n=int(achats[d["achat"]]["prix"] // R["valeur"])), source=d["repere"]["source"])
+        if d["repere"].get("au_m2"):  # prix au m² du bien choisi rapporté au repère, une décimale
+            n = f"{achats[d['achat']]['prix'] / CMP['biens'][CMP['choix']]['m2'] / R['valeur']:.1f}".replace(".", ",")
+        else: n = int(achats[d["achat"]]["prix"] // R["valeur"])
+        d["repere"] = dict(texte=d["repere"]["modele"].format(n=n), source=d["repere"]["source"])
     if "abonnement" in d: d["abonnement"] = [fr(x) for x in d["abonnement"]]
     m = d.get("media")
     if m and not m.startswith("clips/"): d["media"] = f"ep/{os.path.basename(ep)}/sortie/medias/{m}"
@@ -88,6 +100,9 @@ for j, w in enumerate(fus):
 st = [dict(de=fr(g[0]["debut"]), a=fr(g[-1]["fin"]) + 4, mots=[dict(m=w["mot"], de=fr(w["debut"])) for w in g]) for g in groupes]
 for a, b in zip(st, st[1:]): a["a"] = min(max(a["a"], b["de"] - 1), b["de"])
 def parle(v):
+    if v < 1_000_000:
+        e = int(v); c = round((v - e) * 100)
+        return f"{e:,}".replace(",", "\u00a0") + (f",{c:02d}" if c else "") + "\u00a0€"
     return f"{int(v // 1_000_000)}\u00a0millions"
 aff = {**brand.get("affichage", {}), **P.get("affichage", {})}
 if aff: brand["affichage"] = aff
@@ -99,7 +114,7 @@ tr = None
 if "repere_total" in P:  # repère d'échelle sur le total : valeur officielle de reperes.json, arrondi vers le bas
     R = json.load(open(os.path.join(os.path.dirname(ep), "..", "reperes.json")))[P["repere_total"]["cle"]]
     tr = dict(texte=P["repere_total"]["modele"].format(n=int(total // R["valeur"])), source=P["repere_total"]["source"])
-tl = dict(fps=FPS, duel=P.get("duel"), ticket_repere=tr, largeur=1080, hauteur=1920, duree=fr(fin), marque=brand, numero=P["numero"], budget=P["budget"], achats=achats, nb=len(achats),
+tl = dict(fps=FPS, comparatif=CMP, duel=P.get("duel"), ticket_repere=tr, largeur=1080, hauteur=1920, duree=fr(fin), marque=brand, numero=P["numero"], budget=P["budget"], achats=achats, nb=len(achats),
           etapes=etapes, reste=reste_budget, reste_parle=parle(reste_budget), accroche=accroche, fin_texte=fin_texte, compteur=dict(CP, entree=entree), provisoire=bool(TR.get("provisoire")),
           **({"fin_question_f": fr(instant(P["fin_question"]))} if "fin_question" in P else {}), voix=f"ep/{os.path.basename(ep)}/sortie/voix.wav", plans=out_plans, sous_titres=st)
 json.dump(tl, open(f"{ep}/sortie/timeline.json", "w"), ensure_ascii=False, indent=1)

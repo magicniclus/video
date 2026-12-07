@@ -1,0 +1,1076 @@
+{
+ "mots_reconnus": [
+  {
+   "mot": "50",
+   "debut": 0.0,
+   "fin": 0.46
+  },
+  {
+   "mot": "millions",
+   "debut": 0.46,
+   "fin": 0.76
+  },
+  {
+   "mot": "sur",
+   "debut": 0.76,
+   "fin": 0.98
+  },
+  {
+   "mot": "mon",
+   "debut": 0.98,
+   "fin": 1.14
+  },
+  {
+   "mot": "compte.",
+   "debut": 1.14,
+   "fin": 1.475
+  },
+  {
+   "mot": "Voilà",
+   "debut": 1.718,
+   "fin": 1.858
+  },
+  {
+   "mot": "ce",
+   "debut": 1.858,
+   "fin": 1.998
+  },
+  {
+   "mot": "que",
+   "debut": 1.998,
+   "fin": 2.098
+  },
+  {
+   "mot": "ça",
+   "debut": 2.098,
+   "fin": 2.258
+  },
+  {
+   "mot": "achète",
+   "debut": 2.258,
+   "fin": 2.478
+  },
+  {
+   "mot": "à",
+   "debut": 2.478,
+   "fin": 2.618
+  },
+  {
+   "mot": "New",
+   "debut": 2.618,
+   "fin": 2.758
+  },
+  {
+   "mot": "York.",
+   "debut": 2.758,
+   "fin": 3.039
+  },
+  {
+   "mot": "Trois",
+   "debut": 3.189,
+   "fin": 3.389
+  },
+  {
+   "mot": "biens,",
+   "debut": 3.389,
+   "fin": 3.749
+  },
+  {
+   "mot": "j",
+   "debut": 3.909,
+   "fin": 3.989
+  },
+  {
+   "mot": "'en",
+   "debut": 3.989,
+   "fin": 4.129
+  },
+  {
+   "mot": "prends",
+   "debut": 4.129,
+   "fin": 4.229
+  },
+  {
+   "mot": "un",
+   "debut": 4.229,
+   "fin": 4.489
+  },
+  {
+   "mot": "seul.",
+   "debut": 4.489,
+   "fin": 4.749
+  },
+  {
+   "mot": "1.",
+   "debut": 4.911,
+   "fin": 5.145
+  },
+  {
+   "mot": "Tout",
+   "debut": 5.237,
+   "fin": 5.437
+  },
+  {
+   "mot": "le",
+   "debut": 5.437,
+   "fin": 5.677
+  },
+  {
+   "mot": "110e",
+   "debut": 5.677,
+   "fin": 6.157
+  },
+  {
+   "mot": "étage",
+   "debut": 6.157,
+   "fin": 6.457
+  },
+  {
+   "mot": "de",
+   "debut": 6.457,
+   "fin": 6.657
+  },
+  {
+   "mot": "la",
+   "debut": 6.657,
+   "fin": 6.797
+  },
+  {
+   "mot": "plus",
+   "debut": 6.797,
+   "fin": 7.057
+  },
+  {
+   "mot": "haute",
+   "debut": 7.057,
+   "fin": 7.277
+  },
+  {
+   "mot": "tour",
+   "debut": 7.277,
+   "fin": 7.517
+  },
+  {
+   "mot": "résidentielle",
+   "debut": 7.517,
+   "fin": 8.097
+  },
+  {
+   "mot": "du",
+   "debut": 8.097,
+   "fin": 8.277
+  },
+  {
+   "mot": "monde",
+   "debut": 8.277,
+   "fin": 8.557
+  },
+  {
+   "mot": "face",
+   "debut": 8.557,
+   "fin": 8.897
+  },
+  {
+   "mot": "à",
+   "debut": 8.897,
+   "fin": 9.097
+  },
+  {
+   "mot": "Central",
+   "debut": 9.097,
+   "fin": 9.357
+  },
+  {
+   "mot": "Park.",
+   "debut": 9.357,
+   "fin": 9.737
+  },
+  {
+   "mot": "47",
+   "debut": 10.209,
+   "fin": 10.329
+  },
+  {
+   "mot": ",9",
+   "debut": 10.329,
+   "fin": 11.049
+  },
+  {
+   "mot": "millions",
+   "debut": 11.049,
+   "fin": 11.329
+  },
+  {
+   "mot": "de",
+   "debut": 11.329,
+   "fin": 11.489
+  },
+  {
+   "mot": "dollars.",
+   "debut": 11.489,
+   "fin": 11.809
+  },
+  {
+   "mot": "2.",
+   "debut": 11.9,
+   "fin": 12.28
+  },
+  {
+   "mot": "Un",
+   "debut": 12.441,
+   "fin": 12.601
+  },
+  {
+   "mot": "hôtel",
+   "debut": 12.601,
+   "fin": 12.841
+  },
+  {
+   "mot": "particulier",
+   "debut": 12.841,
+   "fin": 13.381
+  },
+  {
+   "mot": "de",
+   "debut": 13.381,
+   "fin": 13.681
+  },
+  {
+   "mot": "7",
+   "debut": 13.681,
+   "fin": 13.901
+  },
+  {
+   "mot": "étages",
+   "debut": 13.901,
+   "fin": 14.361
+  },
+  {
+   "mot": "avec",
+   "debut": 14.361,
+   "fin": 14.701
+  },
+  {
+   "mot": "12",
+   "debut": 14.701,
+   "fin": 15.001
+  },
+  {
+   "mot": "cheminées.",
+   "debut": 15.001,
+   "fin": 15.478
+  },
+  {
+   "mot": "52",
+   "debut": 15.838,
+   "fin": 16.138
+  },
+  {
+   "mot": "millions",
+   "debut": 16.138,
+   "fin": 16.498
+  },
+  {
+   "mot": "de",
+   "debut": 16.498,
+   "fin": 16.658
+  },
+  {
+   "mot": "dollars.",
+   "debut": 16.658,
+   "fin": 16.938
+  },
+  {
+   "mot": "3.",
+   "debut": 17.061,
+   "fin": 17.421
+  },
+  {
+   "mot": "Un",
+   "debut": 17.597,
+   "fin": 17.777
+  },
+  {
+   "mot": "étage",
+   "debut": 17.777,
+   "fin": 18.157
+  },
+  {
+   "mot": "entier",
+   "debut": 18.157,
+   "fin": 18.557
+  },
+  {
+   "mot": "du",
+   "debut": 18.557,
+   "fin": 18.757
+  },
+  {
+   "mot": "Flatiron",
+   "debut": 18.757,
+   "fin": 19.317
+  },
+  {
+   "mot": "avec",
+   "debut": 19.317,
+   "fin": 19.697
+  },
+  {
+   "mot": "la",
+   "debut": 19.697,
+   "fin": 19.977
+  },
+  {
+   "mot": "terrasse",
+   "debut": 19.977,
+   "fin": 20.257
+  },
+  {
+   "mot": "à",
+   "debut": 20.257,
+   "fin": 20.357
+  },
+  {
+   "mot": "la",
+   "debut": 20.357,
+   "fin": 20.517
+  },
+  {
+   "mot": "pointe.",
+   "debut": 20.517,
+   "fin": 20.865
+  },
+  {
+   "mot": "53",
+   "debut": 21.225,
+   "fin": 21.565
+  },
+  {
+   "mot": ",5",
+   "debut": 21.565,
+   "fin": 22.285
+  },
+  {
+   "mot": "millions",
+   "debut": 22.285,
+   "fin": 22.545
+  },
+  {
+   "mot": "de",
+   "debut": 22.545,
+   "fin": 22.725
+  },
+  {
+   "mot": "dollars.",
+   "debut": 22.725,
+   "fin": 23.005
+  },
+  {
+   "mot": "Toi,",
+   "debut": 23.154,
+   "fin": 23.474
+  },
+  {
+   "mot": "lequel",
+   "debut": 23.594,
+   "fin": 23.794
+  },
+  {
+   "mot": "?",
+   "debut": 23.794,
+   "fin": 23.962
+  },
+  {
+   "mot": "Moi,",
+   "debut": 23.962,
+   "fin": 24.322
+  },
+  {
+   "mot": "je",
+   "debut": 24.582,
+   "fin": 24.642
+  },
+  {
+   "mot": "prends",
+   "debut": 24.642,
+   "fin": 24.782
+  },
+  {
+   "mot": "le",
+   "debut": 24.782,
+   "fin": 24.962
+  },
+  {
+   "mot": "Flatiron.",
+   "debut": 24.962,
+   "fin": 25.462
+  },
+  {
+   "mot": "Un",
+   "debut": 25.648,
+   "fin": 25.928
+  },
+  {
+   "mot": "monument,",
+   "debut": 25.928,
+   "fin": 26.328
+  },
+  {
+   "mot": "pas",
+   "debut": 26.484,
+   "fin": 26.644
+  },
+  {
+   "mot": "un",
+   "debut": 26.644,
+   "fin": 26.844
+  },
+  {
+   "mot": "simple",
+   "debut": 26.844,
+   "fin": 26.984
+  },
+  {
+   "mot": "appartement.",
+   "debut": 26.984,
+   "fin": 27.464
+  },
+  {
+   "mot": "Il",
+   "debut": 27.464,
+   "fin": 27.753
+  },
+  {
+   "mot": "reste",
+   "debut": 27.753,
+   "fin": 28.073
+  },
+  {
+   "mot": "467",
+   "debut": 28.073,
+   "fin": 29.053
+  },
+  {
+   "mot": "000",
+   "debut": 29.053,
+   "fin": 29.153
+  },
+  {
+   "mot": "euros.",
+   "debut": 29.153,
+   "fin": 29.493
+  },
+  {
+   "mot": "Je",
+   "debut": 29.708,
+   "fin": 29.728
+  },
+  {
+   "mot": "les",
+   "debut": 29.728,
+   "fin": 29.888
+  },
+  {
+   "mot": "file",
+   "debut": 29.888,
+   "fin": 30.068
+  },
+  {
+   "mot": "à",
+   "debut": 30.068,
+   "fin": 30.208
+  },
+  {
+   "mot": "qui",
+   "debut": 30.208,
+   "fin": 30.348
+  },
+  {
+   "mot": "?",
+   "debut": 30.348,
+   "fin": 30.521
+  },
+  {
+   "mot": "Pour",
+   "debut": 30.521,
+   "fin": 30.681
+  },
+  {
+   "mot": "plus",
+   "debut": 30.681,
+   "fin": 30.881
+  },
+  {
+   "mot": "de",
+   "debut": 30.881,
+   "fin": 31.041
+  },
+  {
+   "mot": "millions",
+   "debut": 31.041,
+   "fin": 31.221
+  },
+  {
+   "mot": "à",
+   "debut": 31.221,
+   "fin": 31.421
+  },
+  {
+   "mot": "dépenser,",
+   "debut": 31.421,
+   "fin": 31.91
+  },
+  {
+   "mot": "abonne",
+   "debut": 32.132,
+   "fin": 32.332
+  },
+  {
+   "mot": "-toi",
+   "debut": 32.332,
+   "fin": 32.432
+  },
+  {
+   "mot": "!",
+   "debut": 32.432,
+   "fin": 32.672
+  }
+ ],
+ "mots": [
+  {
+   "mot": "50",
+   "debut": 0.0,
+   "fin": 0.46
+  },
+  {
+   "mot": "millions",
+   "debut": 0.46,
+   "fin": 0.76
+  },
+  {
+   "mot": "sur",
+   "debut": 0.76,
+   "fin": 0.98
+  },
+  {
+   "mot": "mon",
+   "debut": 0.98,
+   "fin": 1.14
+  },
+  {
+   "mot": "compte.",
+   "debut": 1.14,
+   "fin": 1.475
+  },
+  {
+   "mot": "Voilà",
+   "debut": 1.718,
+   "fin": 1.858
+  },
+  {
+   "mot": "ce",
+   "debut": 1.858,
+   "fin": 1.998
+  },
+  {
+   "mot": "que",
+   "debut": 1.998,
+   "fin": 2.098
+  },
+  {
+   "mot": "ça",
+   "debut": 2.098,
+   "fin": 2.258
+  },
+  {
+   "mot": "achète",
+   "debut": 2.258,
+   "fin": 2.478
+  },
+  {
+   "mot": "à",
+   "debut": 2.478,
+   "fin": 2.618
+  },
+  {
+   "mot": "New",
+   "debut": 2.618,
+   "fin": 2.758
+  },
+  {
+   "mot": "York.",
+   "debut": 2.758,
+   "fin": 3.039
+  },
+  {
+   "mot": "Trois",
+   "debut": 3.189,
+   "fin": 3.389
+  },
+  {
+   "mot": "biens,",
+   "debut": 3.389,
+   "fin": 3.749
+  },
+  {
+   "mot": "j",
+   "debut": 3.909,
+   "fin": 3.989
+  },
+  {
+   "mot": "'en",
+   "debut": 3.989,
+   "fin": 4.129
+  },
+  {
+   "mot": "prends",
+   "debut": 4.129,
+   "fin": 4.229
+  },
+  {
+   "mot": "un",
+   "debut": 4.229,
+   "fin": 4.489
+  },
+  {
+   "mot": "seul.",
+   "debut": 4.489,
+   "fin": 4.749
+  },
+  {
+   "mot": "1.",
+   "debut": 4.911,
+   "fin": 5.145
+  },
+  {
+   "mot": "Tout",
+   "debut": 5.237,
+   "fin": 5.437
+  },
+  {
+   "mot": "le",
+   "debut": 5.437,
+   "fin": 5.677
+  },
+  {
+   "mot": "110e",
+   "debut": 5.677,
+   "fin": 6.157
+  },
+  {
+   "mot": "étage",
+   "debut": 6.157,
+   "fin": 6.457
+  },
+  {
+   "mot": "de",
+   "debut": 6.457,
+   "fin": 6.657
+  },
+  {
+   "mot": "la",
+   "debut": 6.657,
+   "fin": 6.797
+  },
+  {
+   "mot": "plus",
+   "debut": 6.797,
+   "fin": 7.057
+  },
+  {
+   "mot": "haute",
+   "debut": 7.057,
+   "fin": 7.277
+  },
+  {
+   "mot": "tour",
+   "debut": 7.277,
+   "fin": 7.517
+  },
+  {
+   "mot": "résidentielle",
+   "debut": 7.517,
+   "fin": 8.097
+  },
+  {
+   "mot": "du",
+   "debut": 8.097,
+   "fin": 8.277
+  },
+  {
+   "mot": "monde",
+   "debut": 8.277,
+   "fin": 8.557
+  },
+  {
+   "mot": "face",
+   "debut": 8.557,
+   "fin": 8.897
+  },
+  {
+   "mot": "à",
+   "debut": 8.897,
+   "fin": 9.097
+  },
+  {
+   "mot": "Central",
+   "debut": 9.097,
+   "fin": 9.357
+  },
+  {
+   "mot": "Park.",
+   "debut": 9.357,
+   "fin": 9.737
+  },
+  {
+   "mot": "47",
+   "debut": 10.209,
+   "fin": 10.329
+  },
+  {
+   "mot": ",9",
+   "debut": 10.329,
+   "fin": 11.049
+  },
+  {
+   "mot": "millions",
+   "debut": 11.049,
+   "fin": 11.329
+  },
+  {
+   "mot": "de",
+   "debut": 11.329,
+   "fin": 11.489
+  },
+  {
+   "mot": "dollars.",
+   "debut": 11.489,
+   "fin": 11.809
+  },
+  {
+   "mot": "2.",
+   "debut": 11.9,
+   "fin": 12.28
+  },
+  {
+   "mot": "Un",
+   "debut": 12.441,
+   "fin": 12.601
+  },
+  {
+   "mot": "hôtel",
+   "debut": 12.601,
+   "fin": 12.841
+  },
+  {
+   "mot": "particulier",
+   "debut": 12.841,
+   "fin": 13.381
+  },
+  {
+   "mot": "de",
+   "debut": 13.381,
+   "fin": 13.681
+  },
+  {
+   "mot": "7",
+   "debut": 13.681,
+   "fin": 13.901
+  },
+  {
+   "mot": "étages",
+   "debut": 13.901,
+   "fin": 14.361
+  },
+  {
+   "mot": "avec",
+   "debut": 14.361,
+   "fin": 14.701
+  },
+  {
+   "mot": "12",
+   "debut": 14.701,
+   "fin": 15.001
+  },
+  {
+   "mot": "cheminées.",
+   "debut": 15.001,
+   "fin": 15.478
+  },
+  {
+   "mot": "52",
+   "debut": 15.838,
+   "fin": 16.138
+  },
+  {
+   "mot": "millions",
+   "debut": 16.138,
+   "fin": 16.498
+  },
+  {
+   "mot": "de",
+   "debut": 16.498,
+   "fin": 16.658
+  },
+  {
+   "mot": "dollars.",
+   "debut": 16.658,
+   "fin": 16.938
+  },
+  {
+   "mot": "3.",
+   "debut": 17.061,
+   "fin": 17.421
+  },
+  {
+   "mot": "Un",
+   "debut": 17.597,
+   "fin": 17.777
+  },
+  {
+   "mot": "étage",
+   "debut": 17.777,
+   "fin": 18.157
+  },
+  {
+   "mot": "entier",
+   "debut": 18.157,
+   "fin": 18.557
+  },
+  {
+   "mot": "du",
+   "debut": 18.557,
+   "fin": 18.757
+  },
+  {
+   "mot": "Flatiron",
+   "debut": 18.757,
+   "fin": 19.317
+  },
+  {
+   "mot": "avec",
+   "debut": 19.317,
+   "fin": 19.697
+  },
+  {
+   "mot": "la",
+   "debut": 19.697,
+   "fin": 19.977
+  },
+  {
+   "mot": "terrasse",
+   "debut": 19.977,
+   "fin": 20.257
+  },
+  {
+   "mot": "à",
+   "debut": 20.257,
+   "fin": 20.357
+  },
+  {
+   "mot": "la",
+   "debut": 20.357,
+   "fin": 20.517
+  },
+  {
+   "mot": "pointe.",
+   "debut": 20.517,
+   "fin": 20.865
+  },
+  {
+   "mot": "53",
+   "debut": 21.225,
+   "fin": 21.565
+  },
+  {
+   "mot": ",5",
+   "debut": 21.565,
+   "fin": 22.285
+  },
+  {
+   "mot": "millions",
+   "debut": 22.285,
+   "fin": 22.545
+  },
+  {
+   "mot": "de",
+   "debut": 22.545,
+   "fin": 22.725
+  },
+  {
+   "mot": "dollars.",
+   "debut": 22.725,
+   "fin": 23.005
+  },
+  {
+   "mot": "Toi,",
+   "debut": 23.154,
+   "fin": 23.474
+  },
+  {
+   "mot": "lequel",
+   "debut": 23.594,
+   "fin": 23.794
+  },
+  {
+   "mot": "?",
+   "debut": 23.794,
+   "fin": 23.962
+  },
+  {
+   "mot": "Moi,",
+   "debut": 23.962,
+   "fin": 24.322
+  },
+  {
+   "mot": "je",
+   "debut": 24.582,
+   "fin": 24.642
+  },
+  {
+   "mot": "prends",
+   "debut": 24.642,
+   "fin": 24.782
+  },
+  {
+   "mot": "le",
+   "debut": 24.782,
+   "fin": 24.962
+  },
+  {
+   "mot": "Flatiron.",
+   "debut": 24.962,
+   "fin": 25.462
+  },
+  {
+   "mot": "Un",
+   "debut": 25.648,
+   "fin": 25.928
+  },
+  {
+   "mot": "monument,",
+   "debut": 25.928,
+   "fin": 26.328
+  },
+  {
+   "mot": "pas",
+   "debut": 26.484,
+   "fin": 26.644
+  },
+  {
+   "mot": "un",
+   "debut": 26.644,
+   "fin": 26.844
+  },
+  {
+   "mot": "simple",
+   "debut": 26.844,
+   "fin": 26.984
+  },
+  {
+   "mot": "appartement.",
+   "debut": 26.984,
+   "fin": 27.464
+  },
+  {
+   "mot": "Il",
+   "debut": 27.464,
+   "fin": 27.753
+  },
+  {
+   "mot": "reste",
+   "debut": 27.753,
+   "fin": 28.073
+  },
+  {
+   "mot": "467",
+   "debut": 28.073,
+   "fin": 29.053
+  },
+  {
+   "mot": "000",
+   "debut": 29.053,
+   "fin": 29.153
+  },
+  {
+   "mot": "euros.",
+   "debut": 29.153,
+   "fin": 29.493
+  },
+  {
+   "mot": "Je",
+   "debut": 29.708,
+   "fin": 29.728
+  },
+  {
+   "mot": "les",
+   "debut": 29.728,
+   "fin": 29.888
+  },
+  {
+   "mot": "file",
+   "debut": 29.888,
+   "fin": 30.068
+  },
+  {
+   "mot": "à",
+   "debut": 30.068,
+   "fin": 30.208
+  },
+  {
+   "mot": "qui",
+   "debut": 30.208,
+   "fin": 30.348
+  },
+  {
+   "mot": "?",
+   "debut": 30.348,
+   "fin": 30.521
+  },
+  {
+   "mot": "Pour",
+   "debut": 30.521,
+   "fin": 30.681
+  },
+  {
+   "mot": "plus",
+   "debut": 30.681,
+   "fin": 30.881
+  },
+  {
+   "mot": "de",
+   "debut": 30.881,
+   "fin": 31.041
+  },
+  {
+   "mot": "millions",
+   "debut": 31.041,
+   "fin": 31.221
+  },
+  {
+   "mot": "à",
+   "debut": 31.221,
+   "fin": 31.421
+  },
+  {
+   "mot": "dépenser,",
+   "debut": 31.421,
+   "fin": 31.91
+  },
+  {
+   "mot": "abonne",
+   "debut": 32.132,
+   "fin": 32.332
+  },
+  {
+   "mot": "-toi",
+   "debut": 32.332,
+   "fin": 32.432
+  },
+  {
+   "mot": "!",
+   "debut": 32.432,
+   "fin": 32.672
+  }
+ ]
+}

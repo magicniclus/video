@@ -61,12 +61,13 @@ const Compteur = ({tl, frame, etape}) => {
     }
   }
   const enBaisse = actif && frame < actif.f + 18;
+  const nb = tl.comparatif ? tl.comparatif.biens.length : tl.nb;
   const entree = spring({frame: frame - cp.entree, fps: 30, config: {damping: 14}});
   return <div style={{position: 'absolute', top: HAUT + 14, left: 48, right: 48, height: 136, display: 'flex', alignItems: 'center', justifyContent: 'space-between',
-    padding: '0 34px 16px', background: c.fond + 'ee', border: `3px solid ${c.accent}`, borderRadius: 28, transform: `translateY(${(1 - entree) * -60}px)`, opacity: entree}}>
-    <span style={{fontFamily: 'Inter', fontWeight: 700, fontSize: 30, letterSpacing: 3, color: c.accent}}>{cp.libelle}<span style={{color: c.texte, marginLeft: 18, letterSpacing: 1}}>{Math.min(Math.max(etape, 1), tl.nb)}/{tl.nb}</span></span>
+    zIndex: 10, padding: '0 34px 16px', background: c.fond + 'ee', border: `3px solid ${c.accent}`, borderRadius: 28, transform: `translateY(${(1 - entree) * -60}px)`, opacity: entree}}>
+    <span style={{fontFamily: 'Inter', fontWeight: 700, fontSize: 30, letterSpacing: 3, color: c.accent}}>{cp.libelle}<span style={{color: c.texte, marginLeft: 18, letterSpacing: 1}}>{Math.min(Math.max(etape, 1), nb)}/{nb}</span></span>
     <div style={{position: 'absolute', left: 34, right: 34, bottom: 16, height: 8, display: 'flex', gap: 8}}>
-      {tl.achats.map((_, i) => <div key={i} style={{flex: 1, borderRadius: 4, background: i < etape ? c.accent : '#ffffff2e'}} />)}
+      {Array.from({length: nb}).map((_, i) => <div key={i} style={{flex: 1, borderRadius: 4, background: i < etape ? c.accent : '#ffffff2e'}} />)}
     </div>
     <span style={{fontFamily: 'Anton', fontSize: 74, color: actif ? c.depense : c.texte, fontVariantNumeric: 'tabular-nums', transform: `scale(${enBaisse ? 1.04 : 1})`}}>{eur(enBaisse ? Math.round(val) : val)}</span>
     {actif && <div style={{position: 'absolute', right: 30, top: 148, fontFamily: 'Inter', fontWeight: 800, fontSize: 44, color: c.depense,
@@ -92,6 +93,52 @@ const Etiquette = ({tl, plan, f}) => {
   </div>;
 };
 
+const usd = (v) => String(Math.round(v)).replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' $';
+
+// Comparatif : étiquette d'un bien (prix exact en dollars, conversion en euros dessous, surface, point fort). Elle n'entre qu'une fois par série de plans du même bien.
+const EtiquetteBien = ({tl, plan, f}) => {
+  const c = tl.marque.couleurs, b = tl.comparatif.biens[plan.bien];
+  let i = tl.plans.indexOf(plan); while (i > 0 && tl.plans[i - 1].bien === plan.bien && tl.plans[i - 1].type === 'produit') i--;
+  const fa = plan.de + f - tl.plans[i].de;
+  const entree = spring({frame: fa, fps: 30, config: {damping: 16}}), pop = spring({frame: fa - 3, fps: 30, config: {damping: 11, stiffness: 180}});
+  return <div style={{position: 'absolute', left: 0, top: 930, transform: `translateX(${(1 - entree) * -700}px)`, background: c.fond, borderLeft: `14px solid ${c.accent}`,
+    padding: '18px 34px 18px 30px', borderRadius: '0 22px 22px 0', maxWidth: 960}}>
+    <div style={{fontFamily: 'Inter', fontWeight: 700, fontSize: 44, color: c.texte}}>{b.court}</div>
+    <div style={{fontFamily: 'Inter', fontWeight: 600, fontSize: 32, color: c.texte, opacity: 0.9, marginTop: 2}}>{Math.round(b.m2).toLocaleString('fr-FR')} m² · {b.fort}</div>
+    <div style={{fontFamily: 'Anton', fontSize: 84, color: c.accent, transform: `scale(${0.6 + 0.4 * pop})`, transformOrigin: 'left center', lineHeight: 1.15, whiteSpace: 'nowrap'}}>{usd(b.prix_usd)}</div>
+    <div style={{fontFamily: 'Inter', fontWeight: 800, fontSize: 42, color: c.texte, fontVariantNumeric: 'tabular-nums'}}>= {eur(b.prix_eur)}</div>
+    <div style={{fontFamily: 'Inter', fontWeight: 500, fontSize: 24, color: c.texte, opacity: 0.75, marginTop: 4}}>{tl.comparatif.taux_mention}</div>
+  </div>;
+};
+
+// Comparatif : les trois biens côte à côte avec leur prix ; au choix, les deux écartés se grisent et le retenu s'ouvre en plein écran
+const Trio = ({tl, plan, f}) => {
+  const c = tl.marque.couleurs, B = tl.comparatif.biens, ch = tl.comparatif.choix, F = plan.de + f;
+  const g = plan.gris_a_f !== undefined ? interpolate(F, [plan.gris_a_f, plan.gris_a_f + 8], [0, 1], clamp) : 0;
+  const ouv = plan.plein_a_f !== undefined ? interpolate(F, [plan.plein_a_f, plan.plein_a_f + 10], [0, 1], {...clamp, easing: ease}) : 0;
+  const q = spring({frame: f - 4, fps: 30, config: {damping: 12, stiffness: 170}}) * (1 - g);
+  return <AbsoluteFill style={{background: c.fond}}>
+    {B.map((b, i) => {
+      const choisi = i === ch, gris = choisi ? 0 : g, s = spring({frame: f - i * 3, fps: 30, config: {damping: 15}});
+      const left = choisi ? 360 * i * (1 - ouv) : 360 * i, width = choisi ? 360 + 720 * ouv : 360;
+      return <div key={i} style={{position: 'absolute', left, width, top: 0, height: 1920, overflow: 'hidden', zIndex: choisi ? 2 : 1, transform: `translateY(${(1 - s) * (i % 2 ? 260 : -260)}px)`, opacity: s,
+        boxShadow: choisi && g > 0 ? `0 0 0 ${6 * g * (1 - ouv)}px ${c.accent}` : 'none'}}>
+        <Img src={staticFile(b.image)} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: b.cadre || '50% 50%', transform: `scale(${1.03 + f * 0.0010})`, filter: `grayscale(${gris}) brightness(${1 - 0.55 * gris})`}} />
+        <div style={{position: 'absolute', inset: 0, background: 'linear-gradient(#0008 0%, #0000 30%, #0000 45%, #000b 75%, #000d 100%)', boxShadow: 'inset -2px 0 0 #000, inset 2px 0 0 #000'}} />
+        <div style={{position: 'absolute', left: 0, right: 0, top: 480, textAlign: 'center', fontFamily: 'Anton', fontSize: 150, lineHeight: 1, color: gris > 0.5 ? '#999' : c.texte, textShadow: '0 6px 24px #000', opacity: 1 - ouv}}>{i + 1}</div>
+        <div style={{position: 'absolute', left: 0, width: 360, top: 1010, textAlign: 'center', opacity: (1 - 0.45 * gris) * (1 - ouv)}}>
+          <div style={{fontFamily: 'Inter', fontWeight: 800, fontSize: 36, color: c.texte, textShadow: '0 3px 10px #000'}}>{b.mini}</div>
+          <div style={{fontFamily: 'Anton', fontSize: 56, color: gris > 0.5 ? '#aaa' : c.accent, lineHeight: 1.2, whiteSpace: 'nowrap', textShadow: '0 3px 12px #000'}}>{usd(b.prix_usd)}</div>
+          <div style={{fontFamily: 'Inter', fontWeight: 700, fontSize: 27, color: c.texte, textShadow: '0 3px 10px #000', whiteSpace: 'nowrap'}}>= {eur(Math.round(b.prix_eur))}</div>
+        </div>
+      </div>;
+    })}
+    <div style={{position: 'absolute', left: 0, right: 0, top: 720, display: 'flex', justifyContent: 'center', zIndex: 3}}>
+      <div style={{background: c.accent, color: c.fond, fontFamily: 'Anton', fontSize: 104, padding: '10px 52px 16px', borderRadius: 999, transform: `scale(${q}) rotate(-2deg)`, boxShadow: '0 10px 30px #0009'}}>{plan.question}</div>
+    </div>
+  </AbsoluteFill>;
+};
+
 const Badge = ({tl, texte, f, haut = 484}) => {
   const c = tl.marque.couleurs, s = spring({frame: f, fps: 30, config: {damping: 12, stiffness: 170}});
   if (f < 0) return null;
@@ -115,7 +162,7 @@ const SousTitres = ({tl, frame}) => {
   if (!g) return null;
   const c = tl.marque.couleurs;
   let courant = 0; g.mots.forEach((m, i) => { if (frame >= m.de) courant = i; });
-  return <div style={{position: 'absolute', left: 60, right: 60, top: 1322, height: 130, display: 'flex', flexWrap: 'wrap', justifyContent: 'center', alignItems: 'center', gap: '0 18px',
+  return <div style={{position: 'absolute', left: 60, right: 60, top: 1322, height: 130, zIndex: 10, display: 'flex', flexWrap: 'wrap', justifyContent: 'center', alignItems: 'center', gap: '0 18px',
     fontFamily: 'Inter', fontWeight: 800, fontSize: g.mots.map((m) => m.m).join(' ').length > 26 ? 52 : 62, lineHeight: 1.1, textAlign: 'center',
     textShadow: '0 4px 14px #000, 0 0 4px #000'}}>
     {g.mots.map((m, i) => <span key={i} style={{color: i === courant ? c.accent : c.texte, transform: `scale(${i === courant ? 1.06 : 1})`}}>{m.m}</span>)}
@@ -151,6 +198,9 @@ const Montant = ({tl, plan, f, n}) => {
     <div style={{position: 'absolute', top: 700, fontFamily: 'Inter', fontWeight: 700, fontSize: 32, letterSpacing: 7, color: c.accent, textShadow: ombre}}>{tl.accroche.surtitre}</div>
     <div style={{position: 'absolute', top: 780, fontFamily: 'Anton', fontSize: tl.accroche.texte ? 250 : 168, lineHeight: 1, color: c.texte, fontVariantNumeric: 'tabular-nums', whiteSpace: 'nowrap', textShadow: ombre, transform: `scale(${0.9 + 0.1 * s})`}}>{tl.accroche.texte || eur(tl.accroche.montant)}</div>
     {tl.accroche.detail && <div style={{position: 'absolute', top: 1070, fontFamily: 'Inter', fontWeight: 700, fontSize: 40, color: c.texte, textShadow: ombre, fontVariantNumeric: 'tabular-nums'}}>{tl.accroche.detail}</div>}
+    {tl.accroche.detail2 && <div style={{position: 'absolute', top: 1136, fontFamily: 'Inter', fontWeight: 600, fontSize: 28, color: c.texte, textShadow: ombre, opacity: 0.9}}>{tl.accroche.detail2}</div>}
+    {plan.illustration && (tl.marque.affichage || {}).mention_illustration && <div style={{position: 'absolute', left: 48, top: 1462, fontFamily: 'Inter', fontWeight: 700, fontSize: 26, color: c.fond, background: '#ffffffcc', padding: '4px 14px', borderRadius: 8}}>Image d'illustration</div>}
+    {plan.credit && (tl.marque.affichage || {}).sources && <Petit style={{right: 48, top: 1466}}>Source : {plan.credit}</Petit>}
     {!tl.accroche.detail && tl.marque.nom_chaine && <div style={{position: 'absolute', top: 1040, fontFamily: 'Inter', fontWeight: 700, fontSize: 34, letterSpacing: 6, color: c.texte, textShadow: ombre, opacity: 0.9}}>{tl.marque.nom_chaine.toUpperCase()}</div>}
   </AbsoluteFill>;
 };
@@ -262,6 +312,8 @@ export const Panier = ({tl}) => {
   const abo = tl.plans.find((p) => p.abonnement);
   const planCourant = tl.plans.find((p) => frame >= p.de && frame < p.a) || tl.plans[tl.plans.length - 1];
   const habillage = !['accroche', 'fin', 'montant', 'duel', 'ticket'].includes(planCourant.scene);
+  const etapeCmp = planCourant.bien !== undefined ? planCourant.bien + 1 : 3;
+  const stCache = planCourant.scene === 'trio' && frame < (planCourant.gris_a_f ?? planCourant.a);
   return <AbsoluteFill style={{backgroundColor: c.fond}}>
     <Polices />
     {tl.plans.map((plan, i) => {
@@ -270,9 +322,9 @@ export const Panier = ({tl}) => {
         <Plan tl={tl} plan={plan} n={n} />
       </Sequence>;
     })}
-    {habillage && <Compteur tl={tl} frame={frame} etape={planCourant.achat !== undefined ? planCourant.achat + 1 : tl.etapes.filter((e) => frame >= e.f).length} />}
+    {habillage && <Compteur tl={tl} frame={frame} etape={tl.comparatif ? etapeCmp : planCourant.achat !== undefined ? planCourant.achat + 1 : tl.etapes.filter((e) => frame >= e.f).length} />}
     {abo && <Abonnement tl={tl} frame={frame} de={abo.abonnement[0]} a={abo.abonnement[1]} />}
-    {planCourant.scene !== 'fin' && planCourant.scene !== 'ticket' && <SousTitres tl={tl} frame={frame} />}
+    {planCourant.scene !== 'fin' && planCourant.scene !== 'ticket' && !stCache && <SousTitres tl={tl} frame={frame} />}
     <Audio src={staticFile(tl.voix)} />
   </AbsoluteFill>;
 };
@@ -284,6 +336,7 @@ const Plan = ({tl, plan, n}) => {
   if (plan.scene === 'fin') return <Fin tl={tl} f={f} plan={plan} />;
   if (plan.scene === 'montant') return <Montant tl={tl} plan={plan} f={f} n={n} />;
   if (plan.scene === 'duel') return <Duel tl={tl} plan={plan} f={f} />;
+  if (plan.scene === 'trio') return <Trio tl={tl} plan={plan} f={f} />;
   if (plan.scene === 'ticket') return <Ticket tl={tl} f={f} />;
   if (plan.scene === 'carton') return <Carton tl={tl} plan={plan} f={f} />;
   if (plan.scene === 'prix') return <CartePrix tl={tl} plan={plan} f={f} />;
@@ -293,8 +346,9 @@ const Plan = ({tl, plan, n}) => {
   return <AbsoluteFill>
     <Media plan={plan} f={f} n={n} />
     <Voile />
-    {plan.type === 'produit' && plan.achat !== undefined && <Etiquette tl={tl} plan={plan} f={f} />}
-    {aff.mention_illustration && plan.type === 'ambiance' && <div style={{position: 'absolute', left: 48, top: 1462, fontFamily: 'Inter', fontWeight: 700, fontSize: 26, color: c.fond, background: '#ffffffcc', padding: '4px 14px', borderRadius: 8}}>Image d'illustration</div>}
+    {plan.type === 'produit' && plan.bien !== undefined && <EtiquetteBien tl={tl} plan={plan} f={f} />}
+    {plan.type === 'produit' && plan.bien === undefined && plan.achat !== undefined && <Etiquette tl={tl} plan={plan} f={f} />}
+    {aff.mention_illustration && (plan.type === 'ambiance' || plan.illustration) && <div style={{position: 'absolute', left: 48, top: 1462, fontFamily: 'Inter', fontWeight: 700, fontSize: 26, color: c.fond, background: '#ffffffcc', padding: '4px 14px', borderRadius: 8}}>Image d'illustration</div>}
     {plan.texte && <div style={{position: 'absolute', left: 0, right: 0, top: plan.texte.length < 3 ? 560 : 640, textAlign: 'center', fontFamily: 'Anton', fontSize: plan.texte.length < 3 ? 420 : 120, lineHeight: 1, color: c.texte, textShadow: '0 6px 24px #000'}}>{plan.texte}</div>}
     {plan.badge && <Badge tl={tl} texte={plan.badge} f={plan.badge_a_f ? plan.de + f - plan.badge_a_f : f - 6} haut={plan.badge_haut || (plan.prix_a_f ? 584 : 484)} />}
     {aff.sources && plan.credit && <Petit style={{right: 48, top: 1466}}>Source : {plan.credit}</Petit>}
