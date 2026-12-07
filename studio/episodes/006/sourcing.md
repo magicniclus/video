@@ -49,3 +49,9 @@ Conversions par script : € = $ ÷ 1,0801 ; m² = sq ft × 0,09290304.
 - Comparatif : **1** (Central Park Tower, 110e étage), **3** (maison du 5 East 63rd Street), **5** (étage du Flatiron).
 - Achat : **5, le Flatiron**. Reste : 50 000 000 − 49 532 450,70 = **467 549,30 €**.
 - Repère sur le bien choisi : 49 532 450,70 € ÷ 685 m² ≈ 72 274 €/m², soit environ 7,5 fois le prix au m² à Paris (9 580 €/m²).
+
+## Relecture avant rendu (7 décembre 2026)
+
+- Bien 5 (Flatiron) : « Active », « $53,500,000 », « 7,377 sqft », mise à jour le 30/11/2026. Confirmé.
+- Bien 3 (5 East 63rd) : « For Sale », « $52,000,000 », « 16,138 Sq.Ft. ». Confirmé.
+- Bien 1 (Central Park Tower, unité 110) : **statut incertain**. La fiche affiche « Active » et « $47,900,000 », mais son historique porte « Mar 18, 2026 / Permanently Off Market » pour un des deux numéros d'annonce, et la fiche n'a pas été mise à jour depuis. StreetEasy et CityRealty ont refusé l'accès, la page de disponibilités de la tour ne charge rien. Remplaçant possible dans la même tour : unité 77EW, 48 800 000 $, « Active », mise à jour le 04/12/2026 (deux lots vendus ensemble, 77e étage).
