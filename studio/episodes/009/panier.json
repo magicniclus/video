@@ -1,0 +1,119 @@
+{
+ "numero": 9,
+ "titre": "Mon père est couvreur : je lui offre un rooftop à 15 millions",
+ "personne": null,
+ "budget": 141899445,
+ "devise": "EUR",
+ "contexte": "Cadre fictif. Base réelle : EuroMillions du 10 novembre 2026, gain de 141 899 445 €. Prix et sources : sourcing.md (relevés du 9 décembre 2026).",
+ "affichage": {
+  "sources": true,
+  "mention_illustration": true,
+  "numero_panier": false,
+  "prix_immediat": true
+ },
+ "accroche_ecran": {
+  "texte": "141 M€",
+  "surtitre": "EUROMILLIONS · 10 NOVEMBRE 2026",
+  "detail": "141 899 445 €"
+ },
+ "fin_question": {
+  "sur": "Je les"
+ },
+ "fin_exacte": true,
+ "duel": {
+  "achat": 0,
+  "choix": {
+   "court": "Rooftop, Paris 8e",
+   "prix": 15000000,
+   "mention": "292 m² · rooftop 145 m² avec piscine"
+  },
+  "autre": {
+   "nom": "Penthouse Passy, Paris 16e, 296 m², terrasse 450 m², vue tour Eiffel (Akoun Propriétés)",
+   "court": "Penthouse Passy, Paris 16e",
+   "prix": 9950000,
+   "mention": "296 m² · terrasse 450 m² · vue tour Eiffel",
+   "image": "passy-4.jpg",
+   "source": "https://www.french-property.com/fr/bien-a-vendre/3772-Allbnsubbpb6uzbc"
+  }
+ },
+ "achats": [
+  {
+   "nom": "Penthouse rooftop, Paris 8e (Élysée/Matignon), 292 m², rooftop 145 m² avec piscine",
+   "court": "Rooftop, Paris 8e",
+   "detail": [
+    "292 m² · rooftop 145 m² avec piscine"
+   ],
+   "prix": 15000000,
+   "categorie": "maison",
+   "mots_cles": [
+    "penthouse",
+    "rooftop"
+   ],
+   "images": [
+    "rooftop-1.jpg",
+    "rooftop-2.jpg",
+    "rooftop-3.jpg"
+   ],
+   "source": "https://www.bienici.com/annonce/apimo-86616158",
+   "sponsorise": false
+  },
+  {
+   "nom": "Château près de Verdun, façades et toitures inscrites aux Monuments historiques, 1 313 m², parc de 14 ha (BARNES, Figaro Propriétés réf. 111074327)",
+   "court": "Château, toits monument historique",
+   "detail": [
+    "Toitures inscrites monument historique"
+   ],
+   "prix": 3800000,
+   "categorie": "maison",
+   "mots_cles": [
+    "château"
+   ],
+   "images": [
+    "chateau-1.jpg",
+    "chateau-3.jpg",
+    "chateau-4.jpg"
+   ],
+   "source": "https://proprietes.lefigaro.fr/annonces/chateau-meuse-lorraine-france/111074327/",
+   "sponsorise": false
+  },
+  {
+   "nom": "Land Rover Defender 130 X-Dynamic SE, D350 diesel MHEV, 8 places",
+   "court": "Defender 130 X-Dynamic SE",
+   "detail": [
+    "D350 · 8 places · configurateur officiel"
+   ],
+   "prix": 105400,
+   "categorie": "voiture",
+   "mots_cles": [
+    "defender"
+   ],
+   "images": [
+    "defender-1.jpg",
+    "defender-3.jpg",
+    "defender-4.jpg"
+   ],
+   "source": "https://www.landrover.fr/lr/fr_fr/l663_k27/4d856/a-130/ipr/personalise/model/",
+   "sponsorise": false
+  },
+  {
+   "nom": "Hélicoptère Airbus H130 (2020, 630 h, configuration VIP), annonce HeliTrader HT27927",
+   "court": "Hélicoptère Airbus H130",
+   "detail": [
+    "2020 · 630 h de vol · intérieur VIP"
+   ],
+   "prix": 3300000,
+   "categorie": "aerien",
+   "mots_cles": [
+    "hélicoptère",
+    "airbus"
+   ],
+   "images": [
+    "helico-1.jpg",
+    "helico-2.jpg",
+    "helico-3.jpg"
+   ],
+   "source": "https://helitrader.com/listings/helicopters/airbus/h130/airbus-h130-37/",
+   "sponsorise": false
+  }
+ ]
+}

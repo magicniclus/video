@@ -1,0 +1,826 @@
+{
+ "mots_reconnus": [
+  {
+   "mot": "141",
+   "debut": 0.0,
+   "fin": 1.0
+  },
+  {
+   "mot": "millions",
+   "debut": 1.0,
+   "fin": 1.3
+  },
+  {
+   "mot": "d",
+   "debut": 1.3,
+   "fin": 1.5
+  },
+  {
+   "mot": "'euros.",
+   "debut": 1.5,
+   "fin": 1.714
+  },
+  {
+   "mot": "Mon",
+   "debut": 1.914,
+   "fin": 1.954
+  },
+  {
+   "mot": "père",
+   "debut": 1.954,
+   "fin": 2.134
+  },
+  {
+   "mot": "est",
+   "debut": 2.134,
+   "fin": 2.314
+  },
+  {
+   "mot": "couvreur,",
+   "debut": 2.314,
+   "fin": 2.794
+  },
+  {
+   "mot": "alors",
+   "debut": 2.994,
+   "fin": 3.294
+  },
+  {
+   "mot": "je",
+   "debut": 3.294,
+   "fin": 3.554
+  },
+  {
+   "mot": "lui",
+   "debut": 3.554,
+   "fin": 3.714
+  },
+  {
+   "mot": "offre",
+   "debut": 3.714,
+   "fin": 3.934
+  },
+  {
+   "mot": "un",
+   "debut": 3.934,
+   "fin": 4.074
+  },
+  {
+   "mot": "toit.",
+   "debut": 4.074,
+   "fin": 4.251
+  },
+  {
+   "mot": "Un",
+   "debut": 4.368,
+   "fin": 4.528
+  },
+  {
+   "mot": "penthouse",
+   "debut": 4.528,
+   "fin": 4.928
+  },
+  {
+   "mot": "à",
+   "debut": 4.928,
+   "fin": 5.168
+  },
+  {
+   "mot": "Paris,",
+   "debut": 5.168,
+   "fin": 5.468
+  },
+  {
+   "mot": "rooftop",
+   "debut": 5.748,
+   "fin": 6.048
+  },
+  {
+   "mot": "de",
+   "debut": 6.048,
+   "fin": 6.388
+  },
+  {
+   "mot": "145",
+   "debut": 6.388,
+   "fin": 7.088
+  },
+  {
+   "mot": "mètres",
+   "debut": 7.088,
+   "fin": 7.468
+  },
+  {
+   "mot": "carrés",
+   "debut": 7.468,
+   "fin": 7.728
+  },
+  {
+   "mot": "avec",
+   "debut": 7.728,
+   "fin": 8.048
+  },
+  {
+   "mot": "piscine,",
+   "debut": 8.048,
+   "fin": 8.588
+  },
+  {
+   "mot": "15",
+   "debut": 8.768,
+   "fin": 8.988
+  },
+  {
+   "mot": "millions.",
+   "debut": 8.988,
+   "fin": 9.288
+  },
+  {
+   "mot": "Un",
+   "debut": 10.948,
+   "fin": 11.168
+  },
+  {
+   "mot": "château",
+   "debut": 11.168,
+   "fin": 11.488
+  },
+  {
+   "mot": "aux",
+   "debut": 11.488,
+   "fin": 11.628
+  },
+  {
+   "mot": "toitures",
+   "debut": 11.628,
+   "fin": 11.988
+  },
+  {
+   "mot": "monuments",
+   "debut": 11.988,
+   "fin": 12.388
+  },
+  {
+   "mot": "historiques,",
+   "debut": 12.388,
+   "fin": 13.148
+  },
+  {
+   "mot": "3",
+   "debut": 13.488,
+   "fin": 13.608
+  },
+  {
+   "mot": ",8",
+   "debut": 13.608,
+   "fin": 14.108
+  },
+  {
+   "mot": "millions.",
+   "debut": 14.108,
+   "fin": 14.448
+  },
+  {
+   "mot": "Pour",
+   "debut": 14.688,
+   "fin": 14.848
+  },
+  {
+   "mot": "ses",
+   "debut": 14.848,
+   "fin": 15.028
+  },
+  {
+   "mot": "chantiers,",
+   "debut": 15.028,
+   "fin": 15.448
+  },
+  {
+   "mot": "un",
+   "debut": 15.668,
+   "fin": 15.868
+  },
+  {
+   "mot": "Defender",
+   "debut": 15.868,
+   "fin": 16.328
+  },
+  {
+   "mot": "130,",
+   "debut": 16.328,
+   "fin": 16.788
+  },
+  {
+   "mot": "105",
+   "debut": 17.328,
+   "fin": 17.648
+  },
+  {
+   "mot": "400",
+   "debut": 17.648,
+   "fin": 18.328
+  },
+  {
+   "mot": "euros.",
+   "debut": 18.328,
+   "fin": 18.648
+  },
+  {
+   "mot": "Et",
+   "debut": 18.888,
+   "fin": 19.048
+  },
+  {
+   "mot": "un",
+   "debut": 19.048,
+   "fin": 19.188
+  },
+  {
+   "mot": "hélicoptère",
+   "debut": 19.188,
+   "fin": 19.768
+  },
+  {
+   "mot": "Airbus",
+   "debut": 19.768,
+   "fin": 20.248
+  },
+  {
+   "mot": "H130,",
+   "debut": 20.248,
+   "fin": 21.028
+  },
+  {
+   "mot": "3",
+   "debut": 21.508,
+   "fin": 21.708
+  },
+  {
+   "mot": ",3",
+   "debut": 21.708,
+   "fin": 22.248
+  },
+  {
+   "mot": "millions.",
+   "debut": 22.248,
+   "fin": 22.588
+  },
+  {
+   "mot": "Rooftop",
+   "debut": 22.908,
+   "fin": 23.308
+  },
+  {
+   "mot": "ou",
+   "debut": 23.308,
+   "fin": 23.488
+  },
+  {
+   "mot": "château",
+   "debut": 23.488,
+   "fin": 24.168
+  },
+  {
+   "mot": "?",
+   "debut": 24.168,
+   "fin": 24.308
+  },
+  {
+   "mot": "Lequel",
+   "debut": 24.308,
+   "fin": 24.548
+  },
+  {
+   "mot": "tu",
+   "debut": 24.548,
+   "fin": 24.708
+  },
+  {
+   "mot": "lui",
+   "debut": 24.708,
+   "fin": 24.888
+  },
+  {
+   "mot": "offres",
+   "debut": 24.888,
+   "fin": 26.068
+  },
+  {
+   "mot": "?",
+   "debut": 26.068,
+   "fin": 26.168
+  },
+  {
+   "mot": "Il",
+   "debut": 26.168,
+   "fin": 26.368
+  },
+  {
+   "mot": "reste",
+   "debut": 26.368,
+   "fin": 26.688
+  },
+  {
+   "mot": "119",
+   "debut": 26.688,
+   "fin": 27.328
+  },
+  {
+   "mot": ",7",
+   "debut": 27.328,
+   "fin": 27.868
+  },
+  {
+   "mot": "millions.",
+   "debut": 27.868,
+   "fin": 28.208
+  },
+  {
+   "mot": "Je",
+   "debut": 28.508,
+   "fin": 28.648
+  },
+  {
+   "mot": "les",
+   "debut": 28.648,
+   "fin": 28.828
+  },
+  {
+   "mot": "file",
+   "debut": 28.828,
+   "fin": 28.928
+  },
+  {
+   "mot": "à",
+   "debut": 28.928,
+   "fin": 29.088
+  },
+  {
+   "mot": "qui",
+   "debut": 29.088,
+   "fin": 29.248
+  },
+  {
+   "mot": "?",
+   "debut": 29.248,
+   "fin": 29.488
+  },
+  {
+   "mot": "Pour",
+   "debut": 29.488,
+   "fin": 29.708
+  },
+  {
+   "mot": "plus",
+   "debut": 29.708,
+   "fin": 29.908
+  },
+  {
+   "mot": "de",
+   "debut": 29.908,
+   "fin": 30.068
+  },
+  {
+   "mot": "millions",
+   "debut": 30.068,
+   "fin": 30.248
+  },
+  {
+   "mot": "à",
+   "debut": 30.248,
+   "fin": 30.428
+  },
+  {
+   "mot": "dépenser,",
+   "debut": 30.428,
+   "fin": 31.008
+  },
+  {
+   "mot": "abonne",
+   "debut": 31.268,
+   "fin": 31.428
+  },
+  {
+   "mot": "-toi",
+   "debut": 31.428,
+   "fin": 31.548
+  },
+  {
+   "mot": "!",
+   "debut": 31.548,
+   "fin": 31.768
+  }
+ ],
+ "mots": [
+  {
+   "mot": "141",
+   "debut": 0.0,
+   "fin": 1.0
+  },
+  {
+   "mot": "millions",
+   "debut": 1.0,
+   "fin": 1.3
+  },
+  {
+   "mot": "d",
+   "debut": 1.3,
+   "fin": 1.5
+  },
+  {
+   "mot": "'euros.",
+   "debut": 1.5,
+   "fin": 1.714
+  },
+  {
+   "mot": "Mon",
+   "debut": 1.914,
+   "fin": 1.954
+  },
+  {
+   "mot": "père",
+   "debut": 1.954,
+   "fin": 2.134
+  },
+  {
+   "mot": "est",
+   "debut": 2.134,
+   "fin": 2.314
+  },
+  {
+   "mot": "couvreur,",
+   "debut": 2.314,
+   "fin": 2.794
+  },
+  {
+   "mot": "alors",
+   "debut": 2.994,
+   "fin": 3.294
+  },
+  {
+   "mot": "je",
+   "debut": 3.294,
+   "fin": 3.554
+  },
+  {
+   "mot": "lui",
+   "debut": 3.554,
+   "fin": 3.714
+  },
+  {
+   "mot": "offre",
+   "debut": 3.714,
+   "fin": 3.934
+  },
+  {
+   "mot": "un",
+   "debut": 3.934,
+   "fin": 4.074
+  },
+  {
+   "mot": "toit.",
+   "debut": 4.074,
+   "fin": 4.251
+  },
+  {
+   "mot": "Un",
+   "debut": 4.368,
+   "fin": 4.528
+  },
+  {
+   "mot": "penthouse",
+   "debut": 4.528,
+   "fin": 4.928
+  },
+  {
+   "mot": "à",
+   "debut": 4.928,
+   "fin": 5.168
+  },
+  {
+   "mot": "Paris,",
+   "debut": 5.168,
+   "fin": 5.468
+  },
+  {
+   "mot": "rooftop",
+   "debut": 5.748,
+   "fin": 6.048
+  },
+  {
+   "mot": "de",
+   "debut": 6.048,
+   "fin": 6.388
+  },
+  {
+   "mot": "145",
+   "debut": 6.388,
+   "fin": 7.088
+  },
+  {
+   "mot": "mètres",
+   "debut": 7.088,
+   "fin": 7.468
+  },
+  {
+   "mot": "carrés",
+   "debut": 7.468,
+   "fin": 7.728
+  },
+  {
+   "mot": "avec",
+   "debut": 7.728,
+   "fin": 8.048
+  },
+  {
+   "mot": "piscine,",
+   "debut": 8.048,
+   "fin": 8.588
+  },
+  {
+   "mot": "15",
+   "debut": 8.768,
+   "fin": 8.988
+  },
+  {
+   "mot": "millions.",
+   "debut": 8.988,
+   "fin": 9.288
+  },
+  {
+   "mot": "Un",
+   "debut": 10.948,
+   "fin": 11.168
+  },
+  {
+   "mot": "château",
+   "debut": 11.168,
+   "fin": 11.488
+  },
+  {
+   "mot": "aux",
+   "debut": 11.488,
+   "fin": 11.628
+  },
+  {
+   "mot": "toitures",
+   "debut": 11.628,
+   "fin": 11.988
+  },
+  {
+   "mot": "monuments",
+   "debut": 11.988,
+   "fin": 12.388
+  },
+  {
+   "mot": "historiques,",
+   "debut": 12.388,
+   "fin": 13.148
+  },
+  {
+   "mot": "3",
+   "debut": 13.488,
+   "fin": 13.608
+  },
+  {
+   "mot": ",8",
+   "debut": 13.608,
+   "fin": 14.108
+  },
+  {
+   "mot": "millions.",
+   "debut": 14.108,
+   "fin": 14.448
+  },
+  {
+   "mot": "Pour",
+   "debut": 14.688,
+   "fin": 14.848
+  },
+  {
+   "mot": "ses",
+   "debut": 14.848,
+   "fin": 15.028
+  },
+  {
+   "mot": "chantiers,",
+   "debut": 15.028,
+   "fin": 15.448
+  },
+  {
+   "mot": "un",
+   "debut": 15.668,
+   "fin": 15.868
+  },
+  {
+   "mot": "Defender",
+   "debut": 15.868,
+   "fin": 16.328
+  },
+  {
+   "mot": "130,",
+   "debut": 16.328,
+   "fin": 16.788
+  },
+  {
+   "mot": "105",
+   "debut": 17.328,
+   "fin": 17.648
+  },
+  {
+   "mot": "400",
+   "debut": 17.648,
+   "fin": 18.328
+  },
+  {
+   "mot": "euros.",
+   "debut": 18.328,
+   "fin": 18.648
+  },
+  {
+   "mot": "Et",
+   "debut": 18.888,
+   "fin": 19.048
+  },
+  {
+   "mot": "un",
+   "debut": 19.048,
+   "fin": 19.188
+  },
+  {
+   "mot": "hélicoptère",
+   "debut": 19.188,
+   "fin": 19.768
+  },
+  {
+   "mot": "Airbus",
+   "debut": 19.768,
+   "fin": 20.248
+  },
+  {
+   "mot": "H130,",
+   "debut": 20.248,
+   "fin": 21.028
+  },
+  {
+   "mot": "3",
+   "debut": 21.508,
+   "fin": 21.708
+  },
+  {
+   "mot": ",3",
+   "debut": 21.708,
+   "fin": 22.248
+  },
+  {
+   "mot": "millions.",
+   "debut": 22.248,
+   "fin": 22.588
+  },
+  {
+   "mot": "Rooftop",
+   "debut": 22.908,
+   "fin": 23.308
+  },
+  {
+   "mot": "ou",
+   "debut": 23.308,
+   "fin": 23.488
+  },
+  {
+   "mot": "château",
+   "debut": 23.488,
+   "fin": 24.168
+  },
+  {
+   "mot": "?",
+   "debut": 24.168,
+   "fin": 24.308
+  },
+  {
+   "mot": "Lequel",
+   "debut": 24.308,
+   "fin": 24.548
+  },
+  {
+   "mot": "tu",
+   "debut": 24.548,
+   "fin": 24.708
+  },
+  {
+   "mot": "lui",
+   "debut": 24.708,
+   "fin": 24.888
+  },
+  {
+   "mot": "offres",
+   "debut": 24.888,
+   "fin": 26.068
+  },
+  {
+   "mot": "?",
+   "debut": 26.068,
+   "fin": 26.168
+  },
+  {
+   "mot": "Il",
+   "debut": 26.168,
+   "fin": 26.368
+  },
+  {
+   "mot": "reste",
+   "debut": 26.368,
+   "fin": 26.688
+  },
+  {
+   "mot": "119",
+   "debut": 26.688,
+   "fin": 27.328
+  },
+  {
+   "mot": ",7",
+   "debut": 27.328,
+   "fin": 27.868
+  },
+  {
+   "mot": "millions.",
+   "debut": 27.868,
+   "fin": 28.208
+  },
+  {
+   "mot": "Je",
+   "debut": 28.508,
+   "fin": 28.648
+  },
+  {
+   "mot": "les",
+   "debut": 28.648,
+   "fin": 28.828
+  },
+  {
+   "mot": "file",
+   "debut": 28.828,
+   "fin": 28.928
+  },
+  {
+   "mot": "à",
+   "debut": 28.928,
+   "fin": 29.088
+  },
+  {
+   "mot": "qui",
+   "debut": 29.088,
+   "fin": 29.248
+  },
+  {
+   "mot": "?",
+   "debut": 29.248,
+   "fin": 29.488
+  },
+  {
+   "mot": "Pour",
+   "debut": 29.488,
+   "fin": 29.708
+  },
+  {
+   "mot": "plus",
+   "debut": 29.708,
+   "fin": 29.908
+  },
+  {
+   "mot": "de",
+   "debut": 29.908,
+   "fin": 30.068
+  },
+  {
+   "mot": "millions",
+   "debut": 30.068,
+   "fin": 30.248
+  },
+  {
+   "mot": "à",
+   "debut": 30.248,
+   "fin": 30.428
+  },
+  {
+   "mot": "dépenser,",
+   "debut": 30.428,
+   "fin": 31.008
+  },
+  {
+   "mot": "abonne",
+   "debut": 31.268,
+   "fin": 31.428
+  },
+  {
+   "mot": "-toi",
+   "debut": 31.428,
+   "fin": 31.548
+  },
+  {
+   "mot": "!",
+   "debut": 31.548,
+   "fin": 31.768
+  }
+ ]
+}

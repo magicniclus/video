@@ -1,0 +1,363 @@
+{
+ "note": "Chaque plan est accroché à un mot de la voix.",
+ "fin": {
+  "sur": "abonne-toi",
+  "fin": true,
+  "dec": 0.35
+ },
+ "plans": [
+  {
+   "t": 0.0,
+   "scene": "montant",
+   "media": "rooftop-1.jpg",
+   "mv": [
+    0.45,
+    0.5,
+    1.0,
+    0.55,
+    0.5,
+    1.07
+   ],
+   "titre": "Accroche : la piscine du rooftop au-dessus de Paris + « 141 M€ »",
+   "credit": "Daniel Féau · Bien'ici"
+  },
+  {
+   "t": {
+    "sur": "Mon père"
+   },
+   "scene": "montant",
+   "media": "chateau-1.jpg",
+   "mv": [
+    0.17,
+    0.3,
+    1.12,
+    0.17,
+    0.25,
+    1.2
+   ],
+   "titre": "« Mon père est couvreur » : gros plan sur les toits d'ardoise et la tourelle",
+   "credit": "BARNES · Figaro Propriétés"
+  },
+  {
+   "t": {
+    "sur": "alors"
+   },
+   "scene": "montant",
+   "media": "rooftop-2.jpg",
+   "mv": [
+    0.4,
+    0.5,
+    1.0,
+    0.55,
+    0.5,
+    1.06
+   ],
+   "titre": "« Alors je lui offre un toit » : le rooftop, vue sur les toits de Paris",
+   "credit": "Daniel Féau · Bien'ici"
+  },
+  {
+   "t": {
+    "sur": "Un penthouse"
+   },
+   "media": "rooftop-3.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1.0,
+    0.6,
+    0.5,
+    1.06
+   ],
+   "titre": "1/4 : le penthouse, terrasse, étiquette 15 000 000 €",
+   "type": "produit",
+   "achat": 0,
+   "credit": "Daniel Féau · Bien'ici",
+   "prix_a": {
+    "sur": "15"
+   }
+  },
+  {
+   "t": {
+    "sur": "rooftop de"
+   },
+   "media": "rooftop-5.jpg",
+   "mv": [
+    0.55,
+    0.5,
+    1.08,
+    0.45,
+    0.5,
+    1.0
+   ],
+   "titre": "« Rooftop de 145 m² » : la terrasse végétalisée",
+   "type": "produit",
+   "achat": 0,
+   "credit": "Daniel Féau · Bien'ici"
+  },
+  {
+   "t": {
+    "sur": "avec piscine"
+   },
+   "media": "rooftop-1.jpg",
+   "mv": [
+    0.3,
+    0.55,
+    1.1,
+    0.35,
+    0.5,
+    1.0
+   ],
+   "titre": "« Avec piscine » : la piscine en gros plan",
+   "type": "produit",
+   "achat": 0,
+   "credit": "Daniel Féau · Bien'ici"
+  },
+  {
+   "t": {
+    "sur": "15 millions",
+    "fin": true,
+    "dec": 0.1
+   },
+   "scene": "duel",
+   "achat": 0,
+   "haut": "rooftop-1.jpg",
+   "bas": "passy-4.jpg",
+   "question": "Toi, lequel ?",
+   "gris_a": {
+    "sur": "15 millions",
+    "fin": true,
+    "dec": 0.85
+   },
+   "plein_a": {
+    "sur": "15 millions",
+    "fin": true,
+    "dec": 1.25
+   },
+   "titre": "Duel « Toi, lequel ? » : rooftop 8e 15 000 000 € / Passy 16e 9 950 000 € ; Passy se grise, le rooftop passe en plein écran"
+  },
+  {
+   "t": {
+    "sur": "Un château"
+   },
+   "media": "chateau-1.jpg",
+   "mv": [
+    0.83,
+    0.35,
+    1.05,
+    0.83,
+    0.3,
+    1.12
+   ],
+   "titre": "2/4 : le château, tourelle et toits d'ardoise, étiquette 3 800 000 € ; aperçu flouté de l'hélicoptère (relance)",
+   "type": "produit",
+   "achat": 1,
+   "credit": "BARNES · Figaro Propriétés",
+   "prix_a": {
+    "sur": "3,8"
+   },
+   "apercu": {
+    "media": "helico-1.jpg",
+    "de": {
+     "sur": "château",
+     "dec": 0.2
+    },
+    "a": {
+     "sur": "3,8 millions",
+     "fin": true,
+     "dec": 0.1
+    },
+    "texte": "Et plus haut ?"
+   }
+  },
+  {
+   "t": {
+    "sur": "toitures"
+   },
+   "media": "chateau-2.jpg",
+   "mv": [
+    0.17,
+    0.3,
+    1.15,
+    0.2,
+    0.4,
+    1.02
+   ],
+   "titre": "« Toitures monument historique » : les toits inscrits",
+   "type": "produit",
+   "achat": 1,
+   "credit": "BARNES · Figaro Propriétés"
+  },
+  {
+   "t": {
+    "sur": "3,8"
+   },
+   "media": "chateau-4.jpg",
+   "mv": [
+    0.2,
+    0.5,
+    1.0,
+    0.22,
+    0.5,
+    1.07
+   ],
+   "titre": "Vue aérienne : tours et toits d'ardoise",
+   "type": "produit",
+   "achat": 1,
+   "credit": "BARNES · Figaro Propriétés"
+  },
+  {
+   "t": {
+    "sur": "Pour ses chantiers"
+   },
+   "media": "defender-4.jpg",
+   "mv": [
+    0.75,
+    0.55,
+    1.0,
+    0.7,
+    0.55,
+    1.06
+   ],
+   "titre": "3/4 : le Defender 130 en forêt, étiquette 105 400 €",
+   "type": "produit",
+   "achat": 2,
+   "credit": "Land Rover France",
+   "prix_a": {
+    "sur": "105"
+   }
+  },
+  {
+   "t": {
+    "sur": "Defender"
+   },
+   "media": "defender-1.jpg",
+   "mv": [
+    0.55,
+    0.6,
+    1.0,
+    0.5,
+    0.6,
+    1.06
+   ],
+   "titre": "Le Defender 130 de trois quarts",
+   "type": "produit",
+   "achat": 2,
+   "credit": "Land Rover France"
+  },
+  {
+   "t": {
+    "sur": "105"
+   },
+   "media": "defender-3.jpg",
+   "mv": [
+    0.35,
+    0.6,
+    1.06,
+    0.4,
+    0.6,
+    1.0
+   ],
+   "titre": "Le Defender 130, profil",
+   "type": "produit",
+   "achat": 2,
+   "credit": "Land Rover France"
+  },
+  {
+   "t": {
+    "sur": "Et un hélicoptère"
+   },
+   "media": "helico-1.jpg",
+   "mv": [
+    0.5,
+    0.55,
+    1.0,
+    0.55,
+    0.55,
+    1.07
+   ],
+   "titre": "4/4 : l'Airbus H130 vert chêne, étiquette 3 300 000 €",
+   "type": "produit",
+   "achat": 3,
+   "credit": "HeliTrader",
+   "prix_a": {
+    "sur": "3,3"
+   }
+  },
+  {
+   "t": {
+    "sur": "Airbus"
+   },
+   "media": "helico-2.jpg",
+   "mv": [
+    0.3,
+    0.5,
+    1.08,
+    0.4,
+    0.5,
+    1.0
+   ],
+   "titre": "Le H130 de l'arrière, rotor et fenestron",
+   "type": "produit",
+   "achat": 3,
+   "credit": "HeliTrader"
+  },
+  {
+   "t": {
+    "sur": "3,3"
+   },
+   "media": "helico-4.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1.0,
+    0.5,
+    0.5,
+    1.06
+   ],
+   "titre": "L'intérieur cuir VIP",
+   "type": "produit",
+   "achat": 3,
+   "credit": "HeliTrader"
+  },
+  {
+   "t": {
+    "sur": "Rooftop ou"
+   },
+   "scene": "versus",
+   "vs": [
+    0,
+    1
+   ],
+   "haut": "rooftop-1.jpg",
+   "bas": "chateau-vs.jpg",
+   "question": "Rooftop ou château : lequel tu lui offres ?",
+   "titre": "Question : rooftop 15 000 000 € / château 3 800 000 €, « Rooftop ou château : lequel tu lui offres ? »"
+  },
+  {
+   "t": {
+    "sur": "Il reste"
+   },
+   "scene": "fin",
+   "media": "rooftop-1.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1.07,
+    0.45,
+    0.5,
+    1.0
+   ],
+   "titre": "Fin : le reste exact et la question ; « Abonne-toi » sur la dernière phrase (boucle vers l'ouverture)",
+   "abonnement": [
+    {
+     "sur": "Pour plus"
+    },
+    {
+     "sur": "abonne-toi",
+     "fin": true,
+     "dec": 0.3
+    }
+   ]
+  }
+ ]
+}

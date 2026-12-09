@@ -264,6 +264,24 @@ const Duel = ({tl, plan, f}) => {
   </AbsoluteFill>;
 };
 
+// Versus : deux achats déjà dans le panier, côte à côte, sous une question au spectateur (aucun n'est grisé)
+const Versus = ({tl, plan, f}) => {
+  const c = tl.marque.couleurs, s = spring({frame: f, fps: 30, config: {damping: 15}}), q = spring({frame: f - 5, fps: 30, config: {damping: 12, stiffness: 170}});
+  const bloc = (i, src, haut, dx) => { const a = tl.achats[i]; return <div style={{position: 'absolute', left: 0, right: 0, top: haut, height: 960, overflow: 'hidden', transform: `translateX(${(1 - s) * dx}px)`, background: '#000'}}>
+    <Img src={staticFile(src)} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: (plan.cadres || {})[i] || '50% 50%', transform: `scale(${1.02 + f * 0.0012})`}} />
+    <div style={{position: 'absolute', left: 0, top: haut === 0 ? 560 : 420, background: c.fond, borderLeft: `14px solid ${c.accent}`, padding: '12px 30px 14px', borderRadius: '0 20px 20px 0'}}>
+      <div style={{fontFamily: 'Inter', fontWeight: 700, fontSize: 40, color: c.texte}}>{a.court}</div>
+      <div style={{fontFamily: 'Anton', fontSize: 76, color: c.accent, lineHeight: 1.12}}>{px(a)}</div>
+    </div>
+  </div>; };
+  return <AbsoluteFill style={{background: c.fond}}>
+    {bloc(plan.vs[0], plan.haut, 0, -1080)}{bloc(plan.vs[1], plan.bas, 960, 1080)}
+    <div style={{position: 'absolute', left: 60, right: 60, top: 860, display: 'flex', justifyContent: 'center'}}>
+      <div style={{background: c.accent, color: c.fond, fontFamily: 'Anton', fontSize: 74, lineHeight: 1.08, textAlign: 'center', padding: '12px 44px 16px', borderRadius: 48, transform: `scale(${q}) rotate(-2deg)`, boxShadow: '0 10px 30px #0009'}}>{plan.question}</div>
+    </div>
+  </AbsoluteFill>;
+};
+
 // Ticket de caisse éclair : toutes les lignes, prix exacts, total
 const Ticket = ({tl, f}) => {
   const c = tl.marque.couleurs, s = spring({frame: f, fps: 30, config: {damping: 14, stiffness: 200}});
@@ -313,7 +331,7 @@ export const Panier = ({tl}) => {
   const c = tl.marque.couleurs;
   const abo = tl.plans.find((p) => p.abonnement);
   const planCourant = tl.plans.find((p) => frame >= p.de && frame < p.a) || tl.plans[tl.plans.length - 1];
-  const habillage = !['accroche', 'fin', 'montant', 'duel', 'ticket'].includes(planCourant.scene) || (planCourant.scene === 'duel' && planCourant.plein_a_f !== undefined && frame >= planCourant.gris_a_f);
+  const habillage = !['accroche', 'fin', 'montant', 'duel', 'ticket', 'versus'].includes(planCourant.scene) || (planCourant.scene === 'duel' && planCourant.plein_a_f !== undefined && frame >= planCourant.gris_a_f);
   const etapeCmp = planCourant.bien !== undefined ? planCourant.bien + 1 : 3;
   const stCache = planCourant.scene === 'trio' && frame < (planCourant.gris_a_f ?? planCourant.a);
   return <AbsoluteFill style={{backgroundColor: c.fond}}>
@@ -326,7 +344,7 @@ export const Panier = ({tl}) => {
     })}
     {habillage && <Compteur tl={tl} frame={frame} etape={tl.comparatif ? etapeCmp : planCourant.achat !== undefined ? planCourant.achat + 1 : tl.etapes.filter((e) => frame >= e.f).length} />}
     {abo && <Abonnement tl={tl} frame={frame} de={abo.abonnement[0]} a={abo.abonnement[1]} />}
-    {planCourant.scene !== 'fin' && planCourant.scene !== 'ticket' && !stCache && planCourant.scene !== 'duel' && <SousTitres tl={tl} frame={frame} />}
+    {planCourant.scene !== 'fin' && planCourant.scene !== 'ticket' && !stCache && planCourant.scene !== 'duel' && planCourant.scene !== 'versus' && <SousTitres tl={tl} frame={frame} />}
     <Audio src={staticFile(tl.voix)} />
   </AbsoluteFill>;
 };
@@ -338,6 +356,7 @@ const Plan = ({tl, plan, n}) => {
   if (plan.scene === 'fin') return <Fin tl={tl} f={f} plan={plan} />;
   if (plan.scene === 'montant') return <Montant tl={tl} plan={plan} f={f} n={n} />;
   if (plan.scene === 'duel') return <Duel tl={tl} plan={plan} f={f} />;
+  if (plan.scene === 'versus') return <Versus tl={tl} plan={plan} f={f} />;
   if (plan.scene === 'trio') return <Trio tl={tl} plan={plan} f={f} />;
   if (plan.scene === 'ticket') return <Ticket tl={tl} f={f} />;
   if (plan.scene === 'carton') return <Carton tl={tl} plan={plan} f={f} />;
