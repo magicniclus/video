@@ -368,3 +368,5 @@ Ces règles viennent des retours de Nicolas et priment sur les passages plus anc
 - « Change la marque » → modifie `brand.json`, régénère l'aperçu, ne touche pas aux épisodes déjà rendus.
 - « Publie » / vidéo validée → §13, publication Upload-Post à J+2, 12:00.
 - Plusieurs épisodes d'un coup : traite-les l'un après l'autre et fais un seul compte rendu groupé.
+### Format de pixels du MP4 (barre verte)
+Le rendu doit sortir en `yuv420p`, plage vidéo standard, `bt709` (`Config.setPixelFormat('yuv420p')` et `Config.setColorSpace('bt709')` dans `remotion.config.js`). Un MP4 en `yuvj420p` plage complète a affiché une barre verte en haut chez Nicolas (ép. 9), invisible à l'analyse des images. Vérifie avec `ffprobe -show_entries stream=pix_fmt,color_range,color_space` avant toute publication ; sinon réencode avec ffmpeg (`scale=in_range=full:out_range=tv:out_color_matrix=bt709,format=yuv420p`, `-colorspace bt709 -color_range tv`).
