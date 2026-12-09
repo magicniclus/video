@@ -112,7 +112,7 @@ reste_budget = round(P["budget"] - total, 2)  # ce qui reste du budget, quel que
 def eur_txt(v): e = int(v); c = round((v - e) * 100); return f"{e:,}".replace(",", "\u00a0") + (f",{c:02d}" if c else "") + "\u00a0€"
 if P.get("fin_exacte"): P["fin_ecran"] = ["Il reste", ("≈\u00a0" if any(a.get("approx") for a in achats) else "") + eur_txt(reste_budget), "Je les file à qui ?"]
 fin_texte = P.get("fin_ecran") or ["Il reste", parle(reste_budget) + ("" if reste_budget < 1_000_000 else "."), "Je les file à qui ?"]
-entree = next((d["a"] for d in out_plans if d.get("scene") in ("accroche", "montant")), 170) if "compteur" in P else 170
+entree = next((d["a"] for d in out_plans if d.get("scene") in ("accroche", "montant")), 170) if "compteur" in P else next((d["de"] for d in out_plans if d.get("achat") is not None or d.get("scene") == "duel"), 170)  # sans compteur explicite : il entre avec le premier achat, pas au milieu d'un plan
 tr = None
 if "repere_total" in P:  # repère d'échelle sur le total : valeur officielle de reperes.json, arrondi vers le bas
     R = json.load(open(os.path.join(os.path.dirname(ep), "..", "reperes.json")))[P["repere_total"]["cle"]]

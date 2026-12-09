@@ -125,7 +125,7 @@
   "sens": "descend",
   "libelle": "RESTE",
   "depart": 141899445,
-  "entree": 170
+  "entree": 131
  },
  "provisoire": false,
  "fin_question_f": 855,
@@ -269,12 +269,6 @@
    "achat": 1,
    "credit": "BARNES · Figaro Propriétés",
    "prix_a": 13.488,
-   "apercu": {
-    "media": "ep/009/sortie/medias/helico-1.jpg",
-    "de": 341,
-    "a": 436,
-    "texte": "Et plus haut ?"
-   },
    "de": 328,
    "a": 349,
    "prix_a_f": 405
@@ -290,10 +284,16 @@
     0.4,
     1.02
    ],
-   "titre": "« Toitures monument historique » : les toits inscrits",
+   "titre": "« Toitures monument historique » : les toits inscrits ; aperçu flouté de l'hélicoptère « Et plus haut ? » (relance)",
    "type": "produit",
    "achat": 1,
    "credit": "BARNES · Figaro Propriétés",
+   "apercu": {
+    "media": "ep/009/sortie/medias/helico-1.jpg",
+    "de": 353,
+    "a": 402,
+    "texte": "Et plus haut ?"
+   },
    "de": 349,
    "a": 405
   },
