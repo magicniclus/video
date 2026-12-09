@@ -2,9 +2,20 @@
   "plateforme": "youtube",
   "chaine": "@northofstudio",
   "outil": "Upload-Post (profil default)",
-  "job_id": "a214ab3969a34cbb9124ef38d913c79c",
-  "video_youtube": "https://www.youtube.com/watch?v=0CAIJAiMWa4",
+  "job_id": "c924cfbe62e24f90b1f0ebd5566ef9ae",
+  "video_youtube": "https://www.youtube.com/watch?v=hh5-xGmue7I",
   "mise_en_ligne": "2026-12-12T07:00:00+01:00",
   "mode": "envoyée le 2026-12-09, privée, publication programmée par YouTube (publishAt 2026-12-12T06:00:00Z), heure demandée par Nicolas : 7 h",
-  "champs": {"categoryId": "24", "privacyStatus": "private puis public le 12/12 à 7:00", "selfDeclaredMadeForKids": false, "containsSyntheticMedia": true, "defaultLanguage": "fr", "defaultAudioLanguage": "fr", "miniature": "miniature.png", "tags": 16, "first_comment": "à poster et épingler à la mise en ligne"}
+  "champs": {
+    "categoryId": "24",
+    "privacyStatus": "private puis public le 12/12 à 7:00",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "defaultLanguage": "fr",
+    "defaultAudioLanguage": "fr",
+    "miniature": "miniature.png",
+    "tags": 16,
+    "first_comment": "à poster et épingler à la mise en ligne"
+  },
+  "remplace": "0CAIJAiMWa4 (première version, supprimée le 2026-12-09 : aperçu flouté qui clignotait, compteur qui entrait au milieu d'un plan)"
 }
