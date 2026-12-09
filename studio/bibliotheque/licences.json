@@ -132,5 +132,19 @@
   "auteur": "vladalex94",
   "licence": "Licence Pexels",
   "recupere_le": "2026-12-07"
+ },
+ "clips/grece/mykonos-drone.mp4": {
+  "source": "Pexels",
+  "adresse": "https://www.pexels.com/video/38025485/",
+  "auteur": "K (@kelly)",
+  "licence": "Licence Pexels",
+  "recupere_le": "2026-12-09"
+ },
+ "clips/vignes/rangs-vignes-drone.mp4": {
+  "source": "Pexels",
+  "adresse": "https://www.pexels.com/video/18278705/",
+  "auteur": "Fernando Sánchez Aranguren",
+  "licence": "Licence Pexels",
+  "recupere_le": "2026-12-09"
  }
 }

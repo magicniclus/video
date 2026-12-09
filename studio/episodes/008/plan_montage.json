@@ -1,0 +1,348 @@
+{
+ "note": "Chaque plan est accroché à un mot de la voix.",
+ "fin": {
+  "sur": "abonne-toi",
+  "fin": true,
+  "dec": 0.35
+ },
+ "plans": [
+  {
+   "t": 0.0,
+   "media": "ile-2.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1.0,
+    0.5,
+    0.5,
+    1.07
+   ],
+   "titre": "Accroche : Argyronisos vue du ciel + « UNE ÎLE POUR MA MÈRE »",
+   "scene": "montant",
+   "credit": "Engel & Völkers"
+  },
+  {
+   "t": {
+    "sur": "Et ma mère"
+   },
+   "media": "clips/grece/mykonos-drone.mp4",
+   "mv": [
+    0.5,
+    0.5,
+    1,
+    0.5,
+    0.5,
+    1.05
+   ],
+   "titre": "« Et ma mère reçoit une île » : la mer Égée vue du ciel",
+   "scene": "montant",
+   "illustration": true
+  },
+  {
+   "t": {
+    "sur": "Son bijou"
+   },
+   "media": "saphir-2.jpg",
+   "mv": [
+    0.5,
+    0.7,
+    1.0,
+    0.5,
+    0.7,
+    1.08
+   ],
+   "titre": "1/4 : le saphir des Romanov, étiquette ≈ 4 400 000 €",
+   "type": "produit",
+   "achat": 0,
+   "credit": "Sotheby's",
+   "prix_a": {
+    "sur": "4,4"
+   }
+  },
+  {
+   "t": {
+    "sur": "presque"
+   },
+   "media": "saphir-1.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1.1,
+    0.5,
+    0.5,
+    1.0
+   ],
+   "titre": "« Presque 200 carats » : gros plan",
+   "type": "produit",
+   "achat": 0,
+   "credit": "Sotheby's"
+  },
+  {
+   "t": {
+    "sur": "Sa maison"
+   },
+   "media": "chateau-1.jpg",
+   "mv": [
+    0.4,
+    0.5,
+    1.0,
+    0.6,
+    0.5,
+    1.06
+   ],
+   "titre": "2/4 : le château, façade ; aperçu flouté de l'œuf (relance)",
+   "type": "produit",
+   "achat": 1,
+   "credit": "Bordeaux Sotheby's International Realty",
+   "prix_a": {
+    "sur": "9,8"
+   },
+   "apercu": {
+    "media": "oeuf-2.jpg",
+    "de": {
+     "sur": "château",
+     "dec": 0.2
+    },
+    "a": {
+     "sur": "9,8 millions",
+     "fin": true,
+     "dec": 0.1
+    },
+    "texte": "Pour la déco ?"
+   }
+  },
+  {
+   "t": {
+    "sur": "près de"
+   },
+   "media": "chateau-2.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1.08,
+    0.5,
+    0.5,
+    1.0
+   ],
+   "titre": "Vue aérienne : château et vignes",
+   "type": "produit",
+   "achat": 1,
+   "credit": "Bordeaux Sotheby's International Realty"
+  },
+  {
+   "t": {
+    "sur": "9,8"
+   },
+   "media": "chateau-4.jpg",
+   "mv": [
+    0.3,
+    0.5,
+    1.0,
+    0.5,
+    0.5,
+    1.05
+   ],
+   "titre": "L'orangerie",
+   "type": "produit",
+   "achat": 1,
+   "credit": "Bordeaux Sotheby's International Realty"
+  },
+  {
+   "t": {
+    "sur": "Son île"
+   },
+   "media": "ile-1.jpg",
+   "mv": [
+    0.55,
+    0.5,
+    1.0,
+    0.45,
+    0.5,
+    1.06
+   ],
+   "titre": "3/4 : Argyronisos, 35 M€ selon la presse",
+   "type": "produit",
+   "achat": 2,
+   "credit": "Engel & Völkers"
+  },
+  {
+   "t": {
+    "sur": "en Grèce"
+   },
+   "media": "clips/grece/mykonos-drone.mp4",
+   "mv": [
+    0.5,
+    0.5,
+    1.06,
+    0.5,
+    0.5,
+    1.0
+   ],
+   "titre": "« En Grèce » : mer Égée",
+   "type": "ambiance",
+   "illustration": true,
+   "achat": 2
+  },
+  {
+   "t": {
+    "sur": "35"
+   },
+   "media": "ile-3.jpg",
+   "mv": [
+    0.6,
+    0.5,
+    1.0,
+    0.5,
+    0.5,
+    1.06
+   ],
+   "titre": "Prix : 35 000 000 €",
+   "type": "produit",
+   "achat": 2,
+   "credit": "Engel & Völkers"
+  },
+  {
+   "t": {
+    "sur": "Ou celle-ci"
+   },
+   "media": "athanasios-1.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1.0,
+    0.5,
+    0.5,
+    1.08
+   ],
+   "titre": "« Ou celle-ci » : St. Athanasios, 2 200 000 €",
+   "type": "produit",
+   "credit": "Vladi Private Islands",
+   "etiquette_libre": {
+    "court": "St. Athanasios, golfe de Corinthe",
+    "prix": 2200000,
+    "detail": [
+     "1 ha · permis pour une maison"
+    ]
+   },
+   "achat": 2
+  },
+  {
+   "t": {
+    "sur": "Toi"
+   },
+   "scene": "duel",
+   "achat": 2,
+   "haut": "ile-2.jpg",
+   "bas": "athanasios-1.jpg",
+   "question": "Toi, laquelle ?",
+   "gris_a": {
+    "sur": "laquelle",
+    "fin": true,
+    "dec": 0.35
+   },
+   "plein_a": {
+    "sur": "laquelle",
+    "fin": true,
+    "dec": 0.8
+   },
+   "prix_a": {
+    "sur": "laquelle",
+    "fin": true,
+    "dec": 0.35
+   },
+   "titre": "Duel « Toi, laquelle ? » : les deux îles et leurs prix ; St. Athanasios se grise, Argyronisos passe en plein écran, compteur + 35 000 000 €"
+  },
+  {
+   "t": {
+    "sur": "Et pour"
+   },
+   "media": "oeuf-1.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1.0,
+    0.5,
+    0.5,
+    1.06
+   ],
+   "titre": "4/4 : l'œuf d'Hiver de Fabergé, étiquette ≈ 26 000 000 €",
+   "type": "produit",
+   "achat": 3,
+   "credit": "Christie's",
+   "prix_a": {
+    "sur": "26"
+   }
+  },
+  {
+   "t": {
+    "sur": "un œuf"
+   },
+   "media": "oeuf-2.jpg",
+   "mv": [
+    0.5,
+    0.45,
+    1.12,
+    0.5,
+    0.5,
+    1.0
+   ],
+   "titre": "Gros plan sur la coquille",
+   "type": "produit",
+   "achat": 3,
+   "credit": "Christie's"
+  },
+  {
+   "t": {
+    "sur": "26"
+   },
+   "media": "oeuf-3.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1.0,
+    0.5,
+    0.5,
+    1.05
+   ],
+   "titre": "L'œuf entier",
+   "type": "produit",
+   "achat": 3,
+   "credit": "Christie's"
+  },
+  {
+   "t": {
+    "sur": "26 millions",
+    "fin": true,
+    "dec": 0.15
+   },
+   "scene": "ticket",
+   "titre": "Ticket de caisse éclair : 4 lignes et le total"
+  },
+  {
+   "t": {
+    "sur": "Il reste"
+   },
+   "scene": "fin",
+   "media": "ile-2.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1.07,
+    0.5,
+    0.5,
+    1.0
+   ],
+   "titre": "Fin : le reste exact et la question ; « Abonne-toi » sur la dernière phrase (boucle vers l'ouverture)",
+   "abonnement": [
+    {
+     "sur": "Pour plus"
+    },
+    {
+     "sur": "abonne-toi",
+     "fin": true,
+     "dec": 0.3
+    }
+   ]
+  }
+ ]
+}

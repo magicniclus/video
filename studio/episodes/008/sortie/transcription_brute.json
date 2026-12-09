@@ -1,0 +1,776 @@
+{
+ "mots_reconnus": [
+  {
+   "mot": "141",
+   "debut": 0.0,
+   "fin": 0.86
+  },
+  {
+   "mot": "millions",
+   "debut": 0.86,
+   "fin": 1.1
+  },
+  {
+   "mot": "sur",
+   "debut": 1.1,
+   "fin": 1.36
+  },
+  {
+   "mot": "mon",
+   "debut": 1.36,
+   "fin": 1.54
+  },
+  {
+   "mot": "compte.",
+   "debut": 1.54,
+   "fin": 1.86
+  },
+  {
+   "mot": "Et",
+   "debut": 2.037,
+   "fin": 2.117
+  },
+  {
+   "mot": "ma",
+   "debut": 2.117,
+   "fin": 2.277
+  },
+  {
+   "mot": "mère",
+   "debut": 2.277,
+   "fin": 2.577
+  },
+  {
+   "mot": "reçoit",
+   "debut": 2.577,
+   "fin": 3.017
+  },
+  {
+   "mot": "une",
+   "debut": 3.017,
+   "fin": 3.217
+  },
+  {
+   "mot": "île.",
+   "debut": 3.217,
+   "fin": 3.495
+  },
+  {
+   "mot": "Son",
+   "debut": 3.675,
+   "fin": 3.815
+  },
+  {
+   "mot": "bijou,",
+   "debut": 3.815,
+   "fin": 4.198
+  },
+  {
+   "mot": "le",
+   "debut": 4.347,
+   "fin": 4.527
+  },
+  {
+   "mot": "Safir",
+   "debut": 4.527,
+   "fin": 4.967
+  },
+  {
+   "mot": "des",
+   "debut": 4.967,
+   "fin": 5.087
+  },
+  {
+   "mot": "Romanov,",
+   "debut": 5.087,
+   "fin": 5.527
+  },
+  {
+   "mot": "presque",
+   "debut": 5.887,
+   "fin": 6.207
+  },
+  {
+   "mot": "200",
+   "debut": 6.207,
+   "fin": 6.727
+  },
+  {
+   "mot": "carats.",
+   "debut": 6.727,
+   "fin": 7.147
+  },
+  {
+   "mot": "4",
+   "debut": 7.434,
+   "fin": 7.694
+  },
+  {
+   "mot": ",4",
+   "debut": 7.694,
+   "fin": 8.354
+  },
+  {
+   "mot": "millions.",
+   "debut": 8.354,
+   "fin": 8.714
+  },
+  {
+   "mot": "Sa",
+   "debut": 8.994,
+   "fin": 9.154
+  },
+  {
+   "mot": "maison,",
+   "debut": 9.154,
+   "fin": 9.474
+  },
+  {
+   "mot": "un",
+   "debut": 9.914,
+   "fin": 10.074
+  },
+  {
+   "mot": "château",
+   "debut": 10.074,
+   "fin": 10.434
+  },
+  {
+   "mot": "près",
+   "debut": 10.434,
+   "fin": 10.594
+  },
+  {
+   "mot": "de",
+   "debut": 10.594,
+   "fin": 10.774
+  },
+  {
+   "mot": "Bordeaux.",
+   "debut": 10.774,
+   "fin": 11.174
+  },
+  {
+   "mot": "9",
+   "debut": 11.474,
+   "fin": 11.674
+  },
+  {
+   "mot": ",8",
+   "debut": 11.674,
+   "fin": 12.214
+  },
+  {
+   "mot": "millions.",
+   "debut": 12.214,
+   "fin": 12.574
+  },
+  {
+   "mot": "Son",
+   "debut": 12.914,
+   "fin": 13.054
+  },
+  {
+   "mot": "île,",
+   "debut": 13.054,
+   "fin": 13.394
+  },
+  {
+   "mot": "en",
+   "debut": 13.474,
+   "fin": 13.694
+  },
+  {
+   "mot": "Grèce,",
+   "debut": 13.694,
+   "fin": 14.014
+  },
+  {
+   "mot": "35",
+   "debut": 14.394,
+   "fin": 14.714
+  },
+  {
+   "mot": "millions.",
+   "debut": 14.714,
+   "fin": 15.134
+  },
+  {
+   "mot": "Ou",
+   "debut": 15.437,
+   "fin": 15.557
+  },
+  {
+   "mot": "celle",
+   "debut": 15.557,
+   "fin": 15.757
+  },
+  {
+   "mot": "-ci,",
+   "debut": 15.757,
+   "fin": 16.017
+  },
+  {
+   "mot": "2",
+   "debut": 16.437,
+   "fin": 16.577
+  },
+  {
+   "mot": ",2",
+   "debut": 16.577,
+   "fin": 17.097
+  },
+  {
+   "mot": "millions.",
+   "debut": 17.097,
+   "fin": 17.457
+  },
+  {
+   "mot": "Toi,",
+   "debut": 17.697,
+   "fin": 18.037
+  },
+  {
+   "mot": "laquelle",
+   "debut": 18.197,
+   "fin": 18.377
+  },
+  {
+   "mot": "?",
+   "debut": 18.377,
+   "fin": 18.697
+  },
+  {
+   "mot": "Et",
+   "debut": 20.097,
+   "fin": 20.337
+  },
+  {
+   "mot": "pour",
+   "debut": 20.337,
+   "fin": 20.457
+  },
+  {
+   "mot": "la",
+   "debut": 20.457,
+   "fin": 20.617
+  },
+  {
+   "mot": "déco,",
+   "debut": 20.617,
+   "fin": 20.917
+  },
+  {
+   "mot": "un",
+   "debut": 21.297,
+   "fin": 21.457
+  },
+  {
+   "mot": "œuf",
+   "debut": 21.457,
+   "fin": 21.677
+  },
+  {
+   "mot": "fabergé.",
+   "debut": 21.677,
+   "fin": 22.237
+  },
+  {
+   "mot": "26",
+   "debut": 22.557,
+   "fin": 22.877
+  },
+  {
+   "mot": "millions.",
+   "debut": 22.877,
+   "fin": 23.217
+  },
+  {
+   "mot": "Il",
+   "debut": 24.077,
+   "fin": 24.237
+  },
+  {
+   "mot": "reste",
+   "debut": 24.237,
+   "fin": 24.637
+  },
+  {
+   "mot": "66",
+   "debut": 24.637,
+   "fin": 25.337
+  },
+  {
+   "mot": ",7",
+   "debut": 25.337,
+   "fin": 25.957
+  },
+  {
+   "mot": "millions.",
+   "debut": 25.957,
+   "fin": 26.297
+  },
+  {
+   "mot": "Je",
+   "debut": 26.637,
+   "fin": 26.717
+  },
+  {
+   "mot": "les",
+   "debut": 26.717,
+   "fin": 26.897
+  },
+  {
+   "mot": "file",
+   "debut": 26.897,
+   "fin": 26.997
+  },
+  {
+   "mot": "à",
+   "debut": 26.997,
+   "fin": 27.197
+  },
+  {
+   "mot": "qui",
+   "debut": 27.197,
+   "fin": 27.337
+  },
+  {
+   "mot": "?",
+   "debut": 27.337,
+   "fin": 27.648
+  },
+  {
+   "mot": "Pour",
+   "debut": 27.648,
+   "fin": 27.868
+  },
+  {
+   "mot": "plus",
+   "debut": 27.868,
+   "fin": 28.108
+  },
+  {
+   "mot": "de",
+   "debut": 28.108,
+   "fin": 28.288
+  },
+  {
+   "mot": "millions",
+   "debut": 28.288,
+   "fin": 28.468
+  },
+  {
+   "mot": "à",
+   "debut": 28.468,
+   "fin": 28.648
+  },
+  {
+   "mot": "dépenser,",
+   "debut": 28.648,
+   "fin": 29.208
+  },
+  {
+   "mot": "abonne",
+   "debut": 29.488,
+   "fin": 29.668
+  },
+  {
+   "mot": "-toi",
+   "debut": 29.668,
+   "fin": 29.828
+  },
+  {
+   "mot": "!",
+   "debut": 29.828,
+   "fin": 29.948
+  }
+ ],
+ "mots": [
+  {
+   "mot": "141",
+   "debut": 0.0,
+   "fin": 0.86
+  },
+  {
+   "mot": "millions",
+   "debut": 0.86,
+   "fin": 1.1
+  },
+  {
+   "mot": "sur",
+   "debut": 1.1,
+   "fin": 1.36
+  },
+  {
+   "mot": "mon",
+   "debut": 1.36,
+   "fin": 1.54
+  },
+  {
+   "mot": "compte.",
+   "debut": 1.54,
+   "fin": 1.86
+  },
+  {
+   "mot": "Et",
+   "debut": 2.037,
+   "fin": 2.117
+  },
+  {
+   "mot": "ma",
+   "debut": 2.117,
+   "fin": 2.277
+  },
+  {
+   "mot": "mère",
+   "debut": 2.277,
+   "fin": 2.577
+  },
+  {
+   "mot": "reçoit",
+   "debut": 2.577,
+   "fin": 3.017
+  },
+  {
+   "mot": "une",
+   "debut": 3.017,
+   "fin": 3.217
+  },
+  {
+   "mot": "île.",
+   "debut": 3.217,
+   "fin": 3.495
+  },
+  {
+   "mot": "Son",
+   "debut": 3.675,
+   "fin": 3.815
+  },
+  {
+   "mot": "bijou,",
+   "debut": 3.815,
+   "fin": 4.198
+  },
+  {
+   "mot": "le",
+   "debut": 4.347,
+   "fin": 4.527
+  },
+  {
+   "mot": "Safir",
+   "debut": 4.527,
+   "fin": 4.967
+  },
+  {
+   "mot": "des",
+   "debut": 4.967,
+   "fin": 5.087
+  },
+  {
+   "mot": "Romanov,",
+   "debut": 5.087,
+   "fin": 5.527
+  },
+  {
+   "mot": "presque",
+   "debut": 5.887,
+   "fin": 6.207
+  },
+  {
+   "mot": "200",
+   "debut": 6.207,
+   "fin": 6.727
+  },
+  {
+   "mot": "carats.",
+   "debut": 6.727,
+   "fin": 7.147
+  },
+  {
+   "mot": "4",
+   "debut": 7.434,
+   "fin": 7.694
+  },
+  {
+   "mot": ",4",
+   "debut": 7.694,
+   "fin": 8.354
+  },
+  {
+   "mot": "millions.",
+   "debut": 8.354,
+   "fin": 8.714
+  },
+  {
+   "mot": "Sa",
+   "debut": 8.994,
+   "fin": 9.154
+  },
+  {
+   "mot": "maison,",
+   "debut": 9.154,
+   "fin": 9.474
+  },
+  {
+   "mot": "un",
+   "debut": 9.914,
+   "fin": 10.074
+  },
+  {
+   "mot": "château",
+   "debut": 10.074,
+   "fin": 10.434
+  },
+  {
+   "mot": "près",
+   "debut": 10.434,
+   "fin": 10.594
+  },
+  {
+   "mot": "de",
+   "debut": 10.594,
+   "fin": 10.774
+  },
+  {
+   "mot": "Bordeaux.",
+   "debut": 10.774,
+   "fin": 11.174
+  },
+  {
+   "mot": "9",
+   "debut": 11.474,
+   "fin": 11.674
+  },
+  {
+   "mot": ",8",
+   "debut": 11.674,
+   "fin": 12.214
+  },
+  {
+   "mot": "millions.",
+   "debut": 12.214,
+   "fin": 12.574
+  },
+  {
+   "mot": "Son",
+   "debut": 12.914,
+   "fin": 13.054
+  },
+  {
+   "mot": "île,",
+   "debut": 13.054,
+   "fin": 13.394
+  },
+  {
+   "mot": "en",
+   "debut": 13.474,
+   "fin": 13.694
+  },
+  {
+   "mot": "Grèce,",
+   "debut": 13.694,
+   "fin": 14.014
+  },
+  {
+   "mot": "35",
+   "debut": 14.394,
+   "fin": 14.714
+  },
+  {
+   "mot": "millions.",
+   "debut": 14.714,
+   "fin": 15.134
+  },
+  {
+   "mot": "Ou",
+   "debut": 15.437,
+   "fin": 15.557
+  },
+  {
+   "mot": "celle",
+   "debut": 15.557,
+   "fin": 15.757
+  },
+  {
+   "mot": "-ci,",
+   "debut": 15.757,
+   "fin": 16.017
+  },
+  {
+   "mot": "2",
+   "debut": 16.437,
+   "fin": 16.577
+  },
+  {
+   "mot": ",2",
+   "debut": 16.577,
+   "fin": 17.097
+  },
+  {
+   "mot": "millions.",
+   "debut": 17.097,
+   "fin": 17.457
+  },
+  {
+   "mot": "Toi,",
+   "debut": 17.697,
+   "fin": 18.037
+  },
+  {
+   "mot": "laquelle",
+   "debut": 18.197,
+   "fin": 18.377
+  },
+  {
+   "mot": "?",
+   "debut": 18.377,
+   "fin": 18.697
+  },
+  {
+   "mot": "Et",
+   "debut": 20.097,
+   "fin": 20.337
+  },
+  {
+   "mot": "pour",
+   "debut": 20.337,
+   "fin": 20.457
+  },
+  {
+   "mot": "la",
+   "debut": 20.457,
+   "fin": 20.617
+  },
+  {
+   "mot": "déco,",
+   "debut": 20.617,
+   "fin": 20.917
+  },
+  {
+   "mot": "un",
+   "debut": 21.297,
+   "fin": 21.457
+  },
+  {
+   "mot": "œuf",
+   "debut": 21.457,
+   "fin": 21.677
+  },
+  {
+   "mot": "fabergé.",
+   "debut": 21.677,
+   "fin": 22.237
+  },
+  {
+   "mot": "26",
+   "debut": 22.557,
+   "fin": 22.877
+  },
+  {
+   "mot": "millions.",
+   "debut": 22.877,
+   "fin": 23.217
+  },
+  {
+   "mot": "Il",
+   "debut": 24.077,
+   "fin": 24.237
+  },
+  {
+   "mot": "reste",
+   "debut": 24.237,
+   "fin": 24.637
+  },
+  {
+   "mot": "66",
+   "debut": 24.637,
+   "fin": 25.337
+  },
+  {
+   "mot": ",7",
+   "debut": 25.337,
+   "fin": 25.957
+  },
+  {
+   "mot": "millions.",
+   "debut": 25.957,
+   "fin": 26.297
+  },
+  {
+   "mot": "Je",
+   "debut": 26.637,
+   "fin": 26.717
+  },
+  {
+   "mot": "les",
+   "debut": 26.717,
+   "fin": 26.897
+  },
+  {
+   "mot": "file",
+   "debut": 26.897,
+   "fin": 26.997
+  },
+  {
+   "mot": "à",
+   "debut": 26.997,
+   "fin": 27.197
+  },
+  {
+   "mot": "qui",
+   "debut": 27.197,
+   "fin": 27.337
+  },
+  {
+   "mot": "?",
+   "debut": 27.337,
+   "fin": 27.648
+  },
+  {
+   "mot": "Pour",
+   "debut": 27.648,
+   "fin": 27.868
+  },
+  {
+   "mot": "plus",
+   "debut": 27.868,
+   "fin": 28.108
+  },
+  {
+   "mot": "de",
+   "debut": 28.108,
+   "fin": 28.288
+  },
+  {
+   "mot": "millions",
+   "debut": 28.288,
+   "fin": 28.468
+  },
+  {
+   "mot": "à",
+   "debut": 28.468,
+   "fin": 28.648
+  },
+  {
+   "mot": "dépenser,",
+   "debut": 28.648,
+   "fin": 29.208
+  },
+  {
+   "mot": "abonne",
+   "debut": 29.488,
+   "fin": 29.668
+  },
+  {
+   "mot": "-toi",
+   "debut": 29.668,
+   "fin": 29.828
+  },
+  {
+   "mot": "!",
+   "debut": 29.828,
+   "fin": 29.948
+  }
+ ]
+}

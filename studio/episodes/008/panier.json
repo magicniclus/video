@@ -1,0 +1,128 @@
+{
+ "numero": 8,
+ "titre": "141 millions : j'offre une île entière à ma mère (et un œuf à 26 millions)",
+ "personne": null,
+ "budget": 141899445,
+ "devise": "EUR",
+ "contexte": "Cadre fictif. Base réelle : EuroMillions du 10 novembre 2026, gain de 141 899 445 €. Prix et sources : sourcing.md (relevés du 9 décembre 2026).",
+ "compteur": {
+  "sens": "monte",
+  "libelle": "OFFERT",
+  "depart": 0
+ },
+ "affichage": {
+  "sources": true,
+  "mention_illustration": true,
+  "numero_panier": false,
+  "prix_immediat": true
+ },
+ "accroche_ecran": {
+  "texte": "UNE ÎLE POUR MA MÈRE",
+  "taille": 168,
+  "surtitre": "EUROMILLIONS · 10 NOVEMBRE 2026",
+  "detail": "141 899 445 €"
+ },
+ "fin_question": {
+  "sur": "Je les"
+ },
+ "fin_exacte": true,
+ "ticket_titre": "CADEAUX",
+ "duel": {
+  "achat": 2,
+  "choix": {
+   "court": "Argyronisos, mer Égée",
+   "prix": 35000000,
+   "mention": "Prix selon la presse"
+  },
+  "autre": {
+   "nom": "St. Athanasios, golfe de Corinthe",
+   "court": "St. Athanasios, golfe de Corinthe",
+   "prix": 2200000,
+   "mention": "1 ha · Vladi Private Islands",
+   "image": "athanasios-1.jpg",
+   "source": "https://www.vladi-private-islands.de/en/islands-for-sale/for-sale/europe-mediterranean/greece/st-athanasios-island"
+  }
+ },
+ "achats": [
+  {
+   "nom": "Saphir des Romanov, 197,80 carats (Sotheby's Genève, 11 novembre 2026, 4,1 millions de CHF)",
+   "court": "Saphir des Romanov, 197,80 ct",
+   "detail": [
+    "4,1 M CHF · dépêche Belga, 12 nov. 2026"
+   ],
+   "prix": 4400000,
+   "approx": true,
+   "categorie": "bijou",
+   "mots_cles": [
+    "bijou",
+    "saphir"
+   ],
+   "images": [
+    "saphir-1.jpg",
+    "saphir-2.jpg"
+   ],
+   "source": "https://www.dhnet.be/dernieres-depeches/2026/11/12/un-saphir-romanov-surpasse-les-estimations-lors-de-sa-vente-a-geneve-56ZHTYGMAVFQLPFL3CVPXZNVGY/",
+   "sponsorise": false
+  },
+  {
+   "nom": "Château-hôtel historique et vignoble près de Bordeaux, 28 chambres, 16 ha (Bordeaux Sotheby's International Realty, réf. BO1-849)",
+   "court": "Château-hôtel près de Bordeaux",
+   "detail": [
+    "28 chambres · 16 ha dont 11 de vignes"
+   ],
+   "prix": 9800000,
+   "categorie": "maison",
+   "mots_cles": [
+    "maison",
+    "château"
+   ],
+   "images": [
+    "chateau-1.jpg",
+    "chateau-2.jpg",
+    "chateau-4.jpg"
+   ],
+   "source": "https://www.sothebysrealty-france.com/fr/immobilier-luxe/ref-bo1-849/vente-propriete-viticole-bordeaux-40-pieces-28-chambres-33000/",
+   "sponsorise": false
+  },
+  {
+   "nom": "Île d'Argyronisos, mer Égée, 21 ha (Engel & Völkers, prix sur demande ; 35 M€ selon la presse)",
+   "court": "Argyronisos, mer Égée",
+   "detail": [
+    "21 ha · prix selon la presse"
+   ],
+   "prix": 35000000,
+   "categorie": "ile",
+   "mots_cles": [
+    "île"
+   ],
+   "images": [
+    "ile-1.jpg",
+    "ile-2.jpg",
+    "ile-3.jpg"
+   ],
+   "source": "https://www.engelvoelkers.com/gr/en/exposes/d1b27443-aec1-520f-8a82-b7a9d87e7155",
+   "sponsorise": false
+  },
+  {
+   "nom": "Œuf d'Hiver de Fabergé, 1913 (Christie's Londres, 2 décembre 2025, 22 895 000 £)",
+   "court": "Œuf d'Hiver de Fabergé",
+   "detail": [
+    "22,9 M£ · dépêche AFP, 2 déc. 2025"
+   ],
+   "prix": 26000000,
+   "approx": true,
+   "categorie": "objet",
+   "mots_cles": [
+    "œuf",
+    "déco"
+   ],
+   "images": [
+    "oeuf-1.jpg",
+    "oeuf-2.jpg",
+    "oeuf-3.jpg"
+   ],
+   "source": "https://www.dhnet.be/dernieres-depeches/2025/12/02/loeuf-dhiver-faberge-aux-encheres-record-de-prix-attendu-NLVNEKWQGRA4HCJAWRV4CZ3XJQ/",
+   "sponsorise": false
+  }
+ ]
+}

@@ -1,0 +1,845 @@
+{
+ "fps": 30,
+ "ticket_titre": "CADEAUX",
+ "comparatif": null,
+ "duel": {
+  "achat": 2,
+  "choix": {
+   "court": "Argyronisos, mer Égée",
+   "prix": 35000000,
+   "mention": "Prix selon la presse"
+  },
+  "autre": {
+   "nom": "St. Athanasios, golfe de Corinthe",
+   "court": "St. Athanasios, golfe de Corinthe",
+   "prix": 2200000,
+   "mention": "1 ha · Vladi Private Islands",
+   "image": "athanasios-1.jpg",
+   "source": "https://www.vladi-private-islands.de/en/islands-for-sale/for-sale/europe-mediterranean/greece/st-athanasios-island"
+  }
+ },
+ "ticket_repere": null,
+ "largeur": 1080,
+ "hauteur": 1920,
+ "duree": 905,
+ "marque": {
+  "nom_chaine": "North of Studio",
+  "phrase_ouverture": "",
+  "phrase_fin": "Il reste {reste}. Je les file à qui ?",
+  "couleurs": {
+   "fond": "#0B0B0C",
+   "texte": "#FFFFFF",
+   "accent": "#D4AF37",
+   "depense": "#E5484D"
+  },
+  "police_titres": "Anton",
+  "police_texte": "Inter",
+  "logo": null,
+  "affichage": {
+   "sources": true,
+   "mention_illustration": true,
+   "numero_panier": false,
+   "prix_immediat": true
+  }
+ },
+ "numero": 8,
+ "budget": 141899445,
+ "achats": [
+  {
+   "nom": "Saphir des Romanov, 197,80 carats (Sotheby's Genève, 11 novembre 2026, 4,1 millions de CHF)",
+   "prix": 4400000,
+   "court": "Saphir des Romanov, 197,80 ct",
+   "detail": [
+    "4,1 M CHF · dépêche Belga, 12 nov. 2026"
+   ],
+   "approx": true
+  },
+  {
+   "nom": "Château-hôtel historique et vignoble près de Bordeaux, 28 chambres, 16 ha (Bordeaux Sotheby's International Realty, réf. BO1-849)",
+   "prix": 9800000,
+   "court": "Château-hôtel près de Bordeaux",
+   "detail": [
+    "28 chambres · 16 ha dont 11 de vignes"
+   ]
+  },
+  {
+   "nom": "Île d'Argyronisos, mer Égée, 21 ha (Engel & Völkers, prix sur demande ; 35 M€ selon la presse)",
+   "prix": 35000000,
+   "court": "Argyronisos, mer Égée",
+   "detail": [
+    "21 ha · prix selon la presse"
+   ]
+  },
+  {
+   "nom": "Œuf d'Hiver de Fabergé, 1913 (Christie's Londres, 2 décembre 2025, 22 895 000 £)",
+   "prix": 26000000,
+   "court": "Œuf d'Hiver de Fabergé",
+   "detail": [
+    "22,9 M£ · dépêche AFP, 2 déc. 2025"
+   ],
+   "approx": true
+  }
+ ],
+ "nb": 4,
+ "etapes": [
+  {
+   "achat": 0,
+   "f": 223,
+   "avant": 0,
+   "apres": 4400000,
+   "prix": 4400000
+  },
+  {
+   "achat": 1,
+   "f": 344,
+   "avant": 4400000,
+   "apres": 14200000,
+   "prix": 9800000
+  },
+  {
+   "achat": 2,
+   "f": 571,
+   "avant": 14200000,
+   "apres": 49200000,
+   "prix": 35000000
+  },
+  {
+   "achat": 3,
+   "f": 677,
+   "avant": 49200000,
+   "apres": 75200000,
+   "prix": 26000000
+  }
+ ],
+ "reste": 66699445,
+ "reste_parle": "66 millions",
+ "accroche": {
+  "texte": "UNE ÎLE POUR MA MÈRE",
+  "taille": 168,
+  "surtitre": "EUROMILLIONS · 10 NOVEMBRE 2026",
+  "detail": "141 899 445 €"
+ },
+ "fin_texte": [
+  "Il reste",
+  "≈ 66 699 445 €",
+  "Je les file à qui ?"
+ ],
+ "compteur": {
+  "sens": "monte",
+  "libelle": "OFFERT",
+  "depart": 0,
+  "entree": 61
+ },
+ "provisoire": false,
+ "fin_question_f": 799,
+ "voix": "ep/008/sortie/voix.wav",
+ "plans": [
+  {
+   "t": 0.0,
+   "media": "ep/008/sortie/medias/ile-2.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1.0,
+    0.5,
+    0.5,
+    1.07
+   ],
+   "titre": "Accroche : Argyronisos vue du ciel + « UNE ÎLE POUR MA MÈRE »",
+   "scene": "montant",
+   "credit": "Engel & Völkers",
+   "de": 0,
+   "a": 61
+  },
+  {
+   "t": 2.037,
+   "media": "clips/grece/mykonos-drone.mp4",
+   "mv": [
+    0.5,
+    0.5,
+    1,
+    0.5,
+    0.5,
+    1.05
+   ],
+   "titre": "« Et ma mère reçoit une île » : la mer Égée vue du ciel",
+   "scene": "montant",
+   "illustration": true,
+   "de": 61,
+   "a": 110
+  },
+  {
+   "t": 3.675,
+   "media": "ep/008/sortie/medias/saphir-2.jpg",
+   "mv": [
+    0.5,
+    0.7,
+    1.0,
+    0.5,
+    0.7,
+    1.08
+   ],
+   "titre": "1/4 : le saphir des Romanov, étiquette ≈ 4 400 000 €",
+   "type": "produit",
+   "achat": 0,
+   "credit": "Sotheby's",
+   "prix_a": 7.434,
+   "de": 110,
+   "a": 177,
+   "prix_a_f": 223
+  },
+  {
+   "t": 5.887,
+   "media": "ep/008/sortie/medias/saphir-1.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1.1,
+    0.5,
+    0.5,
+    1.0
+   ],
+   "titre": "« Presque 200 carats » : gros plan",
+   "type": "produit",
+   "achat": 0,
+   "credit": "Sotheby's",
+   "de": 177,
+   "a": 270
+  },
+  {
+   "t": 8.994,
+   "media": "ep/008/sortie/medias/chateau-1.jpg",
+   "mv": [
+    0.4,
+    0.5,
+    1.0,
+    0.6,
+    0.5,
+    1.06
+   ],
+   "titre": "2/4 : le château, façade ; aperçu flouté de l'œuf (relance)",
+   "type": "produit",
+   "achat": 1,
+   "credit": "Bordeaux Sotheby's International Realty",
+   "prix_a": 11.474,
+   "apercu": {
+    "media": "ep/008/sortie/medias/oeuf-2.jpg",
+    "de": 308,
+    "a": 380,
+    "texte": "Pour la déco ?"
+   },
+   "de": 270,
+   "a": 313,
+   "prix_a_f": 344
+  },
+  {
+   "t": 10.434,
+   "media": "ep/008/sortie/medias/chateau-2.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1.08,
+    0.5,
+    0.5,
+    1.0
+   ],
+   "titre": "Vue aérienne : château et vignes",
+   "type": "produit",
+   "achat": 1,
+   "credit": "Bordeaux Sotheby's International Realty",
+   "de": 313,
+   "a": 344
+  },
+  {
+   "t": 11.474,
+   "media": "ep/008/sortie/medias/chateau-4.jpg",
+   "mv": [
+    0.3,
+    0.5,
+    1.0,
+    0.5,
+    0.5,
+    1.05
+   ],
+   "titre": "L'orangerie",
+   "type": "produit",
+   "achat": 1,
+   "credit": "Bordeaux Sotheby's International Realty",
+   "de": 344,
+   "a": 387
+  },
+  {
+   "t": 12.914,
+   "media": "ep/008/sortie/medias/ile-1.jpg",
+   "mv": [
+    0.55,
+    0.5,
+    1.0,
+    0.45,
+    0.5,
+    1.06
+   ],
+   "titre": "3/4 : Argyronisos, 35 M€ selon la presse",
+   "type": "produit",
+   "achat": 2,
+   "credit": "Engel & Völkers",
+   "de": 387,
+   "a": 404
+  },
+  {
+   "t": 13.474,
+   "media": "clips/grece/mykonos-drone.mp4",
+   "mv": [
+    0.5,
+    0.5,
+    1.06,
+    0.5,
+    0.5,
+    1.0
+   ],
+   "titre": "« En Grèce » : mer Égée",
+   "type": "ambiance",
+   "illustration": true,
+   "achat": 2,
+   "de": 404,
+   "a": 432
+  },
+  {
+   "t": 14.394,
+   "media": "ep/008/sortie/medias/ile-3.jpg",
+   "mv": [
+    0.6,
+    0.5,
+    1.0,
+    0.5,
+    0.5,
+    1.06
+   ],
+   "titre": "Prix : 35 000 000 €",
+   "type": "produit",
+   "achat": 2,
+   "credit": "Engel & Völkers",
+   "de": 432,
+   "a": 463
+  },
+  {
+   "t": 15.437,
+   "media": "ep/008/sortie/medias/athanasios-1.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1.0,
+    0.5,
+    0.5,
+    1.08
+   ],
+   "titre": "« Ou celle-ci » : St. Athanasios, 2 200 000 €",
+   "type": "produit",
+   "credit": "Vladi Private Islands",
+   "etiquette_libre": {
+    "court": "St. Athanasios, golfe de Corinthe",
+    "prix": 2200000,
+    "detail": [
+     "1 ha · permis pour une maison"
+    ]
+   },
+   "achat": 2,
+   "de": 463,
+   "a": 531
+  },
+  {
+   "t": 17.697,
+   "scene": "duel",
+   "achat": 2,
+   "haut": "ep/008/sortie/medias/ile-2.jpg",
+   "bas": "ep/008/sortie/medias/athanasios-1.jpg",
+   "question": "Toi, laquelle ?",
+   "gris_a": 19.047,
+   "plein_a": 19.497,
+   "prix_a": 19.047,
+   "titre": "Duel « Toi, laquelle ? » : les deux îles et leurs prix ; St. Athanasios se grise, Argyronisos passe en plein écran, compteur + 35 000 000 €",
+   "de": 531,
+   "a": 603,
+   "gris_a_f": 571,
+   "plein_a_f": 585,
+   "prix_a_f": 571
+  },
+  {
+   "t": 20.097,
+   "media": "ep/008/sortie/medias/oeuf-1.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1.0,
+    0.5,
+    0.5,
+    1.06
+   ],
+   "titre": "4/4 : l'œuf d'Hiver de Fabergé, étiquette ≈ 26 000 000 €",
+   "type": "produit",
+   "achat": 3,
+   "credit": "Christie's",
+   "prix_a": 22.557,
+   "de": 603,
+   "a": 639,
+   "prix_a_f": 677
+  },
+  {
+   "t": 21.297,
+   "media": "ep/008/sortie/medias/oeuf-2.jpg",
+   "mv": [
+    0.5,
+    0.45,
+    1.12,
+    0.5,
+    0.5,
+    1.0
+   ],
+   "titre": "Gros plan sur la coquille",
+   "type": "produit",
+   "achat": 3,
+   "credit": "Christie's",
+   "de": 639,
+   "a": 677
+  },
+  {
+   "t": 22.557,
+   "media": "ep/008/sortie/medias/oeuf-3.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1.0,
+    0.5,
+    0.5,
+    1.05
+   ],
+   "titre": "L'œuf entier",
+   "type": "produit",
+   "achat": 3,
+   "credit": "Christie's",
+   "de": 677,
+   "a": 701
+  },
+  {
+   "t": 23.367,
+   "scene": "ticket",
+   "titre": "Ticket de caisse éclair : 4 lignes et le total",
+   "de": 701,
+   "a": 722
+  },
+  {
+   "t": 24.077,
+   "scene": "fin",
+   "media": "ep/008/sortie/medias/ile-2.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1.07,
+    0.5,
+    0.5,
+    1.0
+   ],
+   "titre": "Fin : le reste exact et la question ; « Abonne-toi » sur la dernière phrase (boucle vers l'ouverture)",
+   "abonnement": [
+    829,
+    904
+   ],
+   "de": 722,
+   "a": 905
+  }
+ ],
+ "sous_titres": [
+  {
+   "de": 0,
+   "a": 60,
+   "mots": [
+    {
+     "m": "141",
+     "de": 0
+    },
+    {
+     "m": "millions",
+     "de": 26
+    },
+    {
+     "m": "sur",
+     "de": 33
+    },
+    {
+     "m": "mon",
+     "de": 41
+    },
+    {
+     "m": "compte.",
+     "de": 46
+    }
+   ]
+  },
+  {
+   "de": 61,
+   "a": 97,
+   "mots": [
+    {
+     "m": "Et",
+     "de": 61
+    },
+    {
+     "m": "ma",
+     "de": 64
+    },
+    {
+     "m": "mère",
+     "de": 68
+    },
+    {
+     "m": "reçoit",
+     "de": 77
+    },
+    {
+     "m": "une",
+     "de": 91
+    }
+   ]
+  },
+  {
+   "de": 97,
+   "a": 109,
+   "mots": [
+    {
+     "m": "île.",
+     "de": 97
+    }
+   ]
+  },
+  {
+   "de": 110,
+   "a": 153,
+   "mots": [
+    {
+     "m": "Son",
+     "de": 110
+    },
+    {
+     "m": "bijou :",
+     "de": 114
+    },
+    {
+     "m": "le",
+     "de": 130
+    },
+    {
+     "m": "saphir",
+     "de": 136
+    },
+    {
+     "m": "des",
+     "de": 149
+    }
+   ]
+  },
+  {
+   "de": 153,
+   "a": 222,
+   "mots": [
+    {
+     "m": "Romanov,",
+     "de": 153
+    },
+    {
+     "m": "presque",
+     "de": 177
+    },
+    {
+     "m": "200",
+     "de": 186
+    },
+    {
+     "m": "carats.",
+     "de": 202
+    }
+   ]
+  },
+  {
+   "de": 223,
+   "a": 269,
+   "mots": [
+    {
+     "m": "4,4",
+     "de": 223
+    },
+    {
+     "m": "millions.",
+     "de": 251
+    }
+   ]
+  },
+  {
+   "de": 270,
+   "a": 318,
+   "mots": [
+    {
+     "m": "Sa",
+     "de": 270
+    },
+    {
+     "m": "maison :",
+     "de": 275
+    },
+    {
+     "m": "un",
+     "de": 297
+    },
+    {
+     "m": "château",
+     "de": 302
+    },
+    {
+     "m": "près",
+     "de": 313
+    }
+   ]
+  },
+  {
+   "de": 318,
+   "a": 343,
+   "mots": [
+    {
+     "m": "de",
+     "de": 318
+    },
+    {
+     "m": "Bordeaux.",
+     "de": 323
+    }
+   ]
+  },
+  {
+   "de": 344,
+   "a": 386,
+   "mots": [
+    {
+     "m": "9,8",
+     "de": 344
+    },
+    {
+     "m": "millions.",
+     "de": 366
+    }
+   ]
+  },
+  {
+   "de": 387,
+   "a": 441,
+   "mots": [
+    {
+     "m": "Son",
+     "de": 387
+    },
+    {
+     "m": "île,",
+     "de": 392
+    },
+    {
+     "m": "en",
+     "de": 404
+    },
+    {
+     "m": "Grèce :",
+     "de": 411
+    },
+    {
+     "m": "35",
+     "de": 432
+    }
+   ]
+  },
+  {
+   "de": 441,
+   "a": 462,
+   "mots": [
+    {
+     "m": "millions.",
+     "de": 441
+    }
+   ]
+  },
+  {
+   "de": 463,
+   "a": 530,
+   "mots": [
+    {
+     "m": "Ou",
+     "de": 463
+    },
+    {
+     "m": "celle-ci :",
+     "de": 467
+    },
+    {
+     "m": "2,2",
+     "de": 493
+    },
+    {
+     "m": "millions.",
+     "de": 513
+    }
+   ]
+  },
+  {
+   "de": 531,
+   "a": 602,
+   "mots": [
+    {
+     "m": "Toi,",
+     "de": 531
+    },
+    {
+     "m": "laquelle ?",
+     "de": 546
+    }
+   ]
+  },
+  {
+   "de": 603,
+   "a": 644,
+   "mots": [
+    {
+     "m": "Et",
+     "de": 603
+    },
+    {
+     "m": "pour",
+     "de": 610
+    },
+    {
+     "m": "la",
+     "de": 614
+    },
+    {
+     "m": "déco :",
+     "de": 619
+    },
+    {
+     "m": "un",
+     "de": 639
+    }
+   ]
+  },
+  {
+   "de": 644,
+   "a": 676,
+   "mots": [
+    {
+     "m": "œuf",
+     "de": 644
+    },
+    {
+     "m": "Fabergé.",
+     "de": 650
+    }
+   ]
+  },
+  {
+   "de": 677,
+   "a": 721,
+   "mots": [
+    {
+     "m": "26",
+     "de": 677
+    },
+    {
+     "m": "millions.",
+     "de": 686
+    }
+   ]
+  },
+  {
+   "de": 722,
+   "a": 798,
+   "mots": [
+    {
+     "m": "Il",
+     "de": 722
+    },
+    {
+     "m": "reste",
+     "de": 727
+    },
+    {
+     "m": "66,7",
+     "de": 739
+    },
+    {
+     "m": "millions.",
+     "de": 779
+    }
+   ]
+  },
+  {
+   "de": 799,
+   "a": 829,
+   "mots": [
+    {
+     "m": "Je",
+     "de": 799
+    },
+    {
+     "m": "les",
+     "de": 802
+    },
+    {
+     "m": "file",
+     "de": 807
+    },
+    {
+     "m": "à",
+     "de": 810
+    },
+    {
+     "m": "qui ?",
+     "de": 816
+    }
+   ]
+  },
+  {
+   "de": 829,
+   "a": 859,
+   "mots": [
+    {
+     "m": "Pour",
+     "de": 829
+    },
+    {
+     "m": "plus",
+     "de": 836
+    },
+    {
+     "m": "de",
+     "de": 843
+    },
+    {
+     "m": "millions",
+     "de": 849
+    },
+    {
+     "m": "à",
+     "de": 854
+    }
+   ]
+  },
+  {
+   "de": 859,
+   "a": 899,
+   "mots": [
+    {
+     "m": "dépenser,",
+     "de": 859
+    },
+    {
+     "m": "abonne-toi.",
+     "de": 885
+    }
+   ]
+  }
+ ]
+}

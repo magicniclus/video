@@ -11,6 +11,7 @@ const eur = (v) => {
   const s = String(ent).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
   return (cts ? `${s},${String(cts).padStart(2, '0')}` : s) + ' €';
 };
+const px = (a) => (a && a.approx ? '≈ ' : '') + eur(a.prix);
 const prixCourt = (v) => v >= 1e6 ? `${(v / 1e6).toLocaleString('fr-FR', {maximumFractionDigits: 1})} M€` : eur(v);
 
 const Polices = () => (
@@ -71,17 +72,17 @@ const Compteur = ({tl, frame, etape}) => {
     </div>
     <span style={{fontFamily: 'Anton', fontSize: 74, color: actif ? c.depense : c.texte, fontVariantNumeric: 'tabular-nums', transform: `scale(${enBaisse ? 1.04 : 1})`}}>{eur(enBaisse ? Math.round(val) : val)}</span>
     {actif && <div style={{position: 'absolute', right: 30, top: 148, fontFamily: 'Inter', fontWeight: 800, fontSize: 44, color: c.depense,
-      background: c.fond + 'ee', padding: '6px 22px', borderRadius: 999, opacity: interpolate(frame, [actif.f, actif.f + 5, actif.f + 40, actif.f + 48], [0, 1, 1, 0], clamp)}}>{cp.sens === 'monte' ? '+' : '−'} {eur(actif.prix)}</div>}
+      background: c.fond + 'ee', padding: '6px 22px', borderRadius: 999, opacity: interpolate(frame, [actif.f, actif.f + 5, actif.f + 40, actif.f + 48], [0, 1, 1, 0], clamp)}}>{cp.sens === 'monte' ? '+' : '−'} {(tl.achats[actif.achat] || {}).approx ? '≈ ' : ''}{eur(actif.prix)}</div>}
   </div>;
 };
 
 const Etiquette = ({tl, plan, f}) => {
-  const c = tl.marque.couleurs, a = tl.achats[plan.achat];
-  const etape = tl.etapes.find((e) => e.achat === plan.achat);
+  const c = tl.marque.couleurs, a = plan.etiquette_libre || tl.achats[plan.achat];
+  const etape = plan.etiquette_libre ? null : tl.etapes.find((e) => e.achat === plan.achat);
   const immediat = (tl.marque.affichage || {}).prix_immediat;
   const prixVisible = immediat || (etape && plan.de + f >= etape.f);
   // l'étiquette n'entre qu'une fois par achat : aux changements de photo suivants elle reste en place
-  const premier = tl.plans.find((p) => p.achat === plan.achat && !p.scene);
+  const premier = plan.etiquette_libre ? plan : tl.plans.find((p) => p.achat === plan.achat && !p.scene && !p.etiquette_libre);
   const fa = plan.de + f - (premier ? premier.de : plan.de);
   const pop = immediat ? spring({frame: fa - 3, fps: 30, config: {damping: 11, stiffness: 180}}) : prixVisible ? spring({frame: plan.de + f - etape.f, fps: 30, config: {damping: 11, stiffness: 180}}) : 0;
   const entree = spring({frame: fa, fps: 30, config: {damping: 16}});
@@ -89,7 +90,7 @@ const Etiquette = ({tl, plan, f}) => {
     padding: '18px 34px 20px 30px', borderRadius: '0 22px 22px 0', maxWidth: 900}}>
     <div style={{fontFamily: 'Inter', fontWeight: 700, fontSize: 44, color: c.texte}}>{a.court}</div>
     {a.detail && a.detail.map((l, i) => <div key={i} style={{fontFamily: 'Inter', fontWeight: 600, fontSize: 30, color: c.texte, opacity: 0.85, marginTop: 2}}>{l}</div>)}
-    {prixVisible && <div style={{fontFamily: 'Anton', fontSize: 78, color: c.accent, transform: `scale(${0.6 + 0.4 * pop})`, transformOrigin: 'left center', lineHeight: 1.15}}>{eur(a.prix)}</div>}
+    {prixVisible && <div style={{fontFamily: 'Anton', fontSize: 78, color: c.accent, transform: `scale(${0.6 + 0.4 * pop})`, transformOrigin: 'left center', lineHeight: 1.15}}>{px(a)}</div>}
   </div>;
 };
 
@@ -196,8 +197,8 @@ const Montant = ({tl, plan, f, n}) => {
   return <AbsoluteFill style={{background: `radial-gradient(circle at 50% 46%, #3a2f10 0%, ${c.fond} 62%)`, alignItems: 'center'}}>
     {plan.media && <><Media plan={plan} f={f} n={n} /><AbsoluteFill style={{background: 'linear-gradient(#0007 0%, #0002 28%, #0007 42%, #0007 56%, #0002 70%, #0009 100%)'}} /></>}
     <div style={{position: 'absolute', top: 700, fontFamily: 'Inter', fontWeight: 700, fontSize: 32, letterSpacing: 7, color: c.accent, textShadow: ombre}}>{tl.accroche.surtitre}</div>
-    <div style={{position: 'absolute', top: 780, fontFamily: 'Anton', fontSize: tl.accroche.texte ? 250 : 168, lineHeight: 1, color: c.texte, fontVariantNumeric: 'tabular-nums', whiteSpace: 'nowrap', textShadow: ombre, transform: `scale(${0.9 + 0.1 * s})`}}>{tl.accroche.texte || eur(tl.accroche.montant)}</div>
-    {tl.accroche.detail && <div style={{position: 'absolute', top: 1070, fontFamily: 'Inter', fontWeight: 700, fontSize: 40, color: c.texte, textShadow: ombre, fontVariantNumeric: 'tabular-nums'}}>{tl.accroche.detail}</div>}
+    <div style={{position: 'absolute', top: 780, fontFamily: 'Anton', fontSize: tl.accroche.taille || (tl.accroche.texte ? 250 : 168), lineHeight: 1, color: c.texte, fontVariantNumeric: 'tabular-nums', whiteSpace: tl.accroche.taille ? 'normal' : 'nowrap', textAlign: 'center', width: 980, textShadow: ombre, transform: `scale(${0.9 + 0.1 * s})`}}>{tl.accroche.texte || eur(tl.accroche.montant)}</div>
+    {tl.accroche.detail && <div style={{position: 'absolute', top: tl.accroche.taille ? 780 + 2 * tl.accroche.taille + 40 : 1070, fontFamily: 'Inter', fontWeight: 700, fontSize: 40, color: c.texte, textShadow: ombre, fontVariantNumeric: 'tabular-nums'}}>{tl.accroche.detail}</div>}
     {tl.accroche.detail2 && <div style={{position: 'absolute', top: 1136, fontFamily: 'Inter', fontWeight: 600, fontSize: 28, color: c.texte, textShadow: ombre, opacity: 0.9}}>{tl.accroche.detail2}</div>}
     {plan.illustration && (tl.marque.affichage || {}).mention_illustration && <div style={{position: 'absolute', left: 48, top: 1462, fontFamily: 'Inter', fontWeight: 700, fontSize: 26, color: c.fond, background: '#ffffffcc', padding: '4px 14px', borderRadius: 8}}>Image d'illustration</div>}
     {plan.credit && (tl.marque.affichage || {}).sources && <Petit style={{right: 48, top: 1466}}>Source : {plan.credit}</Petit>}
@@ -254,10 +255,11 @@ const Duel = ({tl, plan, f}) => {
     </div>
   </div>;
   return <AbsoluteFill style={{background: c.fond}}>
-    {bloc(plan.haut, a.court, a.prix, null, 0, 960, -1080, 0)}
-    {bloc(plan.bas, b.court, b.prix, b.mention, 960, 960, 1080, g)}
+    {(() => { const o = plan.plein_a_f !== undefined ? interpolate(plan.de + f, [plan.plein_a_f, plan.plein_a_f + 10], [0, 1], {...clamp, easing: ease}) : 0;
+      return <><div style={{position: 'absolute', inset: 0, opacity: 1 - o}}>{bloc(plan.haut, a.court, a.prix, a.mention, 0, 960, -1080, 0)}{bloc(plan.bas, b.court, b.prix, b.mention, 960, 960, 1080, g)}</div>
+        {o > 0 && <div style={{position: 'absolute', left: 0, right: 0, top: 0, height: 960 + 960 * o, overflow: 'hidden'}}><Img src={staticFile(plan.haut)} style={{width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${1.02 + f * 0.0012})`}} /></div>}</>; })()}
     <div style={{position: 'absolute', left: 0, right: 0, top: 900, display: 'flex', justifyContent: 'center'}}>
-      <div style={{background: c.accent, color: c.fond, fontFamily: 'Anton', fontSize: 84, padding: '10px 44px 14px', borderRadius: 999, transform: `scale(${s}) rotate(-2deg)`, boxShadow: '0 10px 30px #0009'}}>{plan.question}</div>
+      <div style={{background: c.accent, color: c.fond, fontFamily: 'Anton', fontSize: 84, padding: '10px 44px 14px', borderRadius: 999, transform: `scale(${s * (1 - (plan.gris_a_f !== undefined ? interpolate(plan.de + f, [plan.gris_a_f + 6, plan.gris_a_f + 14], [0, 1], clamp) : 0))}) rotate(-2deg)`, boxShadow: '0 10px 30px #0009'}}>{plan.question}</div>
     </div>
   </AbsoluteFill>;
 };
@@ -269,12 +271,12 @@ const Ticket = ({tl, f}) => {
   const ligne = {display: 'flex', justifyContent: 'space-between', gap: 24, fontFamily: 'Inter', fontWeight: 600, fontSize: 36, color: '#111', padding: '11px 0', fontVariantNumeric: 'tabular-nums'};
   return <AbsoluteFill style={{background: `radial-gradient(circle at 50% 45%, #3a2f10 0%, ${c.fond} 70%)`}}>
     <div style={{position: 'absolute', left: 110, right: 110, top: tl.ticket_repere ? 400 : 520, background: '#f6f1e4', padding: '34px 44px 40px', borderRadius: 10, transform: `translateY(${(1 - s) * 260}px) rotate(-1.5deg)`, boxShadow: '0 30px 80px #000c'}}>
-      <div style={{textAlign: 'center', fontFamily: 'Anton', fontSize: 58, color: '#111', letterSpacing: 2}}>FACTURE</div>
+      <div style={{textAlign: 'center', fontFamily: 'Anton', fontSize: 58, color: '#111', letterSpacing: 2}}>{tl.ticket_titre || 'FACTURE'}</div>
       <div style={{textAlign: 'center', fontFamily: 'Inter', fontWeight: 600, fontSize: 24, color: '#555', letterSpacing: 4, marginBottom: 16}}>{(tl.marque.nom_chaine || '').toUpperCase()}</div>
       <div style={{borderTop: '3px dashed #999'}} />
-      {tl.achats.map((a, i) => <div key={i} style={ligne}><span>{a.court}</span><span style={{whiteSpace: 'nowrap'}}>{eur(a.prix)}</span></div>)}
+      {tl.achats.map((a, i) => <div key={i} style={ligne}><span>{a.court}</span><span style={{whiteSpace: 'nowrap'}}>{px(a)}</span></div>)}
       <div style={{borderTop: '3px dashed #999', margin: '6px 0 10px'}} />
-      <div style={{...ligne, fontFamily: 'Anton', fontSize: 62, fontWeight: 400}}><span>TOTAL</span><span style={{color: c.depense, whiteSpace: 'nowrap'}}>{eur(total)}</span></div>
+      <div style={{...ligne, fontFamily: 'Anton', fontSize: 62, fontWeight: 400}}><span>TOTAL</span><span style={{color: c.depense, whiteSpace: 'nowrap'}}>{tl.achats.some((a) => a.approx) ? '≈ ' : ''}{eur(total)}</span></div>
     </div>
     {tl.ticket_repere && <div style={{position: 'absolute', left: 0, right: 0, top: 1210, display: 'flex', flexDirection: 'column', alignItems: 'center', transform: `scale(${s})`}}>
       <div style={{fontFamily: 'Anton', fontSize: 96, color: c.fond, background: c.accent, padding: '6px 38px 12px', borderRadius: 22, transform: 'rotate(2deg)', boxShadow: '0 12px 36px #000a'}}>{tl.ticket_repere.texte}</div>
@@ -299,7 +301,7 @@ const Fin = ({tl, f, plan}) => {
   return <AbsoluteFill style={{background: `radial-gradient(circle at 50% 45%, #3a2f10 0%, ${c.fond} 62%)`, alignItems: 'center', textShadow: plan.media ? '0 6px 28px #000, 0 0 50px #000' : 'none'}}>
     {plan.media && <><Media plan={plan} f={f} n={plan.a - plan.de} /><AbsoluteFill style={{background: '#000a'}} /></>}
     <div style={{position: 'absolute', top: 560, fontFamily: 'Inter', fontWeight: 800, fontSize: 80, color: c.texte}}>{tl.fin_texte[0]}</div>
-    <div style={{position: 'absolute', top: 660, fontFamily: 'Anton', fontSize: tl.fin_texte[1].length > 9 ? 168 : 200, color: c.accent, transform: `scale(${s})`, whiteSpace: 'nowrap'}}>{tl.fin_texte[1]}</div>
+    <div style={{position: 'absolute', top: 660, fontFamily: 'Anton', fontSize: tl.fin_texte[1].length > 13 ? 128 : tl.fin_texte[1].length > 9 ? 168 : 200, color: c.accent, transform: `scale(${s})`, whiteSpace: 'nowrap'}}>{tl.fin_texte[1]}</div>
     <div style={{position: 'absolute', top: 950, left: 70, right: 70, textAlign: 'center', lineHeight: 1.15, fontFamily: 'Inter', fontWeight: 800, fontSize: 84, color: c.texte, opacity: interpolate(f, tl.fin_question_f ? [tl.fin_question_f - plan.de, tl.fin_question_f - plan.de + 8] : [50, 60], [0, 1], clamp)}}>{tl.fin_texte[2]}</div>
     {(tl.marque.affichage || {numero_panier: true}).numero_panier && <div style={{position: 'absolute', top: 1110, fontFamily: 'Inter', fontWeight: 700, fontSize: 40, color: c.accent, letterSpacing: 4}}>PANIER N°{tl.numero}</div>}
   </AbsoluteFill>;
@@ -324,7 +326,7 @@ export const Panier = ({tl}) => {
     })}
     {habillage && <Compteur tl={tl} frame={frame} etape={tl.comparatif ? etapeCmp : planCourant.achat !== undefined ? planCourant.achat + 1 : tl.etapes.filter((e) => frame >= e.f).length} />}
     {abo && <Abonnement tl={tl} frame={frame} de={abo.abonnement[0]} a={abo.abonnement[1]} />}
-    {planCourant.scene !== 'fin' && planCourant.scene !== 'ticket' && !stCache && <SousTitres tl={tl} frame={frame} />}
+    {planCourant.scene !== 'fin' && planCourant.scene !== 'ticket' && !stCache && planCourant.scene !== 'duel' && <SousTitres tl={tl} frame={frame} />}
     <Audio src={staticFile(tl.voix)} />
   </AbsoluteFill>;
 };
@@ -347,7 +349,7 @@ const Plan = ({tl, plan, n}) => {
     <Media plan={plan} f={f} n={n} />
     <Voile />
     {plan.type === 'produit' && plan.bien !== undefined && <EtiquetteBien tl={tl} plan={plan} f={f} />}
-    {plan.type === 'produit' && plan.bien === undefined && plan.achat !== undefined && <Etiquette tl={tl} plan={plan} f={f} />}
+    {plan.type === 'produit' && plan.bien === undefined && (plan.achat !== undefined || plan.etiquette_libre) && <Etiquette tl={tl} plan={plan} f={f} />}
     {aff.mention_illustration && (plan.type === 'ambiance' || plan.illustration) && <div style={{position: 'absolute', left: 48, top: 1462, fontFamily: 'Inter', fontWeight: 700, fontSize: 26, color: c.fond, background: '#ffffffcc', padding: '4px 14px', borderRadius: 8}}>Image d'illustration</div>}
     {plan.texte && <div style={{position: 'absolute', left: 0, right: 0, top: plan.texte.length < 3 ? 560 : 640, textAlign: 'center', fontFamily: 'Anton', fontSize: plan.texte.length < 3 ? 420 : 120, lineHeight: 1, color: c.texte, textShadow: '0 6px 24px #000'}}>{plan.texte}</div>}
     {plan.badge && <Badge tl={tl} texte={plan.badge} f={plan.badge_a_f ? plan.de + f - plan.badge_a_f : f - 6} haut={plan.badge_haut || (plan.prix_a_f ? 584 : 484)} />}
