@@ -1,6 +1,6 @@
 ---
 name: "montage-paniers-de-vie"
-description: "Monte automatiquement un Short vertical « panier de vie » (photos animées, compteur de budget, sous-titres, design sonore) à partir d'un dossier d'épisode : voix, liste d'achats, images ou liens. À utiliser pour installer le studio, monter un épisode ou améliorer le rendu."
+description: "Monte automatiquement un Short vertical « panier de vie » (photos animées, compteur de budget, sous-titres, design sonore) à partir d'un dossier d'épisode : script ou voix, liste d'achats, images ou liens. Prépare aussi le texte pour ElevenLabs et 3 miniatures. À utiliser pour installer le studio, monter un épisode ou améliorer le rendu."
 ---
 
 # Montage automatique des « paniers de vie »
@@ -114,14 +114,30 @@ La vidéo doit ressembler à une production de la chaîne, pas à une visite de 
 - Même règle pour les enregistrements d'écran fournis par Nicolas : isole la zone utile (la photo, le configurateur) et coupe la barre du navigateur, la barre d'état du téléphone et les menus.
 - Ne gomme pas et ne reconstitue pas une partie d'image pour faire disparaître un filigrane ou un logo incrusté dans la photo elle-même. Si une photo en porte un qui gêne, choisis-en une autre.
 - Le prix, le nom et les caractéristiques sont toujours affichés par l'habillage de la chaîne (§7), jamais lus sur une capture du site.
-- Aucune mention de provenance à l'écran : pas de crédit « Source : nom du site », pas de « Image d'illustration ».
+- Le crédit « Source : nom du site » reste, en petit, dans la typographie de la chaîne.
 
 Règles communes à toutes les images :
-- Note la provenance de chaque image dans `sortie/sources.json`, mais n'affiche aucun crédit à l'écran : ni « Source : nom du site », ni « Image d'illustration », ni « Panier n°… ». Si un brief d'épisode redemande ces mentions, signale-le à Nicolas avant de les remettre.
+- Note la provenance de chaque image dans `sortie/sources.json` et affiche un petit crédit « Source : nom du site » en bas du segment.
 - Pas de photo de la personne célèbre : son nom apparaît en texte uniquement.
 - Les textes à l'écran ne disent jamais que la personne a acheté quelque chose. Formulation imposée : « à sa place », « ce que j'achèterais ».
 
 ## 5. Audio et découpe
+
+### Texte pour ElevenLabs (quand Nicolas donne un script sans fichier audio)
+
+Nicolas génère souvent sa voix avec ElevenLabs. Dès qu'un épisode arrive avec un script mais sans audio, produis d'abord le texte à coller dans ElevenLabs, avant toute capture ou montage :
+
+1. Pars du script validé, sans en changer le sens ni l'ordre.
+2. Écris tous les nombres en toutes lettres, en français, sous la forme exacte où ils doivent être prononcés (« six cent cinquante mille », « quatre virgule sept millions »). Si le script arrondit un prix à l'oral, garde l'arrondi : le montant exact reste à l'écran.
+3. Développe les symboles et abréviations : « M€ » devient « millions d'euros », « m² » devient « mètres carrés », « SV » devient « S V ».
+4. Écris en phonétique française les noms que la synthèse prononce mal (ex. « Schiaparelli » devient « Skiaparelli »). Tiens la liste dans `studio/prononciations.json` et réutilise-la d'un épisode à l'autre.
+5. Une phrase par ligne, une ligne vide entre deux achats pour marquer la pause. Aucun titre, aucune indication de mise en scène, rien qui ne doive être lu.
+6. Enregistre le résultat dans `sortie/voix_elevenlabs.txt` et affiche-le aussi dans ta réponse, dans un bloc prêt à copier.
+7. Indique la durée estimée à la lecture, puis attends le fichier audio. Pendant ce temps, tu peux avancer les captures et le récapitulatif des prix, mais pas la timeline.
+
+Quand l'audio arrive, transcris-le et compare avec ce texte : signale tout mot mal prononcé ou manquant, et ajoute la correction à `prononciations.json` pour la prochaine fois. Les sous-titres affichent l'orthographe normale (chiffres, vrais noms de marque), jamais la version phonétique.
+
+### Traitement de la voix
 
 1. Convertis la voix en WAV mono.
 2. Coupe les silences de plus de 0,4 s en gardant 0,15 s de marge de chaque côté, pour que les mots ne soient pas mangés.
@@ -141,7 +157,7 @@ Construis `sortie/timeline.json` à partir de la transcription :
   - Raison : sur la première vidéo publiée (ouverture de 6 s en texte sur fond noir, durée 66 s), plus de la moitié des spectateurs sont partis dans les toutes premières secondes, avec 12 s de visionnage moyen et 75 % d'abandon. L'échantillon était très petit, mais c'est le défaut à corriger en priorité.
 - Un segment par achat. Le segment commence au premier mot qui correspond au nom de l'achat ou à l'un de ses `mots_cles` (comparaison sans accents ni majuscules, tolérante aux pluriels). Il se termine au début du segment suivant.
 - Révélation de l'objet mystère : dernier segment avant la fin, avec un bandeau « Objet mystère ».
-- Fin : phrase de fin avec le reste du budget en très grand (`{reste}` au format parlé, ex. « 2 millions »). Pas de « Panier n°{numero} » à l'écran.
+- Fin : phrase de fin avec le reste du budget en très grand (`{reste}` au format parlé, ex. « 2 millions ») + « Panier n°{numero} ».
 
 Si un achat n'est trouvé nulle part dans la transcription, ne devine pas : liste les achats introuvables, montre la phrase la plus proche, et demande à Nicolas où le placer.
 
@@ -149,8 +165,7 @@ Règles d'image :
 - Format 1080 × 1920, 30 images/s.
 - Chaque image remplit l'écran par recadrage centré, jamais par étirement. Une image paysage ou trop petite est posée nette au centre sur sa propre version floutée en fond.
 - Le mouvement de chaque plan et le rythme des changements suivent le §11 : jamais le même zoom appliqué à toutes les images.
-- Zone sûre, obligatoire : la même vidéo est publiée telle quelle sur YouTube, TikTok et Instagram, qui ne la montrent pas de la même façon (Instagram la recadre en 4:5 dans le fil et en 3:4 sur le profil, certains téléphones coupent le haut et le bas, chaque appli pose ses boutons par-dessus). Tout ce qui doit se lire ou se voir bouger (compteur, étiquettes, prix, sous-titres, incrustations, rappel d'abonnement, cartons, accroche, écran de fin) tient entre y = 300 et y = 1500 sur l'image de 1920 de haut, et à 48 px au moins des bords gauche et droit. Seule l'image de fond remplit tout l'écran : elle peut être coupée sans dommage, donc ne place jamais le sujet principal d'une photo hors de cette bande.
-- Ne règle jamais ces positions plan par plan : elles sont définies une fois dans la composition (constantes de zone sûre) et tout l'habillage s'y réfère.
+- Zones interdites pour tout texte : les 12 % du haut et les 22 % du bas, occupés par l'interface des applications.
 
 ## 7. Habillage (composition Remotion « Panier »)
 
@@ -175,21 +190,8 @@ Génère `sortie/storyboard.png` : une planche avec une vignette par plan (image
 
 Produis dans `sortie/` :
 - `panier-{numero}.mp4` (H.264, AAC, 1080 × 1920) ;
-- `miniature.png` (l'accroche, image de secours) ;
-- `legende.txt`, avec un bloc par plateforme, prêt à copier, que tu redonnes aussi dans le compte rendu. Les trois plateformes ne lisent pas les mêmes champs : n'écris jamais un seul texte pour les trois.
-  - YOUTUBE SHORTS : TITRE (celui de Nicolas tel quel, sinon moins de 70 caractères avec le montant et le sujet, le mot-clé principal au début) ; DESCRIPTION (une phrase de contexte, la liste des achats avec leur prix exact, la question finale de la vidéo mot pour mot, la mention que le scénario est fictif, 3 hashtags) ; TAGS (15 à 25 mots-clés séparés par des virgules, 500 caractères au plus : jeu ou personne, montant, lieux, marques et modèles montrés, « panier de vie », nom de la chaîne).
-  - TIKTOK : une LÉGENDE courte, une à deux lignes : l'accroche avec le montant, puis la question finale, la mention « Scénario fictif », 4 à 5 hashtags. Pas de liste de prix, pas de champ tags.
-  - INSTAGRAM REELS : une LÉGENDE dont les deux premières lignes portent l'accroche et la question (seul le début s'affiche avant « plus »), puis la liste des achats avec leur prix, la mention fictive, 5 hashtags au plus.
-  - Partout : aucun tag ni hashtag sur un produit absent de la vidéo, et les montants viennent de `panier.json`. Les limites des plateformes changent : en cas de doute, vérifie-les avant d'écrire.
-- `couvertures/couverture-1.png`, `-2.png`, `-3.png` : trois images de couverture verticales (1080 × 1920), à chaque épisode, sans attendre qu'on te les demande. Leur seul but est de faire cliquer.
-  - Trois angles différents, pour que Nicolas puisse choisir ou tester : une personne ou un couple avec une émotion lisible (visage, regard, sourire) ; l'objet le plus désirable de l'épisode en très gros plan ; un mélange des deux (visage + objet en médaillon, ou avant/après).
-  - Photos : prends d'abord celles que Nicolas fournit. Sinon va chercher toi-même des photos ou des extraits vidéo dans les banques libres (une image extraite d'une vidéo libre convient), en plus des photos des achats. Vise le haut de gamme : tenue de soirée, lumière chaude, décor de luxe. Mêmes règles de droits et de `licences.json` qu'au §11 ; jamais la photo d'une personne célèbre, jamais le mannequin d'une marque présenté comme un personnage de l'histoire.
-  - Si aucune photo libre n'est à la hauteur, dis-le franchement, livre quand même les trois meilleures versions possibles, et donne à Nicolas une consigne prête à coller dans un générateur d'images pour obtenir la photo idéale.
-  - Texte : cinq mots au plus en très grand (police des titres), le montant en couleur `accent`, rien d'autre qu'un surtitre court et le nom de la chaîne. Tout doit se lire sur une vignette de téléphone : vérifie en réduisant l'image à 200 px de large.
-  - Cadrage : sujet et texte dans la zone centrale (ils doivent survivre au recadrage 4:5 de la grille Instagram et aux zones interdites du §6) ; aucun texte posé sur un visage ; fort contraste entre le sujet et le fond.
-  - Honnêteté : la couverture promet seulement ce que la vidéo montre (mêmes montants que `panier.json`, pas d'objet absent de l'épisode).
-  - Regarde chaque couverture avant de la livrer et corrige celles où le sujet est coupé, flou ou masqué par le texte.
-  - Tests : aucune des trois plateformes n'offre de test A/B intégré pour la couverture d'un Short (l'outil de YouTube exclut les Shorts ; TikTok n'en a pas pour les publications normales ; Instagram propose seulement les « Reels d'essai », montrés d'abord aux non-abonnés). Vérifie que c'est toujours vrai avant de l'affirmer. Dans le compte rendu, indique quelle couverture poster sur quelle plateforme pour comparer (une couverture différente par plateforme, puis la gagnante partout à l'épisode suivant) et rappelle à Nicolas de noter les vues à 48 h.
+- 3 miniatures au format 1080 × 1920, une par type d'accroche, pour que Nicolas choisisse : `miniature-chiffre.png` (le montant en très grand sur la photo la plus forte), `miniature-question.png` (une question courte posée au spectateur) et `miniature-surprise.png` (l'achat inattendu, sans donner son prix). Chacune utilise une photo différente de l'épisode, plein cadre, avec 5 mots au plus, lisibles en petit dans une grille de profil, placés hors des zones interdites du §6. Garde l'essentiel (texte et sujet) dans le carré central, car les grilles de profil recadrent la miniature. Montre les trois côte à côte dans `sortie/miniatures.png` et dis laquelle tu recommandes, en une phrase. La vidéo reste la même sur tous les réseaux : seule la miniature change. Note la miniature retenue dans `studio/suivi.csv`. Tout texte de la miniature doit être exact par rapport à `panier.json` : même montant, même nom de jeu ou d'événement (ne pas écrire « Loto » pour un gain à l'EuroMillions) ;
+- `legende.txt` : un titre court, une description de deux lignes qui reprend la question finale (à qui filer le reste) et demande le montant ou la personne du prochain panier, quelques hashtags.
 
 Contrôle le fichier avec `ffprobe` et dis clairement ce qui passe ou non :
 - résolution et présence de la piste audio ;
@@ -198,11 +200,56 @@ Contrôle le fichier avec `ffprobe` et dis clairement ce qui passe ou non :
 - durée : vise 40 à 45 s, signale au-delà de 55 s et propose alors ce qui peut être raccourci (un achat en moins, une phrase plus courte) ;
 - ouverture : extrais l'image à 0 s et celle à 3,5 s. La première doit montrer une photo plein écran avec le montant, la seconde le premier achat. Si l'une des deux est un carton de texte seul, corrige avant de livrer ;
 - valeur finale du compteur = budget − total des achats = montant affiché dans la phrase de fin ;
-- extrais au moins 5 images (accroche, un prix, le rappel d'abonnement, une incrustation, la fin), recadre chacune en 4:5 au centre (1080 × 1350) et regarde-les : compteur, étiquette, prix, sous-titres et incrustations doivent y être entiers. Si un élément est coupé, corrige la composition et refais le rendu avant de livrer.
+- extrais 3 images (début, milieu, fin) et regarde-les pour vérifier qu'aucun texte ne déborde ou ne tombe en zone interdite.
 
 ## 10. Compte rendu
 
 Termine par quelques lignes : chemin du MP4, durée, reste du budget, et la liste de ce qui a demandé une décision (image floutée, achat placé à la main, prix manquant, site qui a refusé la capture). Rien d'autre.
+
+## Performance : retenir le spectateur et le faire réagir
+
+Ces règles s'appliquent à toutes les vidéos. En cas de contradiction avec une durée ou un cadrage indiqués ailleurs dans ce skill, c'est cette section qui prévaut. Elles viennent des premières statistiques de la chaîne : une ouverture en texte sur fond noir et une vidéo de 66 s ont donné 12 s de visionnage moyen, 75 % d'abandon et aucune interaction.
+
+### Avant de monter : relire le script
+
+À la réception du texte de la voix, vérifie-le et signale à Nicolas ce qui dépasse, sans rien réécrire toi-même :
+- durée estimée : 30 à 40 s. Au-delà, propose précisément quoi couper (un achat, une phrase de description) ;
+- 5 achats au plus, surprise comprise. Une seule précision par achat ;
+- la première phrase pose un enjeu (un montant, une question ou une surprise), pas une date ni une formule d'introduction. La date et le fait réel s'affichent en petit à l'écran ;
+- une promesse est faite dans les 4 premières secondes (l'achat inattendu, le choix surprenant). S'il n'y en a pas, dis-le.
+
+### Pendant le montage
+
+- Ouverture : règles du §6 (photo forte plein écran dès la première image, voix immédiate, premier achat avant la 4e seconde).
+- Promesse : montre un aperçu flouté ou recadré de l'objet promis pendant l'annonce, puis tiens la promesse vers les deux tiers de la vidéo, pas à la dernière seconde.
+- Plein écran : chaque photo remplit tout le cadre 1080 × 1920. Les zones interdites du §6 ne concernent que le texte, jamais les images. Pas de bande centrale ni de zone noire.
+- Rythme : un nouvel élément visuel toutes les 1 à 2 secondes (plan, détail, incrustation). Le prix apparaît en même temps que l'image de l'achat.
+- Prix : la voix peut arrondir (« 650 000 », « 4,7 millions »), l'écran affiche toujours le montant exact de `panier.json`, et le compteur calcule avec l'exact.
+- Progression : « 2/5 » visible, pour que la fin paraisse proche.
+- Ordre : si Nicolas n'a rien imposé, suggère de finir par l'achat le plus cher ou le plus surprenant, et d'éviter deux achats de même catégorie à la suite.
+- Question au milieu : entre 40 % et 60 % de la durée, affiche 2 secondes une question courte dans le style de la chaîne (« Tu aurais pris quoi ? »). Elle ne tombe ni sur un prix, ni en même temps que la pastille « Abonne-toi » : laisse au moins 5 secondes entre les deux, quitte à placer la pastille un peu après 60 %.
+- Fin : total ou reste, puis la question finale. Coupe tout silence ou écran vide après le dernier mot. La dernière image doit pouvoir s'enchaîner avec la première, pour que la vidéo reparte en boucle sans rupture.
+
+### Cinq leviers à proposer à chaque épisode
+
+Avant la timeline, propose à Nicolas lesquels de ces leviers conviennent à l'épisode, en une ligne chacun. Il valide ou refuse. Aucun ne doit allonger la vidéo au-delà de 40 s. Note les leviers utilisés dans `studio/suivi.csv` (colonne `leviers`) pour pouvoir mesurer leur effet.
+
+1. Le duel. Sur un achat, montre pendant 1 à 1,5 s les deux options côte à côte (écran divisé, les deux prix exacts), puis l'option non choisie se grise et celle retenue passe en plein écran. Le spectateur qui aurait pris l'autre a une raison de commenter. Il faut deux options réelles, avec un prix et une source chacune : si Nicolas n'en a donné qu'une, demande-lui la seconde, n'en invente pas. Le duel remplace la question du milieu (affiche « Toi, laquelle ? » sur l'écran divisé).
+2. Le repère d'échelle. Sur l'achat le plus cher, affiche 1,5 s une conversion qui parle à tout le monde (« = 312 ans de SMIC », « = 9 000 pleins d'essence »). La valeur de référence vient d'une source officielle que tu vas lire toi-même et que tu ranges dans `studio/reperes.json` avec sa date et son adresse. Le calcul est fait par script, arrondi vers le bas, et la source s'affiche en petit. Sans source fiable, pas de repère.
+3. Le ticket de caisse éclair. Juste avant la phrase de fin, affiche pendant 0,7 à 1 s un ticket de caisse complet dans le style de la chaîne : toutes les lignes, tous les prix exacts, le total. Trop rapide pour être lu d'une traite : celui qui veut le détail met en pause ou revoit la vidéo. Les montants du ticket sont ceux de `panier.json`, vérifiés par `check_output`.
+4. La réponse à un commentaire. Si Nicolas te donne un vrai commentaire reçu (texte + pseudo), ouvre la vidéo avec ce commentaire dans une bulle au style de la chaîne, posée sur la photo d'ouverture pendant 1,5 s, et construis l'accroche dessus. Jamais de commentaire inventé ni modifié. Écris aussi `sortie/commentaire_epingle.txt` : une question à laquelle on répond en un mot, à épingler sous la vidéo, et qui sert de sujet à un prochain épisode.
+5. La relance au point de décrochage. Lis dans `studio/suivi.csv` la durée moyenne de visionnage des épisodes précédents. Une seconde avant ce moment, place l'élément le plus fort disponible : l'aperçu de la surprise, le duel ou le prix le plus élevé. Indique dans le storyboard où tombe la relance et sur quelle mesure elle s'appuie. Sans mesure, place-la à 8 s.
+
+### Après le montage : suivre ce qui marche
+
+- Classe l'ouverture de chaque épisode dans un type : `chiffre` (« 141 millions sur mon compte »), `question` (« Tu gagnes 141 millions, tu commences par quoi ? ») ou `surprise` (« mon dernier achat coûte 2,50 € »). Indique-le dans le compte rendu.
+- Tiens `studio/suivi.csv`, une ligne par épisode : numéro, date, titre, type d'accroche, miniature retenue, leviers, durée, nombre d'achats, puis des colonnes que Nicolas remplit par réseau (spectateurs, part qui continue de regarder ou taux d'abandon, durée moyenne, abonnés gagnés).
+- Quand Nicolas te donne des statistiques, ajoute-les au fichier. À partir de 3 épisodes par type d'accroche, dis lequel retient le mieux, en rappelant le nombre de spectateurs sur lequel repose la comparaison. Ne conclus pas sur moins de quelques centaines de spectateurs par type : dis alors que c'est encore trop tôt.
+- Si un même défaut revient sur plusieurs épisodes (chute dans les premières secondes, décrochage à un moment précis), propose une correction du montage et, après validation, résume ce qui doit être ajouté à ce skill.
+
+### Légende
+
+Première ligne = le sujet en clair (montant + événement). Puis la question posée au spectateur, et 3 à 5 hashtags précis liés au sujet.
 
 ## 11. Réalisation : rendre les photos vivantes
 
@@ -242,7 +289,7 @@ Renouvelle l'information visuelle toutes les 1 à 3 secondes environ (nouveau pl
 
 À chaque épisode, va chercher sans hésiter des extraits vidéo dans les banques de vidéos libres pour compléter les photos : vise au moins un plan vidéo par lieu et par grand achat quand il en existe un bon. Consulte plusieurs banques, compare, et garde les plans les plus beaux et les plus cohérents entre eux (lumière, saison, cadrage vertical possible). Range chaque extrait retenu dans `bibliotheque/clips/`, classé par thème (monaco, montagne, mer, route, avion, horlogerie…), pour le réutiliser dans les épisodes suivants sans le rechercher. Ce que tu cherches : le lieu (vue générale, mer, dune), l'usage (navigation, route), une carte animée qui situe le bien, le même modèle de voiture en mouvement.
 
-- Marque chaque média dans le plan comme `produit` (montre exactement le bien présenté) ou `ambiance` (illustre son cadre ou son usage). Un média `ambiance` n'est jamais présenté comme une image du bien : n'y pose ni l'étiquette ni le prix de l'achat. N'affiche pas « Image d'illustration ».
+- Marque chaque média dans le plan comme `produit` (montre exactement le bien présenté) ou `ambiance` (illustre son cadre ou son usage). Un média `ambiance` n'est jamais présenté comme une image du bien : n'y pose ni l'étiquette ni le prix de l'achat, et affiche « Image d'illustration ».
 - Droits : n'utilise que des ressources dont la licence autorise l'usage commercial (banques libres, kits presse dont les conditions le permettent). Un extrait n'est pas libre parce qu'il est court. Enregistre source, auteur et licence dans `bibliotheque/licences.json`. En cas de doute, ne l'utilise pas.
 - Pour un extrait vidéo : détecte les changements de plan, garde une à quelques secondes utiles, recadre en vertical, harmonise couleurs et contraste avec les photos, cale-le sur la voix.
 - Si la recherche ou la récupération devient compliquée, abandonne et soigne le traitement des photos. Pas d'infrastructure lourde pour un plan d'ambiance.
@@ -277,11 +324,47 @@ Quand Nicolas demande d'améliorer la réalisation, ou quand tu veux introduire 
 5. Montre les démonstrations à Nicolas et attends sa validation.
 6. Une fois validée, intègre la technique pour de bon : code dans `studio/`, ressources dans `bibliotheque/`, règle de choix dans `scripts/plan_montage`, contrôle dans `scripts/check_output`. Résume ensuite en quelques lignes ce qui doit être ajouté à ce skill, pour que Nicolas le fasse mettre à jour.
 
+## 13. Règles de Nicolas : décisions, sources, miniatures, voix, publication
+
+Ces règles viennent des retours de Nicolas et priment sur les passages plus anciens de ce skill qui disent d'attendre son choix.
+
+### Décider sans demander
+- Ne pose pas de question de choix (miniature, levier, option de montage, ordre, formulation) : l'objectif est de faire le buzz. Choisis la meilleure option et signale ton choix en une ligne. Seules exceptions : un prix introuvable, ou une action risquée ou irréversible.
+- Le storyboard reste montré avant le rendu, mais sans liste d'options à trancher.
+
+### Prix et sources
+- N'invente aucun prix. Si un prix n'est pas publié, prends l'estimation la plus haute d'une source sérieuse quand le brief le permet, marque-le `approx: true` dans `panier.json` (affiché « ≈ » à l'écran, sur le ticket et sur le compteur) et note la source dans `sourcing.md`. Sinon, remplace l'achat par un équivalent au prix publié et dis-le en une ligne.
+- Conversion de devise : taux BCE du jour noté dans `reperes.json`, montant converti affiché avec « ≈ ».
+- Ne contourne aucun blocage de site (captcha, connexion, refus) et n'usurpe jamais l'identité d'un navigateur. Passe par une autre source.
+
+### Mentions à l'écran
+- Par défaut, aucune mention « Source : … », « Image d'illustration » ni « Panier n° ». Si un brief les redemande, remets-les et signale-le en une ligne.
+
+### Habillage
+- L'étiquette nom + prix ne s'anime qu'une fois par achat, même si l'achat a plusieurs plans.
+- Tout texte dans la zone sûre y = 300 à 1500 ; photos toujours plein écran.
+
+### Miniatures
+- Sobres et élégantes : photo plein cadre, surtitre jaune #FFD60A espacé, gros titre Anton blanc, filet jaune, une seule touche de rouge #FF3B30. Toujours trois propositions ; Nicolas choisit, sinon prends la plus forte.
+
+### Voix ElevenLabs
+- Si Nicolas donne un script sans audio, génère toi-même la voix par l'API (la clé est enregistrée dans l'environnement) : voix Hugo `6DEjyaHWnTHsvXM5Byys`, modèle `eleven_v4`, `language_code: fr`, stabilité 0.5, similarité 0.75, speed 0.9, format `mp3_44100_128`.
+
+### Publication YouTube via Upload-Post
+- Publie toi-même sur YouTube par l'API Upload-Post (`POST https://api.upload-post.com/api/upload`). La clé est enregistrée dans l'environnement : ne l'écris jamais dans un fichier ni dans le chat.
+- Date : toujours deux jours après la livraison de la vidéo, à 12:00, heure de Paris (`scheduled_date` + `timezone: Europe/Paris`).
+- Avant de programmer, fais valider la vidéo à Nicolas. La programmation part ensuite automatiquement, au plus tard deux jours avant la date de mise en ligne.
+- Remplis tous les champs : titre (100 caractères au plus) et description repris de `legende.txt` ; `tags` ; `categoryId` « 24 » (Divertissement) ; `privacyStatus` « public » ; `selfDeclaredMadeForKids` false ; `containsSyntheticMedia` true si la voix est générée ; `defaultLanguage` et `defaultAudioLanguage` « fr » ; miniature retenue dans `thumbnail` ; commentaire épinglé de l'épisode dans `first_comment`.
+- Vérifie la réponse (programmation acceptée, date) et note la date de mise en ligne dans `suivi.csv`.
+
 ## Usage courant
 
 - « Améliore le rendu » → §12, en appliquant les règles du §11.
 
 - « Installe le studio » → §1 et §2.
-- « Nouvel épisode » + données → §3 à §10, dans l'ordre.
+- « Nouvel épisode » + données → §3 à §10, dans l'ordre, en appliquant la section « Performance ». S'il y a un script mais pas d'audio, commence par le texte pour ElevenLabs (§5).
+- « Donne-moi le texte pour ElevenLabs » + script → §5, première partie seulement.
+- « Refais les miniatures » → §9, les 3 miniatures seulement, sans relancer le rendu.
 - « Change la marque » → modifie `brand.json`, régénère l'aperçu, ne touche pas aux épisodes déjà rendus.
+- « Publie » / vidéo validée → §13, publication Upload-Post à J+2, 12:00.
 - Plusieurs épisodes d'un coup : traite-les l'un après l'autre et fais un seul compte rendu groupé.
