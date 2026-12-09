@@ -2,26 +2,11 @@
  "fps": 30,
  "ticket_titre": null,
  "comparatif": null,
- "duel": {
-  "achat": 0,
-  "choix": {
-   "court": "Rooftop, Paris 8e",
-   "prix": 15000000,
-   "mention": "292 m² · rooftop 145 m² avec piscine"
-  },
-  "autre": {
-   "nom": "Penthouse Passy, Paris 16e, 296 m², terrasse 450 m², vue tour Eiffel (Akoun Propriétés)",
-   "court": "Penthouse Passy, Paris 16e",
-   "prix": 9950000,
-   "mention": "296 m² · terrasse 450 m² · vue tour Eiffel",
-   "image": "passy-4.jpg",
-   "source": "https://www.french-property.com/fr/bien-a-vendre/3772-Allbnsubbpb6uzbc"
-  }
- },
+ "duel": null,
  "ticket_repere": null,
  "largeur": 1080,
  "hauteur": 1920,
- "duree": 957,
+ "duree": 915,
  "marque": {
   "nom_chaine": "North of Studio",
   "phrase_ouverture": "",
@@ -89,21 +74,21 @@
   },
   {
    "achat": 1,
-   "f": 405,
+   "f": 363,
    "avant": 126899445,
    "apres": 123099445,
    "prix": 3800000
   },
   {
    "achat": 2,
-   "f": 520,
+   "f": 478,
    "avant": 123099445,
    "apres": 122994045,
    "prix": 105400
   },
   {
    "achat": 3,
-   "f": 645,
+   "f": 603,
    "avant": 122994045,
    "apres": 119694045,
    "prix": 3300000
@@ -128,7 +113,7 @@
   "entree": 131
  },
  "provisoire": false,
- "fin_question_f": 855,
+ "fin_question_f": 813,
  "voix": "ep/009/sortie/voix.wav",
  "plans": [
   {
@@ -236,25 +221,10 @@
    "achat": 0,
    "credit": "Daniel Féau · Bien'ici",
    "de": 232,
-   "a": 282
+   "a": 286
   },
   {
-   "t": 9.388,
-   "scene": "duel",
-   "achat": 0,
-   "haut": "ep/009/sortie/medias/rooftop-1.jpg",
-   "bas": "ep/009/sortie/medias/passy-4.jpg",
-   "question": "Toi, lequel ?",
-   "gris_a": 10.138,
-   "plein_a": 10.538,
-   "titre": "Duel « Toi, lequel ? » : rooftop 8e 15 000 000 € / Passy 16e 9 950 000 € ; Passy se grise, le rooftop passe en plein écran",
-   "de": 282,
-   "a": 328,
-   "gris_a_f": 304,
-   "plein_a_f": 316
-  },
-  {
-   "t": 10.948,
+   "t": 9.548,
    "media": "ep/009/sortie/medias/chateau-1.jpg",
    "mv": [
     0.83,
@@ -268,13 +238,13 @@
    "type": "produit",
    "achat": 1,
    "credit": "BARNES · Figaro Propriétés",
-   "prix_a": 13.488,
-   "de": 328,
-   "a": 349,
-   "prix_a_f": 405
+   "prix_a": 12.088,
+   "de": 286,
+   "a": 307,
+   "prix_a_f": 363
   },
   {
-   "t": 11.628,
+   "t": 10.228,
    "media": "ep/009/sortie/medias/chateau-2.jpg",
    "mv": [
     0.17,
@@ -290,15 +260,15 @@
    "credit": "BARNES · Figaro Propriétés",
    "apercu": {
     "media": "ep/009/sortie/medias/helico-1.jpg",
-    "de": 353,
-    "a": 402,
+    "de": 311,
+    "a": 360,
     "texte": "Et plus haut ?"
    },
-   "de": 349,
-   "a": 405
+   "de": 307,
+   "a": 363
   },
   {
-   "t": 13.488,
+   "t": 12.088,
    "media": "ep/009/sortie/medias/chateau-4.jpg",
    "mv": [
     0.2,
@@ -312,11 +282,11 @@
    "type": "produit",
    "achat": 1,
    "credit": "BARNES · Figaro Propriétés",
-   "de": 405,
-   "a": 441
+   "de": 363,
+   "a": 399
   },
   {
-   "t": 14.688,
+   "t": 13.288,
    "media": "ep/009/sortie/medias/defender-4.jpg",
    "mv": [
     0.75,
@@ -330,13 +300,13 @@
    "type": "produit",
    "achat": 2,
    "credit": "Land Rover France",
-   "prix_a": 17.328,
-   "de": 441,
-   "a": 476,
-   "prix_a_f": 520
+   "prix_a": 15.928,
+   "de": 399,
+   "a": 434,
+   "prix_a_f": 478
   },
   {
-   "t": 15.868,
+   "t": 14.468,
    "media": "ep/009/sortie/medias/defender-1.jpg",
    "mv": [
     0.55,
@@ -350,11 +320,11 @@
    "type": "produit",
    "achat": 2,
    "credit": "Land Rover France",
-   "de": 476,
-   "a": 520
+   "de": 434,
+   "a": 478
   },
   {
-   "t": 17.328,
+   "t": 15.928,
    "media": "ep/009/sortie/medias/defender-3.jpg",
    "mv": [
     0.35,
@@ -368,11 +338,11 @@
    "type": "produit",
    "achat": 2,
    "credit": "Land Rover France",
-   "de": 520,
-   "a": 567
+   "de": 478,
+   "a": 525
   },
   {
-   "t": 18.888,
+   "t": 17.488,
    "media": "ep/009/sortie/medias/helico-1.jpg",
    "mv": [
     0.5,
@@ -386,13 +356,13 @@
    "type": "produit",
    "achat": 3,
    "credit": "HeliTrader",
-   "prix_a": 21.508,
-   "de": 567,
-   "a": 593,
-   "prix_a_f": 645
+   "prix_a": 20.108,
+   "de": 525,
+   "a": 551,
+   "prix_a_f": 603
   },
   {
-   "t": 19.768,
+   "t": 18.368,
    "media": "ep/009/sortie/medias/helico-2.jpg",
    "mv": [
     0.3,
@@ -406,11 +376,11 @@
    "type": "produit",
    "achat": 3,
    "credit": "HeliTrader",
-   "de": 593,
-   "a": 645
+   "de": 551,
+   "a": 603
   },
   {
-   "t": 21.508,
+   "t": 20.108,
    "media": "ep/009/sortie/medias/helico-4.jpg",
    "mv": [
     0.5,
@@ -424,11 +394,11 @@
    "type": "produit",
    "achat": 3,
    "credit": "HeliTrader",
-   "de": 645,
-   "a": 687
+   "de": 603,
+   "a": 645
   },
   {
-   "t": 22.908,
+   "t": 21.508,
    "scene": "versus",
    "vs": [
     0,
@@ -438,11 +408,11 @@
    "bas": "ep/009/sortie/medias/chateau-vs.jpg",
    "question": "Rooftop ou château : lequel tu lui offres ?",
    "titre": "Question : rooftop 15 000 000 € / château 3 800 000 €, « Rooftop ou château : lequel tu lui offres ? »",
-   "de": 687,
-   "a": 785
+   "de": 645,
+   "a": 743
   },
   {
-   "t": 26.168,
+   "t": 24.768,
    "scene": "fin",
    "media": "ep/009/sortie/medias/rooftop-1.jpg",
    "mv": [
@@ -455,11 +425,11 @@
    ],
    "titre": "Fin : le reste exact et la question ; « Abonne-toi » sur la dernière phrase (boucle vers l'ouverture)",
    "abonnement": [
-    885,
-    955
+    843,
+    913
    ],
-   "de": 785,
-   "a": 957
+   "de": 743,
+   "a": 915
   }
  ],
  "sous_titres": [
@@ -589,7 +559,7 @@
   },
   {
    "de": 232,
-   "a": 327,
+   "a": 285,
    "mots": [
     {
      "m": "avec",
@@ -610,268 +580,268 @@
    ]
   },
   {
-   "de": 328,
-   "a": 377,
+   "de": 286,
+   "a": 335,
    "mots": [
     {
      "m": "Un",
-     "de": 328
+     "de": 286
     },
     {
      "m": "château",
-     "de": 335
+     "de": 293
     },
     {
      "m": "aux",
-     "de": 345
+     "de": 303
     },
     {
      "m": "toitures",
-     "de": 349
+     "de": 307
     },
     {
      "m": "monument",
-     "de": 360
+     "de": 318
     }
    ]
   },
   {
-   "de": 377,
-   "a": 440,
+   "de": 335,
+   "a": 398,
    "mots": [
     {
      "m": "historique :",
-     "de": 377
+     "de": 335
     },
     {
      "m": "3,8",
-     "de": 405
+     "de": 363
     },
     {
      "m": "millions.",
-     "de": 423
+     "de": 381
     }
    ]
   },
   {
-   "de": 441,
-   "a": 469,
+   "de": 399,
+   "a": 427,
    "mots": [
     {
      "m": "Pour",
-     "de": 441
+     "de": 399
     },
     {
      "m": "ses",
-     "de": 445
+     "de": 403
     },
     {
      "m": "chantiers,",
-     "de": 451
+     "de": 409
     }
    ]
   },
   {
-   "de": 470,
-   "a": 550,
+   "de": 428,
+   "a": 508,
    "mots": [
     {
      "m": "un",
-     "de": 470
+     "de": 428
     },
     {
      "m": "Defender",
-     "de": 476
+     "de": 434
     },
     {
      "m": "130 :",
-     "de": 490
+     "de": 448
     },
     {
      "m": "105",
-     "de": 520
+     "de": 478
     },
     {
      "m": "400",
-     "de": 529
+     "de": 487
     }
    ]
   },
   {
-   "de": 550,
-   "a": 566,
+   "de": 508,
+   "a": 524,
    "mots": [
     {
      "m": "euros.",
-     "de": 550
+     "de": 508
     }
    ]
   },
   {
-   "de": 567,
-   "a": 644,
+   "de": 525,
+   "a": 602,
    "mots": [
     {
      "m": "Et",
-     "de": 567
+     "de": 525
     },
     {
      "m": "un",
-     "de": 571
+     "de": 529
     },
     {
      "m": "hélicoptère",
-     "de": 576
+     "de": 534
     },
     {
      "m": "Airbus",
-     "de": 593
+     "de": 551
     },
     {
      "m": "H130 :",
-     "de": 607
+     "de": 565
+    }
+   ]
+  },
+  {
+   "de": 603,
+   "a": 644,
+   "mots": [
+    {
+     "m": "3,3",
+     "de": 603
+    },
+    {
+     "m": "millions.",
+     "de": 625
     }
    ]
   },
   {
    "de": 645,
-   "a": 686,
-   "mots": [
-    {
-     "m": "3,3",
-     "de": 645
-    },
-    {
-     "m": "millions.",
-     "de": 667
-    }
-   ]
-  },
-  {
-   "de": 687,
-   "a": 741,
+   "a": 699,
    "mots": [
     {
      "m": "Rooftop",
-     "de": 687
+     "de": 645
     },
     {
      "m": "ou",
-     "de": 699
+     "de": 657
     },
     {
      "m": "château :",
-     "de": 705
+     "de": 663
     },
     {
      "m": "lequel",
-     "de": 729
+     "de": 687
     },
     {
      "m": "tu",
-     "de": 736
+     "de": 694
     }
    ]
   },
   {
-   "de": 741,
-   "a": 785,
+   "de": 699,
+   "a": 743,
    "mots": [
     {
      "m": "lui",
-     "de": 741
+     "de": 699
     },
     {
      "m": "offres ?",
-     "de": 747
+     "de": 705
     }
    ]
   },
   {
-   "de": 785,
-   "a": 854,
+   "de": 743,
+   "a": 812,
    "mots": [
     {
      "m": "Il",
-     "de": 785
+     "de": 743
     },
     {
      "m": "reste",
-     "de": 791
+     "de": 749
     },
     {
      "m": "119,7",
-     "de": 801
+     "de": 759
     },
     {
      "m": "millions.",
-     "de": 836
+     "de": 794
     }
    ]
   },
   {
-   "de": 855,
-   "a": 885,
+   "de": 813,
+   "a": 843,
    "mots": [
     {
      "m": "Je",
-     "de": 855
+     "de": 813
     },
     {
      "m": "les",
-     "de": 859
+     "de": 817
     },
     {
      "m": "file",
-     "de": 865
+     "de": 823
     },
     {
      "m": "à",
-     "de": 868
+     "de": 826
     },
     {
      "m": "qui ?",
-     "de": 873
+     "de": 831
     }
    ]
   },
   {
-   "de": 885,
-   "a": 913,
+   "de": 843,
+   "a": 871,
    "mots": [
     {
      "m": "Pour",
-     "de": 885
+     "de": 843
     },
     {
      "m": "plus",
-     "de": 891
+     "de": 849
     },
     {
      "m": "de",
-     "de": 897
+     "de": 855
     },
     {
      "m": "millions",
-     "de": 902
+     "de": 860
     },
     {
      "m": "à",
-     "de": 907
+     "de": 865
     }
    ]
   },
   {
-   "de": 913,
-   "a": 950,
+   "de": 871,
+   "a": 908,
    "mots": [
     {
      "m": "dépenser,",
-     "de": 913
+     "de": 871
     },
     {
      "m": "abonne-toi.",
-     "de": 938
+     "de": 896
     }
    ]
   }

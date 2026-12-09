@@ -20,22 +20,7 @@
   "sur": "Je les"
  },
  "fin_exacte": true,
- "duel": {
-  "achat": 0,
-  "choix": {
-   "court": "Rooftop, Paris 8e",
-   "prix": 15000000,
-   "mention": "292 m² · rooftop 145 m² avec piscine"
-  },
-  "autre": {
-   "nom": "Penthouse Passy, Paris 16e, 296 m², terrasse 450 m², vue tour Eiffel (Akoun Propriétés)",
-   "court": "Penthouse Passy, Paris 16e",
-   "prix": 9950000,
-   "mention": "296 m² · terrasse 450 m² · vue tour Eiffel",
-   "image": "passy-4.jpg",
-   "source": "https://www.french-property.com/fr/bien-a-vendre/3772-Allbnsubbpb6uzbc"
-  }
- },
+ "duel": null,
  "achats": [
   {
    "nom": "Penthouse rooftop, Paris 8e (Élysée/Matignon), 292 m², rooftop 145 m² avec piscine",

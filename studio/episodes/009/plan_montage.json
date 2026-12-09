@@ -114,29 +114,6 @@
   },
   {
    "t": {
-    "sur": "15 millions",
-    "fin": true,
-    "dec": 0.1
-   },
-   "scene": "duel",
-   "achat": 0,
-   "haut": "rooftop-1.jpg",
-   "bas": "passy-4.jpg",
-   "question": "Toi, lequel ?",
-   "gris_a": {
-    "sur": "15 millions",
-    "fin": true,
-    "dec": 0.85
-   },
-   "plein_a": {
-    "sur": "15 millions",
-    "fin": true,
-    "dec": 1.25
-   },
-   "titre": "Duel « Toi, lequel ? » : rooftop 8e 15 000 000 € / Passy 16e 9 950 000 € ; Passy se grise, le rooftop passe en plein écran"
-  },
-  {
-   "t": {
     "sur": "Un château"
    },
    "media": "chateau-1.jpg",
