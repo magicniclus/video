@@ -313,7 +313,7 @@ export const Panier = ({tl}) => {
   const c = tl.marque.couleurs;
   const abo = tl.plans.find((p) => p.abonnement);
   const planCourant = tl.plans.find((p) => frame >= p.de && frame < p.a) || tl.plans[tl.plans.length - 1];
-  const habillage = !['accroche', 'fin', 'montant', 'duel', 'ticket'].includes(planCourant.scene);
+  const habillage = !['accroche', 'fin', 'montant', 'duel', 'ticket'].includes(planCourant.scene) || (planCourant.scene === 'duel' && planCourant.plein_a_f !== undefined && frame >= planCourant.gris_a_f);
   const etapeCmp = planCourant.bien !== undefined ? planCourant.bien + 1 : 3;
   const stCache = planCourant.scene === 'trio' && frame < (planCourant.gris_a_f ?? planCourant.a);
   return <AbsoluteFill style={{backgroundColor: c.fond}}>
