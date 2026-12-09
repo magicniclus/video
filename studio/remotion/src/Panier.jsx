@@ -246,7 +246,7 @@ const Duel = ({tl, plan, f}) => {
   const c = tl.marque.couleurs, s = spring({frame: f, fps: 30, config: {damping: 15}});
   const g = interpolate(plan.de + f, [plan.gris_a_f, plan.gris_a_f + 8], [0, 1], clamp);
   const a = tl.duel.choix || tl.achats[tl.duel.achat], b = tl.duel.autre;
-  const bloc = (src, nom, prix, mention, haut, h, dx, gris) => <div style={{position: 'absolute', left: 0, right: 0, top: haut, height: h, overflow: 'hidden', transform: `translateX(${(1 - s) * dx}px)`, background: '#fff'}}>
+  const bloc = (src, nom, prix, mention, haut, h, dx, gris) => <div style={{position: 'absolute', left: 0, right: 0, top: haut, height: h, overflow: 'hidden', background: '#000'}}>
     <Img src={staticFile(src)} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 50%', transform: `scale(${1.02 + f * 0.0012})`, filter: `grayscale(${gris}) brightness(${1 - 0.5 * gris})`}} />
     <div style={{position: 'absolute', left: 0, top: haut === 0 ? 700 : 560, background: c.fond, borderLeft: `14px solid ${gris > 0.5 ? '#777' : c.accent}`, padding: '12px 30px 14px', borderRadius: '0 20px 20px 0', opacity: 1 - 0.35 * gris}}>
       <div style={{fontFamily: 'Inter', fontWeight: 700, fontSize: 40, color: c.texte}}>{nom}</div>
@@ -267,7 +267,7 @@ const Duel = ({tl, plan, f}) => {
 // Versus : deux achats déjà dans le panier, côte à côte, sous une question au spectateur (aucun n'est grisé)
 const Versus = ({tl, plan, f}) => {
   const c = tl.marque.couleurs, s = spring({frame: f, fps: 30, config: {damping: 15}}), q = spring({frame: f - 5, fps: 30, config: {damping: 12, stiffness: 170}});
-  const bloc = (i, src, haut, dx) => { const a = tl.achats[i]; return <div style={{position: 'absolute', left: 0, right: 0, top: haut, height: 960, overflow: 'hidden', transform: `translateX(${(1 - s) * dx}px)`, background: '#000'}}>
+  const bloc = (i, src, haut, dx) => { const a = tl.achats[i]; return <div style={{position: 'absolute', left: 0, right: 0, top: haut, height: 960, overflow: 'hidden', background: '#000'}}>
     <Img src={staticFile(src)} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: (plan.cadres || {})[i] || '50% 50%', transform: `scale(${1.02 + f * 0.0012})`}} />
     <div style={{position: 'absolute', left: 0, top: haut === 0 ? 560 : 420, background: c.fond, borderLeft: `14px solid ${c.accent}`, padding: '12px 30px 14px', borderRadius: '0 20px 20px 0'}}>
       <div style={{fontFamily: 'Inter', fontWeight: 700, fontSize: 40, color: c.texte}}>{a.court}</div>
@@ -331,7 +331,7 @@ export const Panier = ({tl}) => {
   const c = tl.marque.couleurs;
   const abo = tl.plans.find((p) => p.abonnement);
   const planCourant = tl.plans.find((p) => frame >= p.de && frame < p.a) || tl.plans[tl.plans.length - 1];
-  const habillage = !['accroche', 'fin', 'montant', 'duel', 'ticket', 'versus'].includes(planCourant.scene) || (planCourant.scene === 'duel' && planCourant.plein_a_f !== undefined && frame >= planCourant.gris_a_f);
+  const habillage = !['accroche', 'fin', 'montant', 'duel', 'ticket', 'versus'].includes(planCourant.scene) || (planCourant.scene === 'duel' && planCourant.plein_a_f !== undefined && (frame >= planCourant.gris_a_f || tl.etapes.some((e) => e.achat === planCourant.achat && e.f <= planCourant.de)));
   const etapeCmp = planCourant.bien !== undefined ? planCourant.bien + 1 : 3;
   const stCache = planCourant.scene === 'trio' && frame < (planCourant.gris_a_f ?? planCourant.a);
   return <AbsoluteFill style={{backgroundColor: c.fond}}>
