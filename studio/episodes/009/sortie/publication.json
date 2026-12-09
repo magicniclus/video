@@ -2,8 +2,8 @@
   "plateforme": "youtube",
   "chaine": "@northofstudio",
   "outil": "Upload-Post (profil default)",
-  "job_id": "c924cfbe62e24f90b1f0ebd5566ef9ae",
-  "video_youtube": "https://www.youtube.com/watch?v=_-5TaTJoqtk",
+  "job_id": "2fce44c869044dd8928ad94ecdf419d9",
+  "video_youtube": "https://www.youtube.com/watch?v=czqWWEb6lak",
   "mise_en_ligne": "2026-12-12T07:00:00+01:00",
   "mode": "envoyée le 2026-12-09, privée, publication programmée par YouTube (publishAt 2026-12-12T06:00:00Z), heure demandée par Nicolas : 7 h",
   "champs": {
@@ -17,6 +17,6 @@
     "tags": 16,
     "first_comment": "à poster et épingler à la mise en ligne"
   },
-  "remplace": "0CAIJAiMWa4 puis hh5-xGmue7I (supprimées le 2026-12-09)",
-  "note": "version _-5TaTJoqtk encore avec le duel : à remplacer par la version sans duel"
+  "remplace": "0CAIJAiMWa4, hh5-xGmue7I puis _-5TaTJoqtk (supprimées le 2026-12-09)",
+  "version": "sans duel, 30,5 s"
 }
