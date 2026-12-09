@@ -352,9 +352,9 @@ Ces règles viennent des retours de Nicolas et priment sur les passages plus anc
 
 ### Publication YouTube via Upload-Post
 - Publie toi-même sur YouTube par l'API Upload-Post (`POST https://api.upload-post.com/api/upload`). La clé est enregistrée dans l'environnement : ne l'écris jamais dans un fichier ni dans le chat.
-- Date : toujours deux jours après la livraison de la vidéo, à 12:00, heure de Paris (`scheduled_date` + `timezone: Europe/Paris`).
+- Date : toujours deux jours après la livraison de la vidéo, à 12:00, heure de Paris. Envoie la vidéo tout de suite sur YouTube, privée, avec `youtube_publish_at` (heure UTC, RFC3339) : elle apparaît alors dans YouTube Studio comme « Programmée ». N'utilise pas `scheduled_date`, qui garde la vidéo chez Upload-Post jusqu'à l'heure dite : Nicolas ne la voit nulle part avant.
 - Avant de programmer, fais valider la vidéo à Nicolas. La programmation part ensuite automatiquement, au plus tard deux jours avant la date de mise en ligne.
-- Remplis tous les champs : titre (100 caractères au plus) et description repris de `legende.txt` ; `tags` ; `categoryId` « 24 » (Divertissement) ; `privacyStatus` « public » ; `selfDeclaredMadeForKids` false ; `containsSyntheticMedia` true si la voix est générée ; `defaultLanguage` et `defaultAudioLanguage` « fr » ; miniature retenue dans `thumbnail` ; commentaire épinglé de l'épisode dans `first_comment`.
+- Remplis tous les champs : titre (100 caractères au plus) et description repris de `legende.txt` ; `tags` ; `categoryId` « 24 » (Divertissement) ; `privacyStatus` « public » ; `selfDeclaredMadeForKids` false ; `containsSyntheticMedia` true si la voix est générée ; `defaultLanguage` et `defaultAudioLanguage` « fr » ; miniature retenue dans `thumbnail` ; commentaire épinglé de l'épisode à rappeler à Nicolas (YouTube refuse les commentaires sur une vidéo encore privée). Tags : un `tags[]` par tag.
 - Vérifie la réponse (programmation acceptée, date) et note la date de mise en ligne dans `suivi.csv`.
 
 ## Usage courant

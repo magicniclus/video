@@ -2,8 +2,20 @@
   "plateforme": "youtube",
   "chaine": "@northofstudio",
   "outil": "Upload-Post (profil default)",
-  "job_id": "82cd930899604fa0a4651bb4ef585355",
+  "job_id": "72da197b5bad4ba2ae7bcce1971be161",
   "mise_en_ligne": "2026-12-11T12:00:00+01:00",
   "programme_le": "2026-12-09",
-  "champs": {"categoryId": "24", "privacyStatus": "public", "selfDeclaredMadeForKids": false, "containsSyntheticMedia": true, "defaultLanguage": "fr", "defaultAudioLanguage": "fr", "miniature": "miniature.png", "first_comment": "Tu offres quoi à ta mère ?", "tags": 15}
+  "champs": {
+    "categoryId": "24",
+    "privacyStatus": "private puis public le 11/12 à 12:00",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "defaultLanguage": "fr",
+    "defaultAudioLanguage": "fr",
+    "miniature": "miniature.png",
+    "first_comment": "à poster et épingler à la mise en ligne : Tu offres quoi à ta mère ?",
+    "tags": 15
+  },
+  "video_youtube": "https://www.youtube.com/watch?v=yWqNWwXp10I",
+  "mode": "envoyée sur YouTube le 2026-12-09, privée, publication programmée par YouTube (publishAt 2026-12-11T11:00:00Z)"
 }
