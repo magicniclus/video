@@ -1,0 +1,20 @@
+{
+  "plateforme": "youtube",
+  "chaine": "@northofstudio",
+  "outil": "Upload-Post (profil default)",
+  "job_id": "0059e470677b45a6891f555fd37cf916",
+  "video_youtube": "https://www.youtube.com/watch?v=SdWbU8dBQjo",
+  "mise_en_ligne": "2026-12-16T12:00:00+01:00",
+  "mode": "envoyée le 2026-12-13, privée, publication programmée par YouTube (publishAt 2026-12-16T11:00:00Z), date du brief",
+  "champs": {
+    "categoryId": "24",
+    "privacyStatus": "private puis public le 16/12 à 12:00",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "defaultLanguage": "fr",
+    "defaultAudioLanguage": "fr",
+    "miniature": "miniature-surprise.png",
+    "tags": 13,
+    "first_comment": "à poster et épingler à la mise en ligne"
+  }
+}

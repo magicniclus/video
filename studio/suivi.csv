@@ -7,3 +7,4 @@ numero,date,titre,type_accroche,miniature,leviers,duree_s,nb_achats,yt_spectateu
 8,2026-12-09,141 millions : j'offre une île entière à ma mère (et un œuf à 26 millions),surprise,chiffre (choisie),duel+relance(10s)+ticket,30.2,4,,,,,,,,,,
 9,2026-12-09,Mon père est couvreur : je lui offre un rooftop à 15 millions,chiffre,chiffre (choisie),relance(11s)+question,30.5,4,,,,,,,,,,
 10,2026-12-13,"50 millions à Dubaï : 3 villas, je n'en achète qu'une. Tu prends laquelle ?",chiffre,question (choisie),comparatif-trio+relance(aperçu 5.9s)+question,26.0,1,,,,,,,,,,
+12,2026-12-13,24 heures avec 141 millions : voilà mon ticket,surprise,surprise (choisie),ticket-horodaté+compteur-double+relance(aperçu 12.5s)+question,36.4,5,,,,,,,,,,
