@@ -1,0 +1,134 @@
+{
+ "numero": 12,
+ "titre": "24 heures avec 141 millions : voilà mon ticket",
+ "personne": null,
+ "budget": 141899445,
+ "devise": "EUR",
+ "contexte": "Budget fictif de 141 899 445 € (montant de l'EuroMillions du 10/11/2026). Prix et sources : sourcing.md (relevés du 13 décembre 2026).",
+ "compteur": {
+  "sens": "descend",
+  "libelle": "RESTE",
+  "depart": 141899445,
+  "double": "DÉPENSÉ"
+ },
+ "affichage": {
+  "sources": true,
+  "mention_illustration": false,
+  "numero_panier": false,
+  "prix_immediat": true
+ },
+ "accroche_ecran": {
+  "texte": "24 H",
+  "surtitre": "141 899 445 € · UN SEUL TICKET",
+  "detail": "Paris → Monaco"
+ },
+ "ticket_titre": "TICKET · 24 H",
+ "fin_question": {
+  "sur": "Toi"
+ },
+ "fin_exacte": true,
+ "fin_question_texte": "Toi, tu ajoutes quoi à mon ticket ?",
+ "achats": [
+  {
+   "nom": "Petit-déjeuner américain, Le Meurice (Paris)",
+   "court": "07:30 · Petit-déjeuner, Le Meurice",
+   "heure": "07:30",
+   "ticket": "Petit-déj Le Meurice",
+   "detail": [
+    "Paris · formule américaine"
+   ],
+   "prix": 75,
+   "approx": true,
+   "categorie": "repas",
+   "mots_cles": [
+    "petit-déjeuner"
+   ],
+   "images": [
+    "meurice-salle.jpg",
+    "meurice-fenetre.jpg"
+   ],
+   "source": "https://www.dorchestercollection.com/wp-content/uploads/paris-le-meurice-menu-petit-dejeuner.pdf",
+   "sponsorise": false
+  },
+  {
+   "nom": "Jet privé Paris → Nice, Cessna Citation CJ2 (avion entier, aller simple)",
+   "court": "09:30 · Jet privé Paris → Nice",
+   "heure": "09:30",
+   "ticket": "Jet Paris-Nice (estimation)",
+   "detail": [
+    "Citation CJ2 · estimation LunaJets"
+   ],
+   "prix": 9100,
+   "categorie": "transport",
+   "mots_cles": [
+    "jet"
+   ],
+   "images": [
+    "jet-piste.jpg",
+    "jet-vol.jpg"
+   ],
+   "source": "https://www.lunajets.com/en/private-jet-charter/fly-between-paris-and-nice",
+   "sponsorise": false
+  },
+  {
+   "nom": "Hélicoptère Nice → Monaco, Blade (1 siège)",
+   "court": "11:30 · Hélicoptère Nice → Monaco",
+   "heure": "11:30",
+   "ticket": "Hélico Nice-Monaco",
+   "detail": [
+    "Blade · tarif d'appel, 1 siège"
+   ],
+   "prix": 195,
+   "categorie": "transport",
+   "mots_cles": [
+    "hélicoptère"
+   ],
+   "images": [
+    "helico-1.jpg"
+   ],
+   "source": "https://www.nice.aeroport.fr/vols/helicopteres",
+   "sponsorise": false
+  },
+  {
+   "nom": "Appartement 4 chambres vue mer, Le Florestan, Larvotto, Monaco",
+   "court": "14:00 · Appartement à Monaco",
+   "heure": "14:00",
+   "ticket": "Appartement Monaco",
+   "detail": [
+    "4 chambres · 270 m² · vue mer"
+   ],
+   "prix": 22500000,
+   "categorie": "maison",
+   "mots_cles": [
+    "appartement"
+   ],
+   "images": [
+    "appart-salon-terrasse.jpg",
+    "appart-salon.jpg",
+    "appart-mer.jpg"
+   ],
+   "source": "https://www.miells.com/sales/luxury-4-bedroom-apartment-larvotto-sea-view-monaco/",
+   "sponsorise": false
+  },
+  {
+   "nom": "Dîner au Louis XV – Alain Ducasse, menu Agape (hors boissons)",
+   "court": "20:30 · Dîner au Louis XV",
+   "heure": "20:30",
+   "ticket": "Dîner Louis XV",
+   "detail": [
+    "Menu Agape · hors boissons"
+   ],
+   "prix": 420,
+   "categorie": "repas",
+   "mots_cles": [
+    "dîner"
+   ],
+   "images": [
+    "louis-salle.jpg",
+    "louis-plat.jpg"
+   ],
+   "source": "https://www.montecarlosbm.com/fr/activites/dejeuners-diners-gourmets-louis-xv-alain-ducasse",
+   "sponsorise": false
+  }
+ ]
+}

@@ -1,0 +1,350 @@
+{
+ "note": "Ticket de 24 heures, 5 lignes horodatées. Chaque plan est accroché à un mot de la voix.",
+ "fin": {
+  "sur": "abonne-toi",
+  "fin": true,
+  "dec": 0.35
+ },
+ "plans": [
+  {
+   "t": 0.0,
+   "scene": "montant",
+   "media": "appart-terrasse.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1,
+    0.5,
+    0.55,
+    1.07
+   ],
+   "titre": "Accroche surprise : la terrasse vue mer de l'appartement + « 24 H »",
+   "credit": "Miells Monaco Real Estate"
+  },
+  {
+   "t": {
+    "sur": "Dîner"
+   },
+   "scene": "montant",
+   "media": "louis-salle.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1.06,
+    0.5,
+    0.5,
+    1
+   ],
+   "titre": "« Dîner à Monaco » : la salle du Louis XV",
+   "credit": "Monte-Carlo Société des Bains de Mer"
+  },
+  {
+   "t": {
+    "sur": "Un appartement"
+   },
+   "scene": "montant",
+   "media": "appart-mer.jpg",
+   "mv": [
+    0.5,
+    0.45,
+    1,
+    0.5,
+    0.55,
+    1.07
+   ],
+   "titre": "« Un appartement à 22,5 millions entre les deux »",
+   "credit": "Miells Monaco Real Estate"
+  },
+  {
+   "t": {
+    "sur": "Voilà"
+   },
+   "scene": "montant",
+   "media": "clips/paris/tour-eiffel-ciel-bleu.mp4",
+   "mv": [
+    0.5,
+    0.5,
+    1,
+    0.5,
+    0.5,
+    1.05
+   ],
+   "titre": "« Mon ticket de 24 heures » : Paris, le matin",
+   "illustration": true,
+   "credit": "Mixkit"
+  },
+  {
+   "t": {
+    "sur": "7 h 30"
+   },
+   "media": "meurice-salle.jpg",
+   "mv": [
+    0.5,
+    0.6,
+    1,
+    0.5,
+    0.4,
+    1.07
+   ],
+   "titre": "1/5 07:30 Le Meurice : la salle, étiquette ≈ 75 €",
+   "type": "produit",
+   "achat": 0,
+   "credit": "Le Meurice · Dorchester Collection",
+   "prix_a": {
+    "sur": "75"
+   },
+   "etiquette_haut": 880
+  },
+  {
+   "t": {
+    "sur": "75"
+   },
+   "media": "meurice-fenetre.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1.07,
+    0.5,
+    0.5,
+    1
+   ],
+   "titre": "Les tables près des fenêtres",
+   "type": "produit",
+   "achat": 0,
+   "credit": "Le Meurice · Dorchester Collection",
+   "etiquette_haut": 880
+  },
+  {
+   "t": {
+    "sur": "9 h 30"
+   },
+   "media": "jet-piste.jpg",
+   "mv": [
+    0.4,
+    0.5,
+    1,
+    0.55,
+    0.5,
+    1.07
+   ],
+   "titre": "2/5 09:30 Citation CJ2, étiquette 9 100 € (estimation) ; aperçu flouté de l'appartement (relance)",
+   "type": "produit",
+   "achat": 1,
+   "credit": "LunaJets",
+   "prix_a": {
+    "sur": "9 100"
+   },
+   "apercu": {
+    "media": "appart-salon-terrasse.jpg",
+    "de": {
+     "sur": "9 h 30",
+     "dec": 0.15
+    },
+    "a": {
+     "sur": "9 100",
+     "dec": -0.1
+    },
+    "texte": "Et à 14 h ?"
+   },
+   "etiquette_haut": 880
+  },
+  {
+   "t": {
+    "sur": "9 100"
+   },
+   "media": "jet-vol.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1.07,
+    0.6,
+    0.45,
+    1
+   ],
+   "titre": "Le CJ2 en vol",
+   "type": "produit",
+   "achat": 1,
+   "credit": "LunaJets",
+   "etiquette_haut": 880
+  },
+  {
+   "t": {
+    "sur": "11 h 30"
+   },
+   "media": "helico-1.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1,
+    0.5,
+    0.5,
+    1.07
+   ],
+   "titre": "3/5 11:30 Hélicoptère (illustration : Airbus H130, le modèle de Blade), étiquette 195 €",
+   "type": "produit",
+   "achat": 2,
+   "credit": "Illustration : Airbus H130 (HeliTrader)",
+   "prix_a": {
+    "sur": "195"
+   },
+   "etiquette_haut": 880
+  },
+  {
+   "t": {
+    "sur": "195"
+   },
+   "media": "clips/monaco/port-vu-de-haut.mp4",
+   "mv": [
+    0.5,
+    0.5,
+    1,
+    0.5,
+    0.5,
+    1.05
+   ],
+   "titre": "Arrivée sur Monaco vue du ciel",
+   "type": "produit",
+   "achat": 2,
+   "illustration": true,
+   "credit": "Illustration : Monaco",
+   "etiquette_haut": 880
+  },
+  {
+   "t": {
+    "sur": "14 h"
+   },
+   "media": "appart-salon-terrasse.jpg",
+   "mv": [
+    0.6,
+    0.5,
+    1,
+    0.4,
+    0.5,
+    1.06
+   ],
+   "titre": "4/5 14:00 L'appartement : salon de terrasse, étiquette 22 500 000 €",
+   "type": "produit",
+   "achat": 3,
+   "credit": "Miells Monaco Real Estate",
+   "prix_a": {
+    "sur": "22",
+    "occ": 2
+   },
+   "etiquette_haut": 880
+  },
+  {
+   "t": {
+    "sur": "Monaco",
+    "occ": 2
+   },
+   "media": "appart-terrasse.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1.08,
+    0.5,
+    0.6,
+    1
+   ],
+   "titre": "La terrasse vue mer",
+   "type": "produit",
+   "achat": 3,
+   "credit": "Miells Monaco Real Estate",
+   "etiquette_haut": 880
+  },
+  {
+   "t": {
+    "sur": "22",
+    "occ": 2
+   },
+   "media": "appart-salon.jpg",
+   "mv": [
+    0.4,
+    0.5,
+    1,
+    0.6,
+    0.5,
+    1.05
+   ],
+   "titre": "Le salon",
+   "type": "produit",
+   "achat": 3,
+   "credit": "Miells Monaco Real Estate",
+   "etiquette_haut": 880
+  },
+  {
+   "t": {
+    "sur": "20 h 30"
+   },
+   "media": "louis-salle.jpg",
+   "mv": [
+    0.5,
+    0.45,
+    1.07,
+    0.5,
+    0.55,
+    1
+   ],
+   "titre": "5/5 20:30 Le Louis XV, étiquette 420 €",
+   "type": "produit",
+   "achat": 4,
+   "credit": "Monte-Carlo Société des Bains de Mer",
+   "prix_a": {
+    "sur": "420"
+   },
+   "etiquette_haut": 880
+  },
+  {
+   "t": {
+    "sur": "420"
+   },
+   "media": "louis-plat.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1,
+    0.5,
+    0.5,
+    1.08
+   ],
+   "titre": "Un plat du menu Agape",
+   "type": "produit",
+   "achat": 4,
+   "credit": "Monte-Carlo SBM · © Matteo Carassale",
+   "etiquette_haut": 880
+  },
+  {
+   "t": {
+    "sur": "Total"
+   },
+   "scene": "ticket",
+   "titre": "Ticket de caisse : les 5 lignes horodatées, prix exacts, total ≈ 22 509 790 €"
+  },
+  {
+   "t": {
+    "sur": "Il reste"
+   },
+   "scene": "fin",
+   "media": "clips/monaco/port-hercule-yachts.mp4",
+   "mv": [
+    0.5,
+    0.5,
+    1.05,
+    0.5,
+    0.5,
+    1
+   ],
+   "titre": "Fin : reste exact, « Toi, tu ajoutes quoi à mon ticket ? », pastille « Abonne-toi »",
+   "abonnement": [
+    {
+     "sur": "Pour plus"
+    },
+    {
+     "sur": "abonne-toi",
+     "fin": true,
+     "dec": 0.3
+    }
+   ]
+  }
+ ]
+}

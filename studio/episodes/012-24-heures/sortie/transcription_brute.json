@@ -1,0 +1,929 @@
+{
+ "mots_reconnus": [
+  {
+   "mot": "petit",
+   "debut": 0.0,
+   "fin": 0.36
+  },
+  {
+   "mot": "-déjeuner",
+   "debut": 0.36,
+   "fin": 0.82
+  },
+  {
+   "mot": "à",
+   "debut": 0.82,
+   "fin": 1.0
+  },
+  {
+   "mot": "Paris.",
+   "debut": 1.0,
+   "fin": 1.66
+  },
+  {
+   "mot": "Dîner",
+   "debut": 2.0,
+   "fin": 2.2
+  },
+  {
+   "mot": "à",
+   "debut": 2.2,
+   "fin": 2.44
+  },
+  {
+   "mot": "Monaco.",
+   "debut": 2.44,
+   "fin": 2.9
+  },
+  {
+   "mot": "Un",
+   "debut": 3.12,
+   "fin": 3.26
+  },
+  {
+   "mot": "appartement",
+   "debut": 3.26,
+   "fin": 3.7
+  },
+  {
+   "mot": "à",
+   "debut": 3.7,
+   "fin": 3.96
+  },
+  {
+   "mot": "22",
+   "debut": 3.96,
+   "fin": 4.26
+  },
+  {
+   "mot": "millions",
+   "debut": 4.26,
+   "fin": 4.56
+  },
+  {
+   "mot": "et",
+   "debut": 4.56,
+   "fin": 4.76
+  },
+  {
+   "mot": "demi",
+   "debut": 4.76,
+   "fin": 4.9
+  },
+  {
+   "mot": "entre",
+   "debut": 4.9,
+   "fin": 5.24
+  },
+  {
+   "mot": "les",
+   "debut": 5.24,
+   "fin": 5.42
+  },
+  {
+   "mot": "deux.",
+   "debut": 5.42,
+   "fin": 5.56
+  },
+  {
+   "mot": "Voilà",
+   "debut": 5.96,
+   "fin": 6.14
+  },
+  {
+   "mot": "mon",
+   "debut": 6.14,
+   "fin": 6.3
+  },
+  {
+   "mot": "ticket",
+   "debut": 6.3,
+   "fin": 6.56
+  },
+  {
+   "mot": "de",
+   "debut": 6.56,
+   "fin": 6.76
+  },
+  {
+   "mot": "24",
+   "debut": 6.76,
+   "fin": 7.06
+  },
+  {
+   "mot": "heures",
+   "debut": 7.06,
+   "fin": 7.44
+  },
+  {
+   "mot": "avec",
+   "debut": 7.44,
+   "fin": 7.74
+  },
+  {
+   "mot": "141",
+   "debut": 7.74,
+   "fin": 8.54
+  },
+  {
+   "mot": "millions.",
+   "debut": 8.54,
+   "fin": 8.92
+  },
+  {
+   "mot": "7",
+   "debut": 9.16,
+   "fin": 9.36
+  },
+  {
+   "mot": "h",
+   "debut": 9.36,
+   "fin": 9.54
+  },
+  {
+   "mot": "30,",
+   "debut": 9.54,
+   "fin": 9.88
+  },
+  {
+   "mot": "petit",
+   "debut": 10.28,
+   "fin": 10.46
+  },
+  {
+   "mot": "-déjeuner.",
+   "debut": 10.46,
+   "fin": 11.08
+  },
+  {
+   "mot": "75",
+   "debut": 11.34,
+   "fin": 11.68
+  },
+  {
+   "mot": "euros.",
+   "debut": 11.68,
+   "fin": 12.1
+  },
+  {
+   "mot": "compon9",
+   "debut": 12.36,
+   "fin": 12.52
+  },
+  {
+   "mot": "h",
+   "debut": 12.52,
+   "fin": 12.7
+  },
+  {
+   "mot": "30,",
+   "debut": 12.7,
+   "fin": 13.2
+  },
+  {
+   "mot": "jet",
+   "debut": 13.4,
+   "fin": 13.58
+  },
+  {
+   "mot": "privé.",
+   "debut": 13.58,
+   "fin": 14.16
+  },
+  {
+   "mot": "9",
+   "debut": 14.36,
+   "fin": 14.68
+  },
+  {
+   "mot": "100",
+   "debut": 14.68,
+   "fin": 15.06
+  },
+  {
+   "mot": "euros.",
+   "debut": 15.06,
+   "fin": 15.5
+  },
+  {
+   "mot": "11",
+   "debut": 15.68,
+   "fin": 15.9
+  },
+  {
+   "mot": "h",
+   "debut": 15.9,
+   "fin": 16.04
+  },
+  {
+   "mot": "30,",
+   "debut": 16.04,
+   "fin": 16.56
+  },
+  {
+   "mot": "hélicoptère.",
+   "debut": 16.82,
+   "fin": 17.6
+  },
+  {
+   "mot": "195",
+   "debut": 17.92,
+   "fin": 18.44
+  },
+  {
+   "mot": "euros.",
+   "debut": 18.44,
+   "fin": 18.88
+  },
+  {
+   "mot": "compon14",
+   "debut": 19.08,
+   "fin": 19.44
+  },
+  {
+   "mot": "h,",
+   "debut": 19.44,
+   "fin": 19.82
+  },
+  {
+   "mot": "un",
+   "debut": 20.08,
+   "fin": 20.32
+  },
+  {
+   "mot": "appartement",
+   "debut": 20.32,
+   "fin": 20.76
+  },
+  {
+   "mot": "à",
+   "debut": 20.76,
+   "fin": 20.9
+  },
+  {
+   "mot": "Monaco.",
+   "debut": 20.9,
+   "fin": 21.32
+  },
+  {
+   "mot": "22",
+   "debut": 21.76,
+   "fin": 22.04
+  },
+  {
+   "mot": "millions",
+   "debut": 22.04,
+   "fin": 22.36
+  },
+  {
+   "mot": "et",
+   "debut": 22.36,
+   "fin": 22.52
+  },
+  {
+   "mot": "demi.",
+   "debut": 22.52,
+   "fin": 22.7
+  },
+  {
+   "mot": "20",
+   "debut": 22.7,
+   "fin": 23.18
+  },
+  {
+   "mot": "h",
+   "debut": 23.18,
+   "fin": 23.36
+  },
+  {
+   "mot": "30,",
+   "debut": 23.36,
+   "fin": 23.74
+  },
+  {
+   "mot": "dîner",
+   "debut": 24.22,
+   "fin": 24.42
+  },
+  {
+   "mot": "trois",
+   "debut": 24.42,
+   "fin": 24.78
+  },
+  {
+   "mot": "étoiles.",
+   "debut": 24.78,
+   "fin": 25.3
+  },
+  {
+   "mot": "420",
+   "debut": 25.5,
+   "fin": 26.0
+  },
+  {
+   "mot": "euros.",
+   "debut": 26.0,
+   "fin": 26.44
+  },
+  {
+   "mot": "Total",
+   "debut": 26.68,
+   "fin": 26.98
+  },
+  {
+   "mot": "22",
+   "debut": 26.98,
+   "fin": 27.86
+  },
+  {
+   "mot": ",5",
+   "debut": 27.86,
+   "fin": 28.64
+  },
+  {
+   "mot": "millions.",
+   "debut": 28.64,
+   "fin": 28.94
+  },
+  {
+   "mot": "Il",
+   "debut": 29.22,
+   "fin": 29.36
+  },
+  {
+   "mot": "reste",
+   "debut": 29.36,
+   "fin": 29.74
+  },
+  {
+   "mot": "119",
+   "debut": 29.74,
+   "fin": 30.48
+  },
+  {
+   "mot": ",4",
+   "debut": 30.48,
+   "fin": 31.14
+  },
+  {
+   "mot": "millions.",
+   "debut": 31.14,
+   "fin": 31.52
+  },
+  {
+   "mot": "Toi,",
+   "debut": 31.78,
+   "fin": 32.2
+  },
+  {
+   "mot": "tu",
+   "debut": 32.36,
+   "fin": 32.4
+  },
+  {
+   "mot": "ajoutes",
+   "debut": 32.4,
+   "fin": 32.7
+  },
+  {
+   "mot": "quoi",
+   "debut": 32.7,
+   "fin": 32.78
+  },
+  {
+   "mot": "à",
+   "debut": 32.78,
+   "fin": 32.88
+  },
+  {
+   "mot": "mon",
+   "debut": 32.88,
+   "fin": 33.0
+  },
+  {
+   "mot": "ticket",
+   "debut": 33.0,
+   "fin": 33.24
+  },
+  {
+   "mot": "?",
+   "debut": 33.24,
+   "fin": 33.6
+  },
+  {
+   "mot": "Pour",
+   "debut": 33.6,
+   "fin": 33.82
+  },
+  {
+   "mot": "plus",
+   "debut": 33.82,
+   "fin": 34.06
+  },
+  {
+   "mot": "de",
+   "debut": 34.06,
+   "fin": 34.24
+  },
+  {
+   "mot": "millions",
+   "debut": 34.24,
+   "fin": 34.42
+  },
+  {
+   "mot": "à",
+   "debut": 34.42,
+   "fin": 34.62
+  },
+  {
+   "mot": "dépenser,",
+   "debut": 34.62,
+   "fin": 35.24
+  },
+  {
+   "mot": "abonne",
+   "debut": 35.5,
+   "fin": 35.68
+  },
+  {
+   "mot": "-toi",
+   "debut": 35.68,
+   "fin": 35.8
+  },
+  {
+   "mot": "!",
+   "debut": 35.8,
+   "fin": 36.02
+  }
+ ],
+ "mots": [
+  {
+   "mot": "Petit-déjeuner",
+   "debut": 0.0,
+   "fin": 0.82,
+   "approx": true
+  },
+  {
+   "mot": "à",
+   "debut": 0.82,
+   "fin": 1.0
+  },
+  {
+   "mot": "Paris.",
+   "debut": 1.0,
+   "fin": 1.66
+  },
+  {
+   "mot": "Dîner",
+   "debut": 2.0,
+   "fin": 2.2
+  },
+  {
+   "mot": "à",
+   "debut": 2.2,
+   "fin": 2.44
+  },
+  {
+   "mot": "Monaco.",
+   "debut": 2.44,
+   "fin": 2.9
+  },
+  {
+   "mot": "Un",
+   "debut": 3.12,
+   "fin": 3.26
+  },
+  {
+   "mot": "appartement",
+   "debut": 3.26,
+   "fin": 3.7
+  },
+  {
+   "mot": "à",
+   "debut": 3.7,
+   "fin": 3.96
+  },
+  {
+   "mot": "22",
+   "debut": 3.96,
+   "fin": 4.26
+  },
+  {
+   "mot": "millions",
+   "debut": 4.26,
+   "fin": 4.56
+  },
+  {
+   "mot": "et",
+   "debut": 4.56,
+   "fin": 4.76
+  },
+  {
+   "mot": "demi",
+   "debut": 4.76,
+   "fin": 4.9
+  },
+  {
+   "mot": "entre",
+   "debut": 4.9,
+   "fin": 5.24
+  },
+  {
+   "mot": "les",
+   "debut": 5.24,
+   "fin": 5.42
+  },
+  {
+   "mot": "deux.",
+   "debut": 5.42,
+   "fin": 5.56
+  },
+  {
+   "mot": "Voilà",
+   "debut": 5.96,
+   "fin": 6.14
+  },
+  {
+   "mot": "mon",
+   "debut": 6.14,
+   "fin": 6.3
+  },
+  {
+   "mot": "ticket",
+   "debut": 6.3,
+   "fin": 6.56
+  },
+  {
+   "mot": "de",
+   "debut": 6.56,
+   "fin": 6.76
+  },
+  {
+   "mot": "24",
+   "debut": 6.76,
+   "fin": 7.06
+  },
+  {
+   "mot": "heures",
+   "debut": 7.06,
+   "fin": 7.44
+  },
+  {
+   "mot": "avec",
+   "debut": 7.44,
+   "fin": 7.74
+  },
+  {
+   "mot": "141",
+   "debut": 7.74,
+   "fin": 8.54
+  },
+  {
+   "mot": "millions.",
+   "debut": 8.54,
+   "fin": 8.92
+  },
+  {
+   "mot": "7",
+   "debut": 9.16,
+   "fin": 9.36
+  },
+  {
+   "mot": "h",
+   "debut": 9.36,
+   "fin": 9.54
+  },
+  {
+   "mot": "30,",
+   "debut": 9.54,
+   "fin": 9.88
+  },
+  {
+   "mot": "petit-déjeuner",
+   "debut": 10.28,
+   "fin": 10.68,
+   "approx": true
+  },
+  {
+   "mot": ":",
+   "debut": 10.68,
+   "fin": 11.08,
+   "approx": true
+  },
+  {
+   "mot": "75",
+   "debut": 11.34,
+   "fin": 11.68
+  },
+  {
+   "mot": "euros.",
+   "debut": 11.68,
+   "fin": 12.1
+  },
+  {
+   "mot": "9",
+   "debut": 12.36,
+   "fin": 12.52,
+   "approx": true
+  },
+  {
+   "mot": "h",
+   "debut": 12.52,
+   "fin": 12.7
+  },
+  {
+   "mot": "30,",
+   "debut": 12.7,
+   "fin": 13.2
+  },
+  {
+   "mot": "jet",
+   "debut": 13.4,
+   "fin": 13.58
+  },
+  {
+   "mot": "privé",
+   "debut": 13.58,
+   "fin": 14.16
+  },
+  {
+   "mot": ":",
+   "debut": 14.16,
+   "fin": 14.36,
+   "approx": true
+  },
+  {
+   "mot": "9",
+   "debut": 14.36,
+   "fin": 14.68
+  },
+  {
+   "mot": "100",
+   "debut": 14.68,
+   "fin": 15.06
+  },
+  {
+   "mot": "euros.",
+   "debut": 15.06,
+   "fin": 15.5
+  },
+  {
+   "mot": "11",
+   "debut": 15.68,
+   "fin": 15.9
+  },
+  {
+   "mot": "h",
+   "debut": 15.9,
+   "fin": 16.04
+  },
+  {
+   "mot": "30,",
+   "debut": 16.04,
+   "fin": 16.56
+  },
+  {
+   "mot": "hélicoptère",
+   "debut": 16.82,
+   "fin": 17.6
+  },
+  {
+   "mot": ":",
+   "debut": 17.6,
+   "fin": 17.92,
+   "approx": true
+  },
+  {
+   "mot": "195",
+   "debut": 17.92,
+   "fin": 18.44
+  },
+  {
+   "mot": "euros.",
+   "debut": 18.44,
+   "fin": 18.88
+  },
+  {
+   "mot": "14",
+   "debut": 19.08,
+   "fin": 19.44,
+   "approx": true
+  },
+  {
+   "mot": "h,",
+   "debut": 19.44,
+   "fin": 19.82
+  },
+  {
+   "mot": "un",
+   "debut": 20.08,
+   "fin": 20.32
+  },
+  {
+   "mot": "appartement",
+   "debut": 20.32,
+   "fin": 20.76
+  },
+  {
+   "mot": "à",
+   "debut": 20.76,
+   "fin": 20.9
+  },
+  {
+   "mot": "Monaco",
+   "debut": 20.9,
+   "fin": 21.32
+  },
+  {
+   "mot": ":",
+   "debut": 21.32,
+   "fin": 21.76,
+   "approx": true
+  },
+  {
+   "mot": "22",
+   "debut": 21.76,
+   "fin": 22.04
+  },
+  {
+   "mot": "millions",
+   "debut": 22.04,
+   "fin": 22.36
+  },
+  {
+   "mot": "et",
+   "debut": 22.36,
+   "fin": 22.52
+  },
+  {
+   "mot": "demi.",
+   "debut": 22.52,
+   "fin": 22.7
+  },
+  {
+   "mot": "20",
+   "debut": 22.7,
+   "fin": 23.18
+  },
+  {
+   "mot": "h",
+   "debut": 23.18,
+   "fin": 23.36
+  },
+  {
+   "mot": "30,",
+   "debut": 23.36,
+   "fin": 23.74
+  },
+  {
+   "mot": "dîner",
+   "debut": 24.22,
+   "fin": 24.42
+  },
+  {
+   "mot": "trois",
+   "debut": 24.42,
+   "fin": 24.78
+  },
+  {
+   "mot": "étoiles",
+   "debut": 24.78,
+   "fin": 25.3
+  },
+  {
+   "mot": ":",
+   "debut": 25.3,
+   "fin": 25.5,
+   "approx": true
+  },
+  {
+   "mot": "420",
+   "debut": 25.5,
+   "fin": 26.0
+  },
+  {
+   "mot": "euros.",
+   "debut": 26.0,
+   "fin": 26.44
+  },
+  {
+   "mot": "Total",
+   "debut": 26.68,
+   "fin": 26.98
+  },
+  {
+   "mot": ":",
+   "debut": 26.98,
+   "fin": 27.81,
+   "approx": true
+  },
+  {
+   "mot": "22,5",
+   "debut": 27.81,
+   "fin": 28.64,
+   "approx": true
+  },
+  {
+   "mot": "millions.",
+   "debut": 28.64,
+   "fin": 28.94
+  },
+  {
+   "mot": "Il",
+   "debut": 29.22,
+   "fin": 29.36
+  },
+  {
+   "mot": "reste",
+   "debut": 29.36,
+   "fin": 29.74
+  },
+  {
+   "mot": "119,4",
+   "debut": 29.74,
+   "fin": 31.14,
+   "approx": true
+  },
+  {
+   "mot": "millions.",
+   "debut": 31.14,
+   "fin": 31.52
+  },
+  {
+   "mot": "Toi,",
+   "debut": 31.78,
+   "fin": 32.2
+  },
+  {
+   "mot": "tu",
+   "debut": 32.36,
+   "fin": 32.4
+  },
+  {
+   "mot": "ajoutes",
+   "debut": 32.4,
+   "fin": 32.7
+  },
+  {
+   "mot": "quoi",
+   "debut": 32.7,
+   "fin": 32.78
+  },
+  {
+   "mot": "à",
+   "debut": 32.78,
+   "fin": 32.88
+  },
+  {
+   "mot": "mon",
+   "debut": 32.88,
+   "fin": 33.0
+  },
+  {
+   "mot": "ticket",
+   "debut": 33.0,
+   "fin": 33.24
+  },
+  {
+   "mot": "?",
+   "debut": 33.24,
+   "fin": 33.6
+  },
+  {
+   "mot": "Pour",
+   "debut": 33.6,
+   "fin": 33.82
+  },
+  {
+   "mot": "plus",
+   "debut": 33.82,
+   "fin": 34.06
+  },
+  {
+   "mot": "de",
+   "debut": 34.06,
+   "fin": 34.24
+  },
+  {
+   "mot": "millions",
+   "debut": 34.24,
+   "fin": 34.42
+  },
+  {
+   "mot": "à",
+   "debut": 34.42,
+   "fin": 34.62
+  },
+  {
+   "mot": "dépenser,",
+   "debut": 34.62,
+   "fin": 35.24
+  },
+  {
+   "mot": "abonne-toi.",
+   "debut": 35.5,
+   "fin": 36.02,
+   "approx": true
+  }
+ ]
+}

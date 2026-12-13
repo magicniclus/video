@@ -1,0 +1,939 @@
+{
+ "fps": 30,
+ "ticket_titre": "TICKET · 24 H",
+ "comparatif": null,
+ "duel": null,
+ "ticket_repere": null,
+ "largeur": 1080,
+ "hauteur": 1920,
+ "duree": 1091,
+ "marque": {
+  "nom_chaine": "North of Studio",
+  "phrase_ouverture": "",
+  "phrase_fin": "Il reste {reste}. Je les file à qui ?",
+  "couleurs": {
+   "fond": "#0B0B0C",
+   "texte": "#FFFFFF",
+   "accent": "#D4AF37",
+   "depense": "#E5484D"
+  },
+  "police_titres": "Anton",
+  "police_texte": "Inter",
+  "logo": null,
+  "affichage": {
+   "sources": true,
+   "mention_illustration": false,
+   "numero_panier": false,
+   "prix_immediat": true
+  }
+ },
+ "numero": 12,
+ "budget": 141899445,
+ "achats": [
+  {
+   "nom": "Petit-déjeuner américain, Le Meurice (Paris)",
+   "prix": 75,
+   "court": "07:30 · Petit-déjeuner, Le Meurice",
+   "detail": [
+    "Paris · formule américaine"
+   ],
+   "approx": true,
+   "heure": "07:30",
+   "ticket": "Petit-déj Le Meurice"
+  },
+  {
+   "nom": "Jet privé Paris → Nice, Cessna Citation CJ2 (avion entier, aller simple)",
+   "prix": 9100,
+   "court": "09:30 · Jet privé Paris → Nice",
+   "detail": [
+    "Citation CJ2 · estimation LunaJets"
+   ],
+   "heure": "09:30",
+   "ticket": "Jet Paris-Nice (estimation)"
+  },
+  {
+   "nom": "Hélicoptère Nice → Monaco, Blade (1 siège)",
+   "prix": 195,
+   "court": "11:30 · Hélicoptère Nice → Monaco",
+   "detail": [
+    "Blade · tarif d'appel, 1 siège"
+   ],
+   "heure": "11:30",
+   "ticket": "Hélico Nice-Monaco"
+  },
+  {
+   "nom": "Appartement 4 chambres vue mer, Le Florestan, Larvotto, Monaco",
+   "prix": 22500000,
+   "court": "14:00 · Appartement à Monaco",
+   "detail": [
+    "4 chambres · 270 m² · vue mer"
+   ],
+   "heure": "14:00",
+   "ticket": "Appartement Monaco"
+  },
+  {
+   "nom": "Dîner au Louis XV – Alain Ducasse, menu Agape (hors boissons)",
+   "prix": 420,
+   "court": "20:30 · Dîner au Louis XV",
+   "detail": [
+    "Menu Agape · hors boissons"
+   ],
+   "heure": "20:30",
+   "ticket": "Dîner Louis XV"
+  }
+ ],
+ "nb": 5,
+ "etapes": [
+  {
+   "achat": 0,
+   "f": 340,
+   "avant": 141899445,
+   "apres": 141899370,
+   "prix": 75
+  },
+  {
+   "achat": 1,
+   "f": 431,
+   "avant": 141899370,
+   "apres": 141890270,
+   "prix": 9100
+  },
+  {
+   "achat": 2,
+   "f": 538,
+   "avant": 141890270,
+   "apres": 141890075,
+   "prix": 195
+  },
+  {
+   "achat": 3,
+   "f": 653,
+   "avant": 141890075,
+   "apres": 119390075,
+   "prix": 22500000
+  },
+  {
+   "achat": 4,
+   "f": 765,
+   "avant": 119390075,
+   "apres": 119389655,
+   "prix": 420
+  }
+ ],
+ "reste": 119389655,
+ "reste_parle": "119 millions",
+ "accroche": {
+  "texte": "24 H",
+  "surtitre": "141 899 445 € · UN SEUL TICKET",
+  "detail": "Paris → Monaco"
+ },
+ "fin_texte": [
+  "Il reste",
+  "≈ 119 389 655 €",
+  "Toi, tu ajoutes quoi à mon ticket ?"
+ ],
+ "compteur": {
+  "sens": "descend",
+  "libelle": "RESTE",
+  "depart": 141899445,
+  "double": "DÉPENSÉ",
+  "entree": 60
+ },
+ "provisoire": false,
+ "fin_question_f": 953,
+ "voix": "ep/012-24-heures/sortie/voix.wav",
+ "plans": [
+  {
+   "t": 0.0,
+   "scene": "montant",
+   "media": "ep/012-24-heures/sortie/medias/appart-terrasse.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1,
+    0.5,
+    0.55,
+    1.07
+   ],
+   "titre": "Accroche surprise : la terrasse vue mer de l'appartement + « 24 H »",
+   "credit": "Miells Monaco Real Estate",
+   "de": 0,
+   "a": 60
+  },
+  {
+   "t": 2.0,
+   "scene": "montant",
+   "media": "ep/012-24-heures/sortie/medias/louis-salle.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1.06,
+    0.5,
+    0.5,
+    1
+   ],
+   "titre": "« Dîner à Monaco » : la salle du Louis XV",
+   "credit": "Monte-Carlo Société des Bains de Mer",
+   "de": 60,
+   "a": 94
+  },
+  {
+   "t": 3.12,
+   "scene": "montant",
+   "media": "ep/012-24-heures/sortie/medias/appart-mer.jpg",
+   "mv": [
+    0.5,
+    0.45,
+    1,
+    0.5,
+    0.55,
+    1.07
+   ],
+   "titre": "« Un appartement à 22,5 millions entre les deux »",
+   "credit": "Miells Monaco Real Estate",
+   "de": 94,
+   "a": 179
+  },
+  {
+   "t": 5.96,
+   "scene": "montant",
+   "media": "clips/paris/tour-eiffel-ciel-bleu.mp4",
+   "mv": [
+    0.5,
+    0.5,
+    1,
+    0.5,
+    0.5,
+    1.05
+   ],
+   "titre": "« Mon ticket de 24 heures » : Paris, le matin",
+   "illustration": true,
+   "credit": "Mixkit",
+   "de": 179,
+   "a": 275
+  },
+  {
+   "t": 9.16,
+   "media": "ep/012-24-heures/sortie/medias/meurice-salle.jpg",
+   "mv": [
+    0.5,
+    0.6,
+    1,
+    0.5,
+    0.4,
+    1.07
+   ],
+   "titre": "1/5 07:30 Le Meurice : la salle, étiquette ≈ 75 €",
+   "type": "produit",
+   "achat": 0,
+   "credit": "Le Meurice · Dorchester Collection",
+   "prix_a": 11.34,
+   "etiquette_haut": 880,
+   "de": 275,
+   "a": 340,
+   "prix_a_f": 340
+  },
+  {
+   "t": 11.34,
+   "media": "ep/012-24-heures/sortie/medias/meurice-fenetre.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1.07,
+    0.5,
+    0.5,
+    1
+   ],
+   "titre": "Les tables près des fenêtres",
+   "type": "produit",
+   "achat": 0,
+   "credit": "Le Meurice · Dorchester Collection",
+   "etiquette_haut": 880,
+   "de": 340,
+   "a": 371
+  },
+  {
+   "t": 12.36,
+   "media": "ep/012-24-heures/sortie/medias/jet-piste.jpg",
+   "mv": [
+    0.4,
+    0.5,
+    1,
+    0.55,
+    0.5,
+    1.07
+   ],
+   "titre": "2/5 09:30 Citation CJ2, étiquette 9 100 € (estimation) ; aperçu flouté de l'appartement (relance)",
+   "type": "produit",
+   "achat": 1,
+   "credit": "LunaJets",
+   "prix_a": 14.36,
+   "apercu": {
+    "media": "ep/012-24-heures/sortie/medias/appart-salon-terrasse.jpg",
+    "de": 375,
+    "a": 428,
+    "texte": "Et à 14 h ?"
+   },
+   "etiquette_haut": 880,
+   "de": 371,
+   "a": 431,
+   "prix_a_f": 431
+  },
+  {
+   "t": 14.36,
+   "media": "ep/012-24-heures/sortie/medias/jet-vol.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1.07,
+    0.6,
+    0.45,
+    1
+   ],
+   "titre": "Le CJ2 en vol",
+   "type": "produit",
+   "achat": 1,
+   "credit": "LunaJets",
+   "etiquette_haut": 880,
+   "de": 431,
+   "a": 470
+  },
+  {
+   "t": 15.68,
+   "media": "ep/012-24-heures/sortie/medias/helico-1.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1,
+    0.5,
+    0.5,
+    1.07
+   ],
+   "titre": "3/5 11:30 Hélicoptère (illustration : Airbus H130, le modèle de Blade), étiquette 195 €",
+   "type": "produit",
+   "achat": 2,
+   "credit": "Illustration : Airbus H130 (HeliTrader)",
+   "prix_a": 17.92,
+   "etiquette_haut": 880,
+   "de": 470,
+   "a": 538,
+   "prix_a_f": 538
+  },
+  {
+   "t": 17.92,
+   "media": "clips/monaco/port-vu-de-haut.mp4",
+   "mv": [
+    0.5,
+    0.5,
+    1,
+    0.5,
+    0.5,
+    1.05
+   ],
+   "titre": "Arrivée sur Monaco vue du ciel",
+   "type": "produit",
+   "achat": 2,
+   "illustration": true,
+   "credit": "Illustration : Monaco",
+   "etiquette_haut": 880,
+   "de": 538,
+   "a": 572
+  },
+  {
+   "t": 19.08,
+   "media": "ep/012-24-heures/sortie/medias/appart-salon-terrasse.jpg",
+   "mv": [
+    0.6,
+    0.5,
+    1,
+    0.4,
+    0.5,
+    1.06
+   ],
+   "titre": "4/5 14:00 L'appartement : salon de terrasse, étiquette 22 500 000 €",
+   "type": "produit",
+   "achat": 3,
+   "credit": "Miells Monaco Real Estate",
+   "prix_a": 21.76,
+   "etiquette_haut": 880,
+   "de": 572,
+   "a": 627,
+   "prix_a_f": 653
+  },
+  {
+   "t": 20.9,
+   "media": "ep/012-24-heures/sortie/medias/appart-terrasse.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1.08,
+    0.5,
+    0.6,
+    1
+   ],
+   "titre": "La terrasse vue mer",
+   "type": "produit",
+   "achat": 3,
+   "credit": "Miells Monaco Real Estate",
+   "etiquette_haut": 880,
+   "de": 627,
+   "a": 653
+  },
+  {
+   "t": 21.76,
+   "media": "ep/012-24-heures/sortie/medias/appart-salon.jpg",
+   "mv": [
+    0.4,
+    0.5,
+    1,
+    0.6,
+    0.5,
+    1.05
+   ],
+   "titre": "Le salon",
+   "type": "produit",
+   "achat": 3,
+   "credit": "Miells Monaco Real Estate",
+   "etiquette_haut": 880,
+   "de": 653,
+   "a": 681
+  },
+  {
+   "t": 22.7,
+   "media": "ep/012-24-heures/sortie/medias/louis-salle.jpg",
+   "mv": [
+    0.5,
+    0.45,
+    1.07,
+    0.5,
+    0.55,
+    1
+   ],
+   "titre": "5/5 20:30 Le Louis XV, étiquette 420 €",
+   "type": "produit",
+   "achat": 4,
+   "credit": "Monte-Carlo Société des Bains de Mer",
+   "prix_a": 25.5,
+   "etiquette_haut": 880,
+   "de": 681,
+   "a": 765,
+   "prix_a_f": 765
+  },
+  {
+   "t": 25.5,
+   "media": "ep/012-24-heures/sortie/medias/louis-plat.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1,
+    0.5,
+    0.5,
+    1.08
+   ],
+   "titre": "Un plat du menu Agape",
+   "type": "produit",
+   "achat": 4,
+   "credit": "Monte-Carlo SBM · © Matteo Carassale",
+   "etiquette_haut": 880,
+   "de": 765,
+   "a": 800
+  },
+  {
+   "t": 26.68,
+   "scene": "ticket",
+   "titre": "Ticket de caisse : les 5 lignes horodatées, prix exacts, total ≈ 22 509 790 €",
+   "de": 800,
+   "a": 877
+  },
+  {
+   "t": 29.22,
+   "scene": "fin",
+   "media": "clips/monaco/port-hercule-yachts.mp4",
+   "mv": [
+    0.5,
+    0.5,
+    1.05,
+    0.5,
+    0.5,
+    1
+   ],
+   "titre": "Fin : reste exact, « Toi, tu ajoutes quoi à mon ticket ? », pastille « Abonne-toi »",
+   "abonnement": [
+    1008,
+    1090
+   ],
+   "de": 877,
+   "a": 1091
+  }
+ ],
+ "sous_titres": [
+  {
+   "de": 0,
+   "a": 59,
+   "mots": [
+    {
+     "m": "Petit-déjeuner",
+     "de": 0
+    },
+    {
+     "m": "à",
+     "de": 25
+    },
+    {
+     "m": "Paris.",
+     "de": 30
+    }
+   ]
+  },
+  {
+   "de": 60,
+   "a": 93,
+   "mots": [
+    {
+     "m": "Dîner",
+     "de": 60
+    },
+    {
+     "m": "à",
+     "de": 66
+    },
+    {
+     "m": "Monaco.",
+     "de": 73
+    }
+   ]
+  },
+  {
+   "de": 94,
+   "a": 137,
+   "mots": [
+    {
+     "m": "Un",
+     "de": 94
+    },
+    {
+     "m": "appartement",
+     "de": 98
+    },
+    {
+     "m": "à",
+     "de": 111
+    },
+    {
+     "m": "22",
+     "de": 119
+    },
+    {
+     "m": "millions",
+     "de": 128
+    }
+   ]
+  },
+  {
+   "de": 137,
+   "a": 178,
+   "mots": [
+    {
+     "m": "et",
+     "de": 137
+    },
+    {
+     "m": "demi",
+     "de": 143
+    },
+    {
+     "m": "entre",
+     "de": 147
+    },
+    {
+     "m": "les",
+     "de": 157
+    },
+    {
+     "m": "deux.",
+     "de": 163
+    }
+   ]
+  },
+  {
+   "de": 179,
+   "a": 212,
+   "mots": [
+    {
+     "m": "Voilà",
+     "de": 179
+    },
+    {
+     "m": "mon",
+     "de": 184
+    },
+    {
+     "m": "ticket",
+     "de": 189
+    },
+    {
+     "m": "de",
+     "de": 197
+    },
+    {
+     "m": "24",
+     "de": 203
+    }
+   ]
+  },
+  {
+   "de": 212,
+   "a": 274,
+   "mots": [
+    {
+     "m": "heures",
+     "de": 212
+    },
+    {
+     "m": "avec",
+     "de": 223
+    },
+    {
+     "m": "141",
+     "de": 232
+    },
+    {
+     "m": "millions.",
+     "de": 256
+    }
+   ]
+  },
+  {
+   "de": 275,
+   "a": 307,
+   "mots": [
+    {
+     "m": "7",
+     "de": 275
+    },
+    {
+     "m": "h",
+     "de": 281
+    },
+    {
+     "m": "30,",
+     "de": 286
+    }
+   ]
+  },
+  {
+   "de": 308,
+   "a": 370,
+   "mots": [
+    {
+     "m": "petit-déjeuner :",
+     "de": 308
+    },
+    {
+     "m": "75",
+     "de": 340
+    },
+    {
+     "m": "euros.",
+     "de": 350
+    }
+   ]
+  },
+  {
+   "de": 371,
+   "a": 401,
+   "mots": [
+    {
+     "m": "9",
+     "de": 371
+    },
+    {
+     "m": "h",
+     "de": 376
+    },
+    {
+     "m": "30,",
+     "de": 381
+    }
+   ]
+  },
+  {
+   "de": 402,
+   "a": 469,
+   "mots": [
+    {
+     "m": "jet",
+     "de": 402
+    },
+    {
+     "m": "privé :",
+     "de": 407
+    },
+    {
+     "m": "9",
+     "de": 431
+    },
+    {
+     "m": "100",
+     "de": 440
+    },
+    {
+     "m": "euros.",
+     "de": 452
+    }
+   ]
+  },
+  {
+   "de": 470,
+   "a": 504,
+   "mots": [
+    {
+     "m": "11",
+     "de": 470
+    },
+    {
+     "m": "h",
+     "de": 477
+    },
+    {
+     "m": "30,",
+     "de": 481
+    }
+   ]
+  },
+  {
+   "de": 505,
+   "a": 571,
+   "mots": [
+    {
+     "m": "hélicoptère :",
+     "de": 505
+    },
+    {
+     "m": "195",
+     "de": 538
+    },
+    {
+     "m": "euros.",
+     "de": 553
+    }
+   ]
+  },
+  {
+   "de": 572,
+   "a": 627,
+   "mots": [
+    {
+     "m": "14",
+     "de": 572
+    },
+    {
+     "m": "h,",
+     "de": 583
+    },
+    {
+     "m": "un",
+     "de": 602
+    },
+    {
+     "m": "appartement",
+     "de": 610
+    },
+    {
+     "m": "à",
+     "de": 623
+    }
+   ]
+  },
+  {
+   "de": 627,
+   "a": 681,
+   "mots": [
+    {
+     "m": "Monaco :",
+     "de": 627
+    },
+    {
+     "m": "22",
+     "de": 653
+    },
+    {
+     "m": "millions",
+     "de": 661
+    },
+    {
+     "m": "et",
+     "de": 671
+    },
+    {
+     "m": "demi.",
+     "de": 676
+    }
+   ]
+  },
+  {
+   "de": 681,
+   "a": 726,
+   "mots": [
+    {
+     "m": "20",
+     "de": 681
+    },
+    {
+     "m": "h",
+     "de": 695
+    },
+    {
+     "m": "30,",
+     "de": 701
+    }
+   ]
+  },
+  {
+   "de": 727,
+   "a": 799,
+   "mots": [
+    {
+     "m": "dîner",
+     "de": 727
+    },
+    {
+     "m": "trois",
+     "de": 733
+    },
+    {
+     "m": "étoiles :",
+     "de": 743
+    },
+    {
+     "m": "420",
+     "de": 765
+    },
+    {
+     "m": "euros.",
+     "de": 780
+    }
+   ]
+  },
+  {
+   "de": 800,
+   "a": 876,
+   "mots": [
+    {
+     "m": "Total :",
+     "de": 800
+    },
+    {
+     "m": "22,5",
+     "de": 834
+    },
+    {
+     "m": "millions.",
+     "de": 859
+    }
+   ]
+  },
+  {
+   "de": 877,
+   "a": 952,
+   "mots": [
+    {
+     "m": "Il",
+     "de": 877
+    },
+    {
+     "m": "reste",
+     "de": 881
+    },
+    {
+     "m": "119,4",
+     "de": 892
+    },
+    {
+     "m": "millions.",
+     "de": 934
+    }
+   ]
+  },
+  {
+   "de": 953,
+   "a": 986,
+   "mots": [
+    {
+     "m": "Toi,",
+     "de": 953
+    },
+    {
+     "m": "tu",
+     "de": 971
+    },
+    {
+     "m": "ajoutes",
+     "de": 972
+    },
+    {
+     "m": "quoi",
+     "de": 981
+    },
+    {
+     "m": "à",
+     "de": 983
+    }
+   ]
+  },
+  {
+   "de": 986,
+   "a": 1008,
+   "mots": [
+    {
+     "m": "mon",
+     "de": 986
+    },
+    {
+     "m": "ticket ?",
+     "de": 990
+    }
+   ]
+  },
+  {
+   "de": 1008,
+   "a": 1039,
+   "mots": [
+    {
+     "m": "Pour",
+     "de": 1008
+    },
+    {
+     "m": "plus",
+     "de": 1015
+    },
+    {
+     "m": "de",
+     "de": 1022
+    },
+    {
+     "m": "millions",
+     "de": 1027
+    },
+    {
+     "m": "à",
+     "de": 1033
+    }
+   ]
+  },
+  {
+   "de": 1039,
+   "a": 1085,
+   "mots": [
+    {
+     "m": "dépenser,",
+     "de": 1039
+    },
+    {
+     "m": "abonne-toi.",
+     "de": 1065
+    }
+   ]
+  }
+ ]
+}
