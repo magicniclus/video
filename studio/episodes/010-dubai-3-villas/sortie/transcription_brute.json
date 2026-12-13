@@ -22,7 +22,7 @@
   },
   {
    "mot": "Trois",
-   "debut": 1.62,
+   "debut": 1.64,
    "fin": 1.88
   },
   {
@@ -38,7 +38,7 @@
   {
    "mot": "Dubaï.",
    "debut": 2.36,
-   "fin": 2.88
+   "fin": 2.84
   },
   {
    "mot": "Une",
@@ -62,7 +62,7 @@
   },
   {
    "mot": "Palm",
-   "debut": 4.64,
+   "debut": 4.62,
    "fin": 4.8
   },
   {
@@ -78,11 +78,11 @@
   {
    "mot": "chambres,",
    "debut": 5.9,
-   "fin": 6.34
+   "fin": 6.3
   },
   {
    "mot": "18",
-   "debut": 6.56,
+   "debut": 6.54,
    "fin": 6.88
   },
   {
@@ -97,7 +97,7 @@
   },
   {
    "mot": "Deux.",
-   "debut": 8.18,
+   "debut": 8.16,
    "fin": 8.6
   },
   {
@@ -113,12 +113,12 @@
   {
    "mot": "sept",
    "debut": 10.0,
-   "fin": 10.12
+   "fin": 10.14
   },
   {
    "mot": "chambres,",
-   "debut": 10.12,
-   "fin": 10.68
+   "debut": 10.14,
+   "fin": 10.66
   },
   {
    "mot": "25",
@@ -128,17 +128,17 @@
   {
    "mot": ",1",
    "debut": 11.2,
-   "fin": 11.8
+   "fin": 11.78
   },
   {
    "mot": "millions.",
-   "debut": 11.8,
+   "debut": 11.78,
    "fin": 12.12
   },
   {
-   "mot": "Trois.",
+   "mot": "TROIS.",
    "debut": 12.42,
-   "fin": 12.82
+   "fin": 12.8
   },
   {
    "mot": "Jumeirah",
@@ -163,122 +163,122 @@
   {
    "mot": ",5",
    "debut": 14.96,
-   "fin": 15.62
+   "fin": 15.58
   },
   {
    "mot": "millions.",
-   "debut": 15.62,
-   "fin": 15.9
+   "debut": 15.58,
+   "fin": 15.96
   },
   {
    "mot": "Je",
-   "debut": 16.22,
-   "fin": 16.3
+   "debut": 17.34,
+   "fin": 17.52
   },
   {
    "mot": "prends",
-   "debut": 16.3,
-   "fin": 16.5
+   "debut": 17.52,
+   "fin": 17.7
   },
   {
    "mot": "la",
-   "debut": 16.5,
-   "fin": 16.66
+   "debut": 17.7,
+   "fin": 17.88
   },
   {
    "mot": "une.",
-   "debut": 16.66,
-   "fin": 16.88
+   "debut": 17.88,
+   "fin": 18.1
   },
   {
    "mot": "Il",
-   "debut": 17.24,
-   "fin": 17.38
+   "debut": 19.24,
+   "fin": 19.4
   },
   {
    "mot": "reste",
-   "debut": 17.38,
-   "fin": 17.72
+   "debut": 19.4,
+   "fin": 19.74
   },
   {
    "mot": "31",
-   "debut": 17.72,
-   "fin": 18.28
+   "debut": 19.74,
+   "fin": 20.28
   },
   {
    "mot": ",1",
-   "debut": 18.28,
-   "fin": 18.88
+   "debut": 20.28,
+   "fin": 20.86
   },
   {
    "mot": "millions.",
-   "debut": 18.88,
-   "fin": 19.16
+   "debut": 20.86,
+   "fin": 21.18
   },
   {
    "mot": "Toi,",
-   "debut": 19.46,
-   "fin": 19.84
+   "debut": 21.46,
+   "fin": 21.82
   },
   {
    "mot": "laquelle",
-   "debut": 19.98,
-   "fin": 20.1
+   "debut": 21.96,
+   "fin": 22.12
   },
   {
    "mot": "tu",
-   "debut": 20.1,
-   "fin": 20.34
+   "debut": 22.12,
+   "fin": 22.34
   },
   {
    "mot": "prends",
-   "debut": 20.34,
-   "fin": 20.46
+   "debut": 22.34,
+   "fin": 22.46
   },
   {
    "mot": "?",
-   "debut": 20.46,
-   "fin": 20.74
+   "debut": 22.46,
+   "fin": 23.4
   },
   {
    "mot": "Pour",
-   "debut": 21.42,
-   "fin": 21.66
+   "debut": 23.4,
+   "fin": 23.64
   },
   {
    "mot": "plus",
-   "debut": 21.66,
-   "fin": 21.88
+   "debut": 23.64,
+   "fin": 23.9
   },
   {
    "mot": "de",
-   "debut": 21.88,
-   "fin": 22.08
+   "debut": 23.9,
+   "fin": 24.08
   },
   {
    "mot": "millions",
-   "debut": 22.08,
-   "fin": 22.24
+   "debut": 24.08,
+   "fin": 24.24
   },
   {
    "mot": "à",
-   "debut": 22.24,
-   "fin": 22.44
+   "debut": 24.24,
+   "fin": 24.44
   },
   {
    "mot": "dépenser,",
-   "debut": 22.44,
-   "fin": 23.04
+   "debut": 24.44,
+   "fin": 25.04
   },
   {
    "mot": "abonne",
-   "debut": 23.32,
-   "fin": 23.48
+   "debut": 25.32,
+   "fin": 25.48
   },
   {
    "mot": "-toi.",
-   "debut": 23.48,
-   "fin": 23.6
+   "debut": 25.48,
+   "fin": 25.64
   }
  ],
  "mots": [
@@ -300,7 +300,7 @@
   },
   {
    "mot": "Trois",
-   "debut": 1.62,
+   "debut": 1.64,
    "fin": 1.88
   },
   {
@@ -316,7 +316,7 @@
   {
    "mot": "Dubaï.",
    "debut": 2.36,
-   "fin": 2.88
+   "fin": 2.84
   },
   {
    "mot": "Une",
@@ -341,12 +341,12 @@
   {
    "mot": ":",
    "debut": 4.34,
-   "fin": 4.64,
+   "fin": 4.62,
    "approx": true
   },
   {
    "mot": "Palm",
-   "debut": 4.64,
+   "debut": 4.62,
    "fin": 4.8
   },
   {
@@ -362,11 +362,11 @@
   {
    "mot": "chambres,",
    "debut": 5.9,
-   "fin": 6.34
+   "fin": 6.3
   },
   {
    "mot": "18,9",
-   "debut": 6.56,
+   "debut": 6.54,
    "fin": 7.5,
    "approx": true
   },
@@ -377,7 +377,7 @@
   },
   {
    "mot": "Deux",
-   "debut": 8.18,
+   "debut": 8.16,
    "fin": 8.6
   },
   {
@@ -399,32 +399,32 @@
   {
    "mot": "sept",
    "debut": 10.0,
-   "fin": 10.12
+   "fin": 10.14
   },
   {
    "mot": "chambres,",
-   "debut": 10.12,
-   "fin": 10.68
+   "debut": 10.14,
+   "fin": 10.66
   },
   {
    "mot": "25,1",
    "debut": 10.82,
-   "fin": 11.8,
+   "fin": 11.78,
    "approx": true
   },
   {
    "mot": "millions.",
-   "debut": 11.8,
+   "debut": 11.78,
    "fin": 12.12
   },
   {
    "mot": "Trois",
    "debut": 12.42,
-   "fin": 12.82
+   "fin": 12.8
   },
   {
    "mot": ":",
-   "debut": 12.82,
+   "debut": 12.8,
    "fin": 13.1,
    "approx": true
   },
@@ -446,114 +446,114 @@
   {
    "mot": "36,5",
    "debut": 14.68,
-   "fin": 15.62,
+   "fin": 15.58,
    "approx": true
   },
   {
    "mot": "millions.",
-   "debut": 15.62,
-   "fin": 15.9
+   "debut": 15.58,
+   "fin": 15.96
   },
   {
    "mot": "Je",
-   "debut": 16.22,
-   "fin": 16.3
+   "debut": 17.34,
+   "fin": 17.52
   },
   {
    "mot": "prends",
-   "debut": 16.3,
-   "fin": 16.5
+   "debut": 17.52,
+   "fin": 17.7
   },
   {
    "mot": "la",
-   "debut": 16.5,
-   "fin": 16.66
+   "debut": 17.7,
+   "fin": 17.88
   },
   {
    "mot": "une.",
-   "debut": 16.66,
-   "fin": 16.88
+   "debut": 17.88,
+   "fin": 18.1
   },
   {
    "mot": "Il",
-   "debut": 17.24,
-   "fin": 17.38
+   "debut": 19.24,
+   "fin": 19.4
   },
   {
    "mot": "reste",
-   "debut": 17.38,
-   "fin": 17.72
+   "debut": 19.4,
+   "fin": 19.74
   },
   {
    "mot": "31,1",
-   "debut": 17.72,
-   "fin": 18.88,
+   "debut": 19.74,
+   "fin": 20.86,
    "approx": true
   },
   {
    "mot": "millions.",
-   "debut": 18.88,
-   "fin": 19.16
+   "debut": 20.86,
+   "fin": 21.18
   },
   {
    "mot": "Toi,",
-   "debut": 19.46,
-   "fin": 19.84
+   "debut": 21.46,
+   "fin": 21.82
   },
   {
    "mot": "laquelle",
-   "debut": 19.98,
-   "fin": 20.1
+   "debut": 21.96,
+   "fin": 22.12
   },
   {
    "mot": "tu",
-   "debut": 20.1,
-   "fin": 20.34
+   "debut": 22.12,
+   "fin": 22.34
   },
   {
    "mot": "prends",
-   "debut": 20.34,
-   "fin": 20.46
+   "debut": 22.34,
+   "fin": 22.46
   },
   {
    "mot": "?",
-   "debut": 20.46,
-   "fin": 20.74
+   "debut": 22.46,
+   "fin": 23.4
   },
   {
    "mot": "Pour",
-   "debut": 21.42,
-   "fin": 21.66
+   "debut": 23.4,
+   "fin": 23.64
   },
   {
    "mot": "plus",
-   "debut": 21.66,
-   "fin": 21.88
+   "debut": 23.64,
+   "fin": 23.9
   },
   {
    "mot": "de",
-   "debut": 21.88,
-   "fin": 22.08
+   "debut": 23.9,
+   "fin": 24.08
   },
   {
    "mot": "millions",
-   "debut": 22.08,
-   "fin": 22.24
+   "debut": 24.08,
+   "fin": 24.24
   },
   {
    "mot": "à",
-   "debut": 22.24,
-   "fin": 22.44
+   "debut": 24.24,
+   "fin": 24.44
   },
   {
    "mot": "dépenser,",
-   "debut": 22.44,
-   "fin": 23.04
+   "debut": 24.44,
+   "fin": 25.04
   },
   {
    "mot": "abonne-toi.",
-   "debut": 23.32,
-   "fin": 23.6,
+   "debut": 25.32,
+   "fin": 25.64,
    "approx": true
   }
  ]

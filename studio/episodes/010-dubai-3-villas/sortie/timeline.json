@@ -62,7 +62,7 @@
  "ticket_repere": null,
  "largeur": 1080,
  "hauteur": 1920,
- "duree": 718,
+ "duree": 780,
  "marque": {
   "nom_chaine": "North of Studio",
   "phrase_ouverture": "",
@@ -96,7 +96,7 @@
  "etapes": [
   {
    "achat": 0,
-   "f": 512,
+   "f": 549,
    "avant": 50000000,
    "apres": 31125641.57,
    "prix": 18874358.43
@@ -122,7 +122,7 @@
   "entree": 49
  },
  "provisoire": false,
- "fin_question_f": 584,
+ "fin_question_f": 644,
  "voix": "ep/010-dubai-3-villas/sortie/voix.wav",
  "plans": [
   {
@@ -143,7 +143,7 @@
    "a": 49
   },
   {
-   "t": 1.62,
+   "t": 1.64,
    "media": "ep/010-dubai-3-villas/sortie/medias/palm-nuit.jpg",
    "mv": [
     0.5,
@@ -162,7 +162,7 @@
    "a": 64
   },
   {
-   "t": 2.12,
+   "t": 2.14,
    "media": "ep/010-dubai-3-villas/sortie/medias/hills-piscine.jpg",
    "mv": [
     0.5,
@@ -181,7 +181,7 @@
    "a": 79
   },
   {
-   "t": 2.62,
+   "t": 2.64,
    "media": "ep/010-dubai-3-villas/sortie/medias/bay-facade.jpg",
    "mv": [
     0.5,
@@ -227,21 +227,15 @@
     0.4,
     1.07
    ],
-   "titre": "1/3 Palm Jumeirah : salon ouvert sur la mer, étiquette ; aperçu flouté du 3e bien (relance)",
+   "titre": "1/3 Palm Jumeirah : salon ouvert sur la mer, étiquette",
    "type": "produit",
    "bien": 0,
    "credit": "Bayut · Union Square House",
-   "apercu": {
-    "media": "ep/010-dubai-3-villas/sortie/medias/bay-terrasse.jpg",
-    "de": 175,
-    "a": 233,
-    "texte": "La 3e ?"
-   },
    "de": 122,
-   "a": 197
+   "a": 172
   },
   {
-   "t": 6.56,
+   "t": 5.74,
    "media": "ep/010-dubai-3-villas/sortie/medias/palm-facade.jpg",
    "mv": [
     0.4,
@@ -251,15 +245,21 @@
     0.5,
     1
    ],
-   "titre": "Prix : 75 000 000 AED",
+   "titre": "« six chambres » + prix 75 000 000 AED ; aperçu flouté du 3e bien (relance, 1,8 s)",
    "type": "produit",
    "bien": 0,
    "credit": "Bayut · Union Square House",
-   "de": 197,
+   "apercu": {
+    "media": "ep/010-dubai-3-villas/sortie/medias/bay-terrasse.jpg",
+    "de": 178,
+    "a": 235,
+    "texte": "La 3e ?"
+   },
+   "de": 172,
    "a": 245
   },
   {
-   "t": 8.18,
+   "t": 8.16,
    "media": "ep/010-dubai-3-villas/sortie/medias/hills-piscine.jpg",
    "mv": [
     0.4,
@@ -364,22 +364,22 @@
    "bien": 2,
    "credit": "Bayut · Driven Properties",
    "de": 440,
-   "a": 487
+   "a": 485
   },
   {
-   "t": 16.22,
+   "t": 16.16,
    "scene": "trio",
    "question": "Laquelle ?",
-   "gris_a": 16.5,
-   "plein_a": 16.98,
+   "gris_a": 17.7,
+   "plein_a": 18.2,
    "titre": "Les 3 villas côte à côte, les deux écartées se grisent sur « la une »",
-   "de": 487,
-   "a": 511,
-   "gris_a_f": 495,
-   "plein_a_f": 509
+   "de": 485,
+   "a": 548,
+   "gris_a_f": 531,
+   "plein_a_f": 546
   },
   {
-   "t": 17.03,
+   "t": 18.25,
    "media": "ep/010-dubai-3-villas/sortie/medias/palm-nuit.jpg",
    "mv": [
     0.5,
@@ -394,13 +394,13 @@
    "bien": 0,
    "achat": 0,
    "credit": "Bayut · Union Square House",
-   "prix_a": 17.08,
-   "de": 511,
-   "a": 517,
-   "prix_a_f": 512
+   "prix_a": 18.3,
+   "de": 548,
+   "a": 577,
+   "prix_a_f": 549
   },
   {
-   "t": 17.24,
+   "t": 19.24,
    "scene": "fin",
    "media": "ep/010-dubai-3-villas/sortie/medias/palm-piscine.jpg",
    "mv": [
@@ -414,11 +414,11 @@
    "titre": "Fin : reste exact puis « Toi, laquelle tu prends ? » ; pastille « Abonne-toi »",
    "credit": "Bayut · Union Square House",
    "abonnement": [
-    643,
-    717
+    702,
+    778
    ],
-   "de": 517,
-   "a": 718
+   "de": 577,
+   "a": 780
   }
  ],
  "sous_titres": [
@@ -512,7 +512,7 @@
     },
     {
      "m": "18,9",
-     "de": 197
+     "de": 196
     },
     {
      "m": "millions.",
@@ -556,7 +556,7 @@
     },
     {
      "m": "millions.",
-     "de": 354
+     "de": 353
     }
    ]
   },
@@ -584,7 +584,7 @@
   },
   {
    "de": 440,
-   "a": 486,
+   "a": 519,
    "mots": [
     {
      "m": "36,5",
@@ -592,113 +592,113 @@
     },
     {
      "m": "millions.",
-     "de": 469
+     "de": 467
     }
    ]
   },
   {
-   "de": 487,
-   "a": 516,
+   "de": 520,
+   "a": 576,
    "mots": [
     {
      "m": "Je",
-     "de": 487
+     "de": 520
     },
     {
      "m": "prends",
-     "de": 489
+     "de": 526
     },
     {
      "m": "la",
-     "de": 495
+     "de": 531
     },
     {
      "m": "une.",
-     "de": 500
+     "de": 536
     }
    ]
   },
   {
-   "de": 517,
-   "a": 583,
+   "de": 577,
+   "a": 643,
    "mots": [
     {
      "m": "Il",
-     "de": 517
+     "de": 577
     },
     {
      "m": "reste",
-     "de": 521
+     "de": 582
     },
     {
      "m": "31,1",
-     "de": 532
+     "de": 592
     },
     {
      "m": "millions.",
-     "de": 566
+     "de": 626
     }
    ]
   },
   {
-   "de": 584,
-   "a": 642,
+   "de": 644,
+   "a": 702,
    "mots": [
     {
      "m": "Toi,",
-     "de": 584
+     "de": 644
     },
     {
      "m": "laquelle",
-     "de": 599
+     "de": 659
     },
     {
      "m": "tu",
-     "de": 603
+     "de": 664
     },
     {
      "m": "prends ?",
-     "de": 610
+     "de": 670
     }
    ]
   },
   {
-   "de": 643,
-   "a": 673,
+   "de": 702,
+   "a": 733,
    "mots": [
     {
      "m": "Pour",
-     "de": 643
+     "de": 702
     },
     {
      "m": "plus",
-     "de": 650
+     "de": 709
     },
     {
      "m": "de",
-     "de": 656
+     "de": 717
     },
     {
      "m": "millions",
-     "de": 662
+     "de": 722
     },
     {
      "m": "à",
-     "de": 667
+     "de": 727
     }
    ]
   },
   {
-   "de": 673,
-   "a": 712,
+   "de": 733,
+   "a": 773,
    "mots": [
     {
      "m": "dépenser,",
-     "de": 673
+     "de": 733
     },
     {
      "m": "abonne-toi.",
-     "de": 700
+     "de": 760
     }
    ]
   }

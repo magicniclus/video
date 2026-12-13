@@ -119,6 +119,19 @@ tr = None
 if "repere_total" in P:  # repère d'échelle sur le total : valeur officielle de reperes.json, arrondi vers le bas
     R = json.load(open(os.path.join(os.path.dirname(ep), "..", "reperes.json")))[P["repere_total"]["cle"]]
     tr = dict(texte=P["repere_total"]["modele"].format(n=int(total // R["valeur"])), source=P["repere_total"]["source"])
+# garde-fous d'affichage : rien ne doit apparaître trop brièvement ni être coupé par un changement de plan
+_err = []
+for d in out_plans:
+    dur = (d["a"] - d["de"]) / FPS
+    if d.get("type") != "rappel" and dur < 0.6: _err.append(f"plan trop court ({dur:.2f} s) : {d.get('titre', '')}")
+    if "apercu" in d:
+        ap = d["apercu"]
+        if ap["a"] > d["a"] or ap["de"] < d["de"]: _err.append(f"aperçu coupé par un changement de plan : {d.get('titre', '')}")
+        if (ap["a"] - ap["de"]) / FPS < 1.5: _err.append(f"aperçu trop bref ({(ap['a'] - ap['de']) / FPS:.2f} s, 1,5 s minimum) : {d.get('titre', '')}")
+    if d.get("scene") in ("trio", "duel", "versus"):
+        lu = ((d.get("gris_a_f") or d["a"]) - d["de"]) / FPS
+        if lu < 1.5: _err.append(f"choix lisible {lu:.2f} s seulement avant que les options se grisent (1,5 s minimum) : {d.get('titre', '')}")
+if _err: sys.exit("Affichage refusé :\n- " + "\n- ".join(_err))
 tl = dict(fps=FPS, ticket_titre=P.get("ticket_titre"), comparatif=CMP, duel=P.get("duel"), ticket_repere=tr, largeur=1080, hauteur=1920, duree=fr(fin), marque=brand, numero=P["numero"], budget=P["budget"], achats=achats, nb=len(achats),
           etapes=etapes, reste=reste_budget, reste_parle=parle(reste_budget), accroche=accroche, fin_texte=fin_texte, compteur=dict(CP, entree=entree), provisoire=bool(TR.get("provisoire")),
           **({"fin_question_f": fr(instant(P["fin_question"]))} if "fin_question" in P else {}), voix=f"ep/{os.path.basename(ep)}/sortie/voix.wav", plans=out_plans, sous_titres=st)

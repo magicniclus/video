@@ -100,8 +100,9 @@ const prixOrig = (b) => (b.prix_aed !== undefined ? String(Math.round(b.prix_aed
 // Comparatif : étiquette d'un bien (prix exact en dollars, conversion en euros dessous, surface, point fort). Elle n'entre qu'une fois par série de plans du même bien.
 const EtiquetteBien = ({tl, plan, f}) => {
   const c = tl.marque.couleurs, b = tl.comparatif.biens[plan.bien];
-  let i = tl.plans.indexOf(plan); while (i > 0 && tl.plans[i - 1].bien === plan.bien && tl.plans[i - 1].type === 'produit') i--;
-  const fa = plan.de + f - tl.plans[i].de;
+  // une seule entrée par bien sur toute la vidéo : au retour du bien (après le trio par exemple), l'étiquette est déjà en place
+  const premier = tl.plans.find((p) => p.type === 'produit' && p.bien === plan.bien);
+  const fa = plan.de + f - (premier ? premier.de : plan.de);
   const entree = spring({frame: fa, fps: 30, config: {damping: 16}}), pop = spring({frame: fa - 3, fps: 30, config: {damping: 11, stiffness: 180}});
   return <div style={{position: 'absolute', left: 0, top: 930, transform: `translateX(${(1 - entree) * -700}px)`, background: c.fond, borderLeft: `14px solid ${c.accent}`,
     padding: '18px 34px 18px 30px', borderRadius: '0 22px 22px 0', maxWidth: 960}}>
@@ -123,7 +124,7 @@ const Trio = ({tl, plan, f}) => {
     {B.map((b, i) => {
       const choisi = i === ch, gris = choisi ? 0 : g, s = spring({frame: f - i * 3, fps: 30, config: {damping: 15}});
       const left = choisi ? 360 * i * (1 - ouv) : 360 * i, width = choisi ? 360 + 720 * ouv : 360;
-      return <div key={i} style={{position: 'absolute', left, width, top: 0, height: 1920, overflow: 'hidden', zIndex: choisi ? 2 : 1, transform: `translateY(${(1 - s) * (i % 2 ? 260 : -260)}px)`, opacity: s,
+      return <div key={i} style={{position: 'absolute', left, width, top: 0, height: 1920, overflow: 'hidden', zIndex: choisi ? 2 : 1, transform: `scale(${1.04 - 0.04 * s})`,
         boxShadow: choisi && g > 0 ? `0 0 0 ${6 * g * (1 - ouv)}px ${c.accent}` : 'none'}}>
         <Img src={staticFile(b.image)} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: b.cadre || '50% 50%', transform: `scale(${1.03 + f * 0.0010})`, filter: `grayscale(${gris}) brightness(${1 - 0.55 * gris})`}} />
         <div style={{position: 'absolute', inset: 0, background: 'linear-gradient(#0008 0%, #0000 30%, #0000 45%, #000b 75%, #000d 100%)', boxShadow: 'inset -2px 0 0 #000, inset 2px 0 0 #000'}} />

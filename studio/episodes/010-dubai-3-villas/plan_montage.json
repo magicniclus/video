@@ -111,28 +111,14 @@
     0.4,
     1.07
    ],
-   "titre": "1/3 Palm Jumeirah : salon ouvert sur la mer, étiquette ; aperçu flouté du 3e bien (relance)",
+   "titre": "1/3 Palm Jumeirah : salon ouvert sur la mer, étiquette",
    "type": "produit",
    "bien": 0,
-   "credit": "Bayut · Union Square House",
-   "apercu": {
-    "media": "bay-terrasse.jpg",
-    "de": {
-     "sur": "six chambres",
-     "dec": 0.1
-    },
-    "a": {
-     "sur": "millions",
-     "occ": 2,
-     "fin": true,
-     "dec": -0.1
-    },
-    "texte": "La 3e ?"
-   }
+   "credit": "Bayut · Union Square House"
   },
   {
    "t": {
-    "sur": "18,9"
+    "sur": "six chambres"
    },
    "media": "palm-facade.jpg",
    "mv": [
@@ -143,10 +129,24 @@
     0.5,
     1
    ],
-   "titre": "Prix : 75 000 000 AED",
+   "titre": "« six chambres » + prix 75 000 000 AED ; aperçu flouté du 3e bien (relance, 1,8 s)",
    "type": "produit",
    "bien": 0,
-   "credit": "Bayut · Union Square House"
+   "credit": "Bayut · Union Square House",
+   "apercu": {
+    "media": "bay-terrasse.jpg",
+    "de": {
+     "sur": "six chambres",
+     "dec": 0.2
+    },
+    "a": {
+     "sur": "millions",
+     "occ": 2,
+     "fin": true,
+     "dec": -0.05
+    },
+    "texte": "La 3e ?"
+   }
   },
   {
    "t": {
@@ -259,7 +259,10 @@
   },
   {
    "t": {
-    "sur": "Je prends"
+    "sur": "millions",
+    "occ": 4,
+    "fin": true,
+    "dec": 0.2
    },
    "scene": "trio",
    "question": "Laquelle ?",

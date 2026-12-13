@@ -357,6 +357,16 @@ Ces règles viennent des retours de Nicolas et priment sur les passages plus anc
 - Remplis tous les champs : titre (100 caractères au plus) et description repris de `legende.txt` ; `tags` ; `categoryId` « 24 » (Divertissement) ; `privacyStatus` « public » ; `selfDeclaredMadeForKids` false ; `containsSyntheticMedia` true si la voix est générée ; `defaultLanguage` et `defaultAudioLanguage` « fr » ; miniature retenue dans `thumbnail` ; commentaire épinglé de l'épisode à rappeler à Nicolas (YouTube refuse les commentaires sur une vidéo encore privée). Tags : un `tags[]` par tag.
 - Vérifie la réponse (programmation acceptée, date) et note la date de mise en ligne dans `suivi.csv`.
 
+### Durées d'affichage minimales (contrôle bloquant)
+Retour de Nicolas sur l'ép. 10 : une carte « La 3e ? » visible 0,6 s et un choix à trois villas expédié en 0,9 s, entré depuis le noir, suivi d'une étiquette qui ressurgissait à moitié hors cadre. Aucun élément ne doit « apparaître pour rien ».
+- Un aperçu (carte floutée « La 3e ? ») dure au moins 1,5 s et tient entièrement dans son plan : un changement de photo ne doit jamais le couper. Place-le sur un plan d'au moins 2 s.
+- Un écran de choix (trio, duel, versus) reste lisible au moins 1,5 s avant que les options se grisent, et le bien retenu reste au moins 1 s en plein écran avant la fin. Si la voix enchaîne trop vite, insère un silence dans `voix.wav` (1 à 1,2 s avant la décision, 0,6 à 0,8 s après) plutôt que de raccourcir l'écran.
+- Aucun plan de moins de 0,6 s, sauf les flashs de rappel « 1 / 2 / 3 ».
+- Pas d'entrée depuis le noir : une scène (trio, duel, versus) apparaît déjà pleine, avec un léger mouvement seulement.
+- L'étiquette d'un bien n'entre qu'une seule fois dans toute la vidéo : quand le bien revient (après un trio par exemple), elle est déjà en place.
+- `build_timeline.py` refuse la timeline si l'une de ces règles est violée (« Affichage refusé »). Ne contourne pas le refus : corrige le plan ou la voix.
+- Avant de livrer, extrais les images à 10 ou 15 par seconde autour de chaque aperçu, de chaque écran de choix et de chaque transition vers la fin, et regarde-les : le storyboard à une image par plan ne montre pas ces défauts.
+
 ## Usage courant
 
 - « Améliore le rendu » → §12, en appliquant les règles du §11.
