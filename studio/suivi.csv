@@ -6,3 +6,4 @@ numero,date,titre,type_accroche,miniature,leviers,duree_s,nb_achats,yt_spectateu
 6,2026-12-07,"50 millions d'euros : les 3 biens les plus fous que ça achète à New York, j'en prends un seul",comparatif,chiffre (choisie),comparatif+relance(12s)+repere,32.8,1,,,,,,,,,,
 8,2026-12-09,141 millions : j'offre une île entière à ma mère (et un œuf à 26 millions),surprise,chiffre (choisie),duel+relance(10s)+ticket,30.2,4,,,,,,,,,,
 9,2026-12-09,Mon père est couvreur : je lui offre un rooftop à 15 millions,chiffre,chiffre (choisie),relance(11s)+question,30.5,4,,,,,,,,,,
+10,2026-12-13,"50 millions à Dubaï : 3 villas, je n'en achète qu'une. Tu prends laquelle ?",chiffre,chiffre (choisie),comparatif-trio+relance(aperçu 5.8s)+question,23.9,1,,,,,,,,,,
