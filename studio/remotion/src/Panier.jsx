@@ -64,14 +64,18 @@ const Compteur = ({tl, frame, etape}) => {
   const enBaisse = actif && frame < actif.f + 18;
   const nb = tl.comparatif ? tl.comparatif.biens.length : tl.nb;
   const entree = spring({frame: frame - cp.entree, fps: 30, config: {damping: 14}});
-  return <div style={{position: 'absolute', top: HAUT + 14, left: 48, right: 48, height: 136, display: 'flex', alignItems: 'center', justifyContent: 'space-between',
-    zIndex: 10, padding: '0 34px 16px', background: c.fond + 'ee', border: `3px solid ${c.accent}`, borderRadius: 28, transform: `translateY(${(1 - entree) * -60}px)`, opacity: entree}}>
+  return <div style={{position: 'absolute', top: HAUT + 14, left: 48, right: 48, display: 'flex', alignItems: 'center', justifyContent: 'space-between',
+    zIndex: 10, padding: cp.double ? '0 34px 80px' : '0 34px 16px', height: cp.double ? 216 : 136, boxSizing: 'border-box', background: c.fond + 'ee', border: `3px solid ${c.accent}`, borderRadius: 28, transform: `translateY(${(1 - entree) * -60}px)`, opacity: entree}}>
     <span style={{fontFamily: 'Inter', fontWeight: 700, fontSize: 30, letterSpacing: 3, color: c.accent}}>{cp.libelle}<span style={{color: c.texte, marginLeft: 18, letterSpacing: 1}}>{Math.min(Math.max(etape, 1), nb)}/{nb}</span></span>
-    <div style={{position: 'absolute', left: 34, right: 34, bottom: 16, height: 8, display: 'flex', gap: 8}}>
+    <div style={{position: 'absolute', left: 34, right: 34, top: 112, height: 8, display: 'flex', gap: 8}}>
       {Array.from({length: nb}).map((_, i) => <div key={i} style={{flex: 1, borderRadius: 4, background: i < etape ? c.accent : '#ffffff2e'}} />)}
     </div>
     <span style={{fontFamily: 'Anton', fontSize: 74, color: actif ? c.depense : c.texte, fontVariantNumeric: 'tabular-nums', transform: `scale(${enBaisse ? 1.04 : 1})`}}>{eur(enBaisse ? Math.round(val) : val)}</span>
-    {actif && <div style={{position: 'absolute', right: 30, top: 148, fontFamily: 'Inter', fontWeight: 800, fontSize: 44, color: c.depense,
+    {cp.double && <div style={{position: 'absolute', left: 34, right: 34, top: 136, height: 64, display: 'flex', alignItems: 'center', justifyContent: 'space-between', borderTop: `2px solid ${c.accent}55`}}>
+      <span style={{fontFamily: 'Inter', fontWeight: 700, fontSize: 30, letterSpacing: 3, color: c.depense}}>{cp.double}</span>
+      <span style={{fontFamily: 'Anton', fontSize: 50, color: c.depense, fontVariantNumeric: 'tabular-nums'}}>{eur(enBaisse ? Math.round(Math.abs(cp.depart - val)) : Math.round(Math.abs(cp.depart - val) * 100) / 100)}</span>
+    </div>}
+    {actif && <div style={{position: 'absolute', right: 30, top: cp.double ? 228 : 148, fontFamily: 'Inter', fontWeight: 800, fontSize: 44, color: c.depense,
       background: c.fond + 'ee', padding: '6px 22px', borderRadius: 999, opacity: interpolate(frame, [actif.f, actif.f + 5, actif.f + 40, actif.f + 48], [0, 1, 1, 0], clamp)}}>{cp.sens === 'monte' ? '+' : '−'} {(tl.achats[actif.achat] || {}).approx ? '≈ ' : ''}{eur(actif.prix)}</div>}
   </div>;
 };
@@ -294,7 +298,7 @@ const Ticket = ({tl, f}) => {
       <div style={{textAlign: 'center', fontFamily: 'Anton', fontSize: 58, color: '#111', letterSpacing: 2}}>{tl.ticket_titre || 'FACTURE'}</div>
       <div style={{textAlign: 'center', fontFamily: 'Inter', fontWeight: 600, fontSize: 24, color: '#555', letterSpacing: 4, marginBottom: 16}}>{(tl.marque.nom_chaine || '').toUpperCase()}</div>
       <div style={{borderTop: '3px dashed #999'}} />
-      {tl.achats.map((a, i) => <div key={i} style={ligne}><span>{a.court}</span><span style={{whiteSpace: 'nowrap'}}>{px(a)}</span></div>)}
+      {tl.achats.map((a, i) => <div key={i} style={ligne}><span>{a.heure && <b style={{fontWeight: 800, marginRight: 14}}>{a.heure}</b>}{a.ticket || a.court}</span><span style={{whiteSpace: 'nowrap'}}>{px(a)}</span></div>)}
       <div style={{borderTop: '3px dashed #999', margin: '6px 0 10px'}} />
       <div style={{...ligne, fontFamily: 'Anton', fontSize: 62, fontWeight: 400}}><span>TOTAL</span><span style={{color: c.depense, whiteSpace: 'nowrap'}}>{tl.achats.some((a) => a.approx) ? '≈ ' : ''}{eur(total)}</span></div>
     </div>

@@ -7,7 +7,7 @@ P = json.load(open(f"{ep}/panier.json")); M = json.load(open(f"{ep}/plan_montage
 TR = json.load(open(f"{ep}/sortie/transcription_brute.json")); T = TR["mots"]
 if not os.path.exists(f"{ep}/sortie/transcription_brute.json"): sys.exit("pas de transcription")
 brand = json.load(open(os.path.join(os.path.dirname(ep.rstrip("/")), "..", "brand.json")))
-achats = [dict(nom=a["nom"], prix=a["prix"], **{k: a[k] for k in ("court", "detail", "approx") if k in a}) for a in P["achats"]]
+achats = [dict(nom=a["nom"], prix=a["prix"], **{k: a[k] for k in ("court", "detail", "approx", "heure", "ticket") if k in a}) for a in P["achats"]]
 CMP = P.get("comparatif")
 if CMP:  # format comparatif : prix en dollars convertis par script au cours BCE, un seul achat (le bien choisi)
     TX = json.load(open(os.path.join(os.path.dirname(ep), "..", "reperes.json")))[CMP["taux_cle"]]["valeur"]
