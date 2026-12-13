@@ -95,6 +95,7 @@ const Etiquette = ({tl, plan, f}) => {
 };
 
 const usd = (v) => String(Math.round(v)).replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' $';
+const prixOrig = (b) => (b.prix_aed !== undefined ? String(Math.round(b.prix_aed)).replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' AED' : usd(b.prix_usd));
 
 // Comparatif : étiquette d'un bien (prix exact en dollars, conversion en euros dessous, surface, point fort). Elle n'entre qu'une fois par série de plans du même bien.
 const EtiquetteBien = ({tl, plan, f}) => {
@@ -106,7 +107,7 @@ const EtiquetteBien = ({tl, plan, f}) => {
     padding: '18px 34px 18px 30px', borderRadius: '0 22px 22px 0', maxWidth: 960}}>
     <div style={{fontFamily: 'Inter', fontWeight: 700, fontSize: 44, color: c.texte}}>{b.court}</div>
     <div style={{fontFamily: 'Inter', fontWeight: 600, fontSize: 32, color: c.texte, opacity: 0.9, marginTop: 2}}>{Math.round(b.m2).toLocaleString('fr-FR')} m² · {b.fort}</div>
-    <div style={{fontFamily: 'Anton', fontSize: 84, color: c.accent, transform: `scale(${0.6 + 0.4 * pop})`, transformOrigin: 'left center', lineHeight: 1.15, whiteSpace: 'nowrap'}}>{usd(b.prix_usd)}</div>
+    <div style={{fontFamily: 'Anton', fontSize: 84, color: c.accent, transform: `scale(${0.6 + 0.4 * pop})`, transformOrigin: 'left center', lineHeight: 1.15, whiteSpace: 'nowrap'}}>{prixOrig(b)}</div>
     <div style={{fontFamily: 'Inter', fontWeight: 800, fontSize: 42, color: c.texte, fontVariantNumeric: 'tabular-nums'}}>= {eur(b.prix_eur)}</div>
     <div style={{fontFamily: 'Inter', fontWeight: 500, fontSize: 24, color: c.texte, opacity: 0.75, marginTop: 4}}>{tl.comparatif.taux_mention}</div>
   </div>;
@@ -129,7 +130,7 @@ const Trio = ({tl, plan, f}) => {
         <div style={{position: 'absolute', left: 0, right: 0, top: 480, textAlign: 'center', fontFamily: 'Anton', fontSize: 150, lineHeight: 1, color: gris > 0.5 ? '#999' : c.texte, textShadow: '0 6px 24px #000', opacity: 1 - ouv}}>{i + 1}</div>
         <div style={{position: 'absolute', left: 0, width: 360, top: 1010, textAlign: 'center', opacity: (1 - 0.45 * gris) * (1 - ouv)}}>
           <div style={{fontFamily: 'Inter', fontWeight: 800, fontSize: 36, color: c.texte, textShadow: '0 3px 10px #000'}}>{b.mini}</div>
-          <div style={{fontFamily: 'Anton', fontSize: 56, color: gris > 0.5 ? '#aaa' : c.accent, lineHeight: 1.2, whiteSpace: 'nowrap', textShadow: '0 3px 12px #000'}}>{usd(b.prix_usd)}</div>
+          <div style={{fontFamily: 'Anton', fontSize: 56, color: gris > 0.5 ? '#aaa' : c.accent, lineHeight: 1.2, whiteSpace: 'nowrap', textShadow: '0 3px 12px #000'}}>{prixOrig(b)}</div>
           <div style={{fontFamily: 'Inter', fontWeight: 700, fontSize: 27, color: c.texte, textShadow: '0 3px 10px #000', whiteSpace: 'nowrap'}}>= {eur(Math.round(b.prix_eur))}</div>
         </div>
       </div>;

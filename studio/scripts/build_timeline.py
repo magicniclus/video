@@ -11,7 +11,9 @@ achats = [dict(nom=a["nom"], prix=a["prix"], **{k: a[k] for k in ("court", "deta
 CMP = P.get("comparatif")
 if CMP:  # format comparatif : prix en dollars convertis par script au cours BCE, un seul achat (le bien choisi)
     TX = json.load(open(os.path.join(os.path.dirname(ep), "..", "reperes.json")))[CMP["taux_cle"]]["valeur"]
+    PEG = CMP.get("aed_par_usd")  # prix en dirhams : AED -> USD au peg officiel (Banque centrale des Émirats), puis USD -> EUR au cours BCE
     for b in CMP["biens"]:
+        if PEG and "prix_aed" in b: b["prix_usd"] = round(b["prix_aed"] / PEG, 2)
         b["prix_eur"] = round(b["prix_usd"] / TX, 2); b["m2"] = b["sqft"] * 0.09290304
         b["image"] = f"ep/{os.path.basename(ep)}/sortie/medias/{b['image']}"
     ch = CMP["biens"][CMP["choix"]]
