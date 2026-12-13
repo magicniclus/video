@@ -30,5 +30,21 @@
   "source": "Notaires du Grand Paris, conjoncture immobilière en Île-de-France au 3e trimestre 2026, publiée le 26/11/2026",
   "adresse": "https://paris.notaires.fr/fr/presse/communication-immobiliere-mensuelle/conjoncture-immobiliere-en-ile-de-france-au-3e-trimestre-2026",
   "lu_le": "2026-12-07"
+ },
+ "eur_usd_bce_2026-12-11": {
+  "valeur": 1.082,
+  "unite": "USD pour 1 EUR",
+  "libelle": "Cours de référence BCE du 11 décembre 2026",
+  "source": "Banque centrale européenne",
+  "adresse": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+  "lu_le": "2026-12-13"
+ },
+ "aed_usd_cbuae": {
+  "valeur": 3.6725,
+  "unite": "AED pour 1 USD",
+  "libelle": "Ancrage officiel du dirham au dollar (3,6725 AED pour 1 $), taux publié par la Banque centrale des Émirats",
+  "source": "Central Bank of the UAE, table des taux du 11 décembre 2026 (« US Dollar 3.6725 ») ; ancrage depuis 1997 (The National)",
+  "adresse": "https://centralbank.ae/umbraco/Surface/Exchange/GetExchangeRateAllCurrencyDate?dateTime=2026-12-11",
+  "lu_le": "2026-12-13"
  }
 }

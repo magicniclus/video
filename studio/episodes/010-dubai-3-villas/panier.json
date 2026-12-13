@@ -1,0 +1,79 @@
+{
+ "numero": 10,
+ "titre": "50 millions à Dubaï : 3 villas, je n'en achète qu'une. Tu prends laquelle ?",
+ "personne": null,
+ "budget": 50000000,
+ "devise": "EUR",
+ "contexte": "Budget fictif. Biens et taux : sourcing.md (lectures du 13 décembre 2026).",
+ "compteur": {
+  "sens": "descend",
+  "libelle": "RESTE",
+  "depart": 50000000
+ },
+ "affichage": {
+  "sources": true,
+  "mention_illustration": false,
+  "numero_panier": false,
+  "prix_immediat": true
+ },
+ "accroche_ecran": {
+  "texte": "50 M€",
+  "surtitre": "DUBAÏ · 3 VILLAS · 1 SEULE",
+  "detail": "= 198 682 250 AED",
+  "detail2": "1 $ = 3,6725 AED · 1 € = 1,0820 $ (BCE, 11/12/2026)"
+ },
+ "fin_question": {
+  "sur": "Toi"
+ },
+ "comparatif": {
+  "taux_cle": "eur_usd_bce_2026-12-11",
+  "aed_par_usd": 3.6725,
+  "taux_mention": "1 $ = 3,6725 AED · 1 € = 1,0820 $ (BCE, 11 déc. 2026)",
+  "budget_usd": 54100000,
+  "choix": 0,
+  "biens": [
+   {
+    "nom": "Villa Signature, Palm Jumeirah, Frond P",
+    "court": "Palm Jumeirah",
+    "mini": "Palm Jumeirah",
+    "fort": "6 chambres, plage privée",
+    "prix_aed": 75000000,
+    "sqft": 7000,
+    "agence": "Union Square House",
+    "image": "palm-piscine.jpg",
+    "cadre": "50% 50%",
+    "source": "https://www.bayut.com/property/details-17407527.html",
+    "credit": "Bayut · Union Square House"
+   },
+   {
+    "nom": "Villa, Emirates Hills, secteur E",
+    "court": "Emirates Hills",
+    "mini": "Emirates Hills",
+    "fort": "7 chambres",
+    "prix_aed": 99750000,
+    "sqft": 22300,
+    "agence": "Driven Properties",
+    "image": "hills-piscine.jpg",
+    "cadre": "50% 50%",
+    "source": "https://www.bayut.com/property/details-17466593.html",
+    "credit": "Bayut · Driven Properties"
+   },
+   {
+    "nom": "Villa Sea Mirror, Jumeirah Bay Island (sur plan)",
+    "court": "Jumeirah Bay Island",
+    "mini": "Jumeirah Bay",
+    "fort": "5 chambres, sur plan",
+    "prix_aed": 145000000,
+    "sqft": 15439.54,
+    "agence": "Driven Properties",
+    "image": "bay-facade.jpg",
+    "cadre": "50% 50%",
+    "source": "https://www.bayut.com/property/details-17310092.html",
+    "credit": "Bayut · Driven Properties"
+   }
+  ]
+ },
+ "achats": [],
+ "fin_exacte": true,
+ "fin_question_texte": "Toi, laquelle tu prends ?"
+}

@@ -1,0 +1,331 @@
+{
+ "note": "Format comparatif, prix en dirhams. Chaque plan est accroché à un mot de la voix.",
+ "fin": {
+  "sur": "abonne-toi",
+  "fin": true,
+  "dec": 0.35
+ },
+ "plans": [
+  {
+   "t": 0.0,
+   "media": "palm-piscine.jpg",
+   "mv": [
+    0.5,
+    0.45,
+    1,
+    0.5,
+    0.55,
+    1.07
+   ],
+   "titre": "Accroche : piscine face à la mer (Palm) + « 50 M€ »",
+   "scene": "montant",
+   "credit": "Bayut · Union Square House"
+  },
+  {
+   "t": {
+    "sur": "Trois villas"
+   },
+   "media": "palm-nuit.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1.06,
+    0.5,
+    0.5,
+    1
+   ],
+   "titre": "Flash 1",
+   "type": "rappel",
+   "bien": 0,
+   "texte": "1",
+   "credit": "Bayut · Union Square House"
+  },
+  {
+   "t": {
+    "sur": "Trois villas",
+    "dec": 0.5
+   },
+   "media": "hills-piscine.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1.06,
+    0.5,
+    0.5,
+    1
+   ],
+   "titre": "Flash 2",
+   "type": "rappel",
+   "bien": 1,
+   "texte": "2",
+   "credit": "Bayut · Driven Properties"
+  },
+  {
+   "t": {
+    "sur": "Trois villas",
+    "dec": 1.0
+   },
+   "media": "bay-facade.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1.06,
+    0.5,
+    0.5,
+    1
+   ],
+   "titre": "Flash 3",
+   "type": "rappel",
+   "bien": 2,
+   "texte": "3",
+   "credit": "Bayut · Driven Properties"
+  },
+  {
+   "t": {
+    "sur": "Une seule"
+   },
+   "media": "bay-mer.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1,
+    0.5,
+    0.5,
+    1.06
+   ],
+   "titre": "« Une seule gagne » : Dubaï depuis la mer",
+   "scene": "montant",
+   "credit": "Bayut · Driven Properties"
+  },
+  {
+   "t": {
+    "sur": "Une",
+    "occ": 2
+   },
+   "media": "palm-salon-mer.jpg",
+   "mv": [
+    0.5,
+    0.6,
+    1,
+    0.5,
+    0.4,
+    1.07
+   ],
+   "titre": "1/3 Palm Jumeirah : salon ouvert sur la mer, étiquette ; aperçu flouté du 3e bien (relance)",
+   "type": "produit",
+   "bien": 0,
+   "credit": "Bayut · Union Square House",
+   "apercu": {
+    "media": "bay-terrasse.jpg",
+    "de": {
+     "sur": "six chambres",
+     "dec": 0.1
+    },
+    "a": {
+     "sur": "millions",
+     "occ": 2,
+     "fin": true,
+     "dec": -0.1
+    },
+    "texte": "La 3e ?"
+   }
+  },
+  {
+   "t": {
+    "sur": "18,9"
+   },
+   "media": "palm-facade.jpg",
+   "mv": [
+    0.4,
+    0.5,
+    1.07,
+    0.55,
+    0.5,
+    1
+   ],
+   "titre": "Prix : 75 000 000 AED",
+   "type": "produit",
+   "bien": 0,
+   "credit": "Bayut · Union Square House"
+  },
+  {
+   "t": {
+    "sur": "Deux"
+   },
+   "media": "hills-piscine.jpg",
+   "mv": [
+    0.4,
+    0.5,
+    1,
+    0.6,
+    0.5,
+    1.06
+   ],
+   "titre": "2/3 Emirates Hills : piscine",
+   "type": "produit",
+   "bien": 1,
+   "credit": "Bayut · Driven Properties"
+  },
+  {
+   "t": {
+    "sur": "sept chambres"
+   },
+   "media": "hills-salon.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1.08,
+    0.5,
+    0.6,
+    1
+   ],
+   "titre": "« sept chambres » : salon",
+   "type": "produit",
+   "bien": 1,
+   "credit": "Bayut · Driven Properties"
+  },
+  {
+   "t": {
+    "sur": "25,1"
+   },
+   "media": "hills-facade.jpg",
+   "mv": [
+    0.6,
+    0.5,
+    1,
+    0.4,
+    0.5,
+    1.06
+   ],
+   "titre": "Prix : 99 750 000 AED",
+   "type": "produit",
+   "bien": 1,
+   "credit": "Bayut · Driven Properties"
+  },
+  {
+   "t": {
+    "sur": "Trois",
+    "occ": 2
+   },
+   "media": "bay-facade.jpg",
+   "mv": [
+    0.5,
+    0.7,
+    1,
+    0.5,
+    0.3,
+    1.07
+   ],
+   "titre": "3/3 Jumeirah Bay Island : la villa Sea Mirror (image de synthèse, sur plan)",
+   "type": "produit",
+   "bien": 2,
+   "credit": "Bayut · Driven Properties"
+  },
+  {
+   "t": {
+    "sur": "Bay Island"
+   },
+   "media": "bay-salon.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1.07,
+    0.5,
+    0.5,
+    1
+   ],
+   "titre": "Salon face à la mer",
+   "type": "produit",
+   "bien": 2,
+   "credit": "Bayut · Driven Properties"
+  },
+  {
+   "t": {
+    "sur": "36,5"
+   },
+   "media": "bay-piscine.jpg",
+   "mv": [
+    0.5,
+    0.4,
+    1,
+    0.5,
+    0.6,
+    1.06
+   ],
+   "titre": "Prix : 145 000 000 AED",
+   "type": "produit",
+   "bien": 2,
+   "credit": "Bayut · Driven Properties"
+  },
+  {
+   "t": {
+    "sur": "Je prends"
+   },
+   "scene": "trio",
+   "question": "Laquelle ?",
+   "gris_a": {
+    "sur": "la une",
+    "dec": 0.0
+   },
+   "plein_a": {
+    "sur": "la une",
+    "fin": true,
+    "dec": 0.1
+   },
+   "titre": "Les 3 villas côte à côte, les deux écartées se grisent sur « la une »"
+  },
+  {
+   "t": {
+    "sur": "la une",
+    "fin": true,
+    "dec": 0.15
+   },
+   "media": "palm-nuit.jpg",
+   "mv": [
+    0.5,
+    0.5,
+    1.03,
+    0.5,
+    0.5,
+    1.08
+   ],
+   "titre": "Palm Jumeirah plein écran : le compteur descend une seule fois",
+   "type": "produit",
+   "bien": 0,
+   "achat": 0,
+   "credit": "Bayut · Union Square House",
+   "prix_a": {
+    "sur": "la une",
+    "fin": true,
+    "dec": 0.2
+   }
+  },
+  {
+   "t": {
+    "sur": "Il reste"
+   },
+   "scene": "fin",
+   "media": "palm-piscine.jpg",
+   "mv": [
+    0.5,
+    0.55,
+    1.05,
+    0.5,
+    0.45,
+    1
+   ],
+   "titre": "Fin : reste exact puis « Toi, laquelle tu prends ? » ; pastille « Abonne-toi »",
+   "credit": "Bayut · Union Square House",
+   "abonnement": [
+    {
+     "sur": "Pour plus"
+    },
+    {
+     "sur": "abonne-toi",
+     "fin": true,
+     "dec": 0.3
+    }
+   ]
+  }
+ ]
+}
